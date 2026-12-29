@@ -1,0 +1,48 @@
+id: lepakshi
+name: Lepakshi
+state: AP
+lat: 13.81
+lng: 77.60
+cat: [ plains ]
+interests: [ heritage, pilgrimage ]
+fit: { family: 4, friends: 3, couple: 4, solo: 4, kids: 3, seniors: 4 }
+best: [ 10, 11, 12, 1, 2 ]
+peak: []
+highlights: []
+closures: []
+days: [ 1, 1 ]
+budget: 1
+stayAltitudeM: 620
+remote: 0
+airport: { code: BLR, name: Bengaluru (Kempegowda), driveHours: 1.5 }
+railhead: { code: HUP, name: Hindupur, driveHours: 0.5 }
+about: Village with a superb 16th-century Vijayanagara temple – painted ceilings, a 'hanging' pillar and a giant monolithic Nandi – an easy day trip from Bengaluru.
+places:
+  - name: Veerabhadra Temple
+    type: Temple
+    desc: Vijayanagara-era temple on a tortoise-shaped rock, rich in sculpture.
+  - name: Hanging Pillar
+    type: Heritage
+    desc: Pillar that barely touches the floor – visitors slide a cloth beneath it.
+  - name: Ceiling murals
+    type: Heritage
+    desc: Some of the finest surviving Vijayanagara paintings on the mandapa ceilings.
+  - name: Naga Linga
+    type: Heritage
+    desc: Huge seven-hooded stone serpent sheltering a Shiva linga.
+  - name: Unfinished Kalyana Mandapa
+    type: Heritage
+    desc: Wedding hall with carved pillars, left incomplete according to local legend.
+  - name: Lepakshi Nandi
+    type: Heritage
+    desc: One of the largest monolithic Nandi sculptures in India, a short walk from the temple.
+  - name: Penukonda Fort
+    type: Fort
+    desc: Hill fort and later Vijayanagara capital, about an hour's drive away.
+source: https://en.wikipedia.org/wiki/Lepakshi
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Front_side_of_Veerabhadra_Temple%2C_Lepakshi.jpg/1280px-Front_side_of_Veerabhadra_Temple%2C_Lepakshi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Front_side_of_Veerabhadra_Temple,_Lepakshi.jpg
+  author: Bikashrd
+  licence: CC BY-SA 4.0

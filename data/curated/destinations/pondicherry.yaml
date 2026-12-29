@@ -1,0 +1,55 @@
+id: pondicherry
+name: Puducherry
+state: PY
+lat: 11.93
+lng: 79.83
+cat: [ beach ]
+interests: [ heritage, food, beach, relax ]
+fit: { family: 5, friends: 5, couple: 5, solo: 5, kids: 4, seniors: 4 }
+best: [ 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 12, 1, 2 ]
+    tag: beach-season
+    text: Pleasant, dry weather after the north-east monsoon
+closures: []
+days: [ 2, 2 ]
+budget: 2
+stayAltitudeM: 5
+remote: 0
+airport: { code: MAA, name: Chennai, driveHours: 3 }
+railhead: { code: PDY, name: Puducherry, driveHours: 0.25 }
+about: Former French enclave with pastel villas, a seafront promenade, cafés and nearby Auroville.
+note: October–November is the rainy north-east monsoon season, with occasional cyclones.
+places:
+  - name: White Town
+    type: Heritage
+    desc: Grid of French-era streets with mustard and white villas and bougainvillea.
+  - name: Promenade Beach
+    type: Beach
+    desc: Rocky seafront walk, closed to traffic in the evenings.
+  - name: Sri Aurobindo Ashram
+    type: Culture
+    desc: Spiritual community founded by Sri Aurobindo and the Mother; silent visits.
+  - name: Auroville & Matrimandir
+    type: Culture
+    desc: Experimental township with the golden Matrimandir globe (inner visits need advance booking).
+  - name: Paradise Beach
+    type: Beach
+    desc: Sandy beach reached by a short boat ride through backwaters from Chunnambar.
+  - name: Basilica of the Sacred Heart of Jesus
+    type: Heritage
+    desc: Gothic-style church with stained-glass panels.
+  - name: Serenity Beach
+    type: Beach
+    desc: Beach north of town popular with surfers.
+  - name: French and Tamil cafés
+    type: Food
+    desc: Bakeries, Creole-style seafood and filter coffee across the old town.
+source: https://en.wikipedia.org/wiki/Pondicherry
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Pondicherry-Rock_beach_aerial_view.jpg/1280px-Pondicherry-Rock_beach_aerial_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Pondicherry-Rock_beach_aerial_view.jpg
+  author: Karthik Easvur
+  licence: CC BY-SA 3.0

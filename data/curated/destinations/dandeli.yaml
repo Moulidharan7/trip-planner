@@ -1,0 +1,57 @@
+id: dandeli
+name: Dandeli
+state: KA
+lat: 15.25
+lng: 74.62
+cat: [ forest ]
+interests: [ adventure, wildlife, relax ]
+fit: { family: 4, friends: 5, couple: 4, solo: 4, kids: 3, seniors: 2 }
+best: [ 10, 11, 12, 1, 2, 3, 4, 5 ]
+peak: [ 10, 11, 12, 4, 5 ]
+highlights:
+  - months: [ 10, 11, 12, 1, 2, 3, 4, 5 ]
+    tag: rafting
+    text: White-water rafting on the Kali river (water levels are dam-controlled)
+  - months: [ 11, 12, 1, 2, 3 ]
+    tag: wildlife
+    text: Good season for hornbills and forest birds
+closures:
+  - months: [ 6, 7, 8, 9 ]
+    reason: White-water rafting is usually suspended during the monsoon
+    hard: false
+days: [ 2, 2 ]
+budget: 2
+stayAltitudeM: 470
+remote: 0.5
+airport: { code: HBX, name: Hubballi, driveHours: 2 }
+railhead: { code: LWR, name: Alnavar Junction, driveHours: 1 }
+about: Riverside jungle town on the Kali, known for white-water rafting, hornbills and the Kali Tiger Reserve.
+places:
+  - name: Kali River Rafting
+    type: Adventure
+    desc: Guided white-water rafting with rapids for first-timers and the adventurous.
+  - name: Kali Tiger Reserve Safari
+    type: Wildlife
+    desc: Jeep safari in moist deciduous forest home to hornbills, gaur and the elusive black panther.
+  - name: Syntheri Rocks
+    type: Nature
+    desc: Huge monolithic granite rock beside the Kaneri stream, reached by a short walk.
+  - name: Kavala Caves
+    type: Cave
+    desc: Limestone caves with a natural Shiva linga, reached by a long flight of steps.
+  - name: Supa Dam
+    type: Dam
+    desc: Large dam on the Kali with a viewpoint over the reservoir.
+  - name: Ulavi Channabasaveshwara Temple
+    type: Temple
+    desc: Revered Lingayat pilgrimage temple in the forest.
+  - name: Hornbill watching
+    type: Nature
+    desc: Dandeli is one of the best places in the Western Ghats to see great hornbills.
+source: https://en.wikipedia.org/wiki/Dandeli
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/5/53/Dandeli_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Dandeli_1.jpg
+  author: Vinayak wiki
+  licence: CC BY-SA 3.0

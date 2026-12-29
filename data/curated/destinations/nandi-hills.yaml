@@ -1,0 +1,55 @@
+id: nandi-hills
+name: Nandi Hills
+state: KA
+lat: 13.39
+lng: 77.70
+cat: [ hills ]
+interests: [ relax, heritage, adventure ]
+fit: { family: 4, friends: 5, couple: 5, solo: 4, kids: 4, seniors: 4 }
+best: [ 9, 10, 11, 12, 1, 2 ]
+peak: [ 11, 12, 1 ]
+highlights:
+  - months: [ 7, 8, 9 ]
+    tag: monsoon
+    text: Misty mornings and green slopes; clouds often roll below the summit
+closures: []
+days: [ 1, 1 ]
+budget: 1
+stayAltitudeM: 1450
+remote: 0
+airport: { code: BLR, name: Bengaluru (Kempegowda), driveHours: 1 }
+railhead: { code: CBP, name: Chikkaballapur, driveHours: 0.75 }
+about: Old hill fortress north of Bengaluru, famous for sunrise views over the plains and a quick cool escape from the city.
+note: Weekend sunrise traffic up the hill is heavy – start very early or visit on a weekday.
+places:
+  - name: Sunrise Viewpoint
+    type: Viewpoint
+    desc: Watch the sun come up over the plains, often above a layer of morning mist.
+  - name: Tipu's Drop
+    type: Viewpoint
+    desc: Sheer cliff edge on the summit with sweeping views of the countryside.
+  - name: Nandidurg Fort Walls
+    type: Fort
+    desc: Remains of the hilltop fortifications strengthened under Hyder Ali and Tipu Sultan.
+  - name: Yoga Nandeeshwara Temple
+    type: Temple
+    desc: Small stone Shiva temple on the summit.
+  - name: Bhoga Nandeeshwara Temple
+    type: Temple
+    desc: Richly carved early-medieval temple complex in Nandi village at the foot of the hill.
+  - name: Amrutha Sarovar
+    type: Lake
+    desc: Stone-lined spring-fed tank on the hilltop.
+  - name: Muddenahalli
+    type: Museum
+    desc: Nearby birthplace of engineer Sir M. Visvesvaraya, with a memorial museum.
+  - name: Skandagiri
+    type: Adventure
+    desc: Neighbouring hill with a popular pre-dawn trek (forest-department booking).
+source: https://en.wikipedia.org/wiki/Nandi_Hills,_India
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Sunrise_at_Nandi_Hills.jpg/1280px-Sunrise_at_Nandi_Hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Sunrise_at_Nandi_Hills.jpg
+  author: JzG
+  licence: CC BY-SA 4.0

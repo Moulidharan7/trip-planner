@@ -1,0 +1,54 @@
+id: udupi
+name: Udupi & Malpe
+state: KA
+lat: 13.34
+lng: 74.75
+cat: [ beach ]
+interests: [ pilgrimage, food, beach ]
+fit: { family: 5, friends: 4, couple: 4, solo: 4, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 11, 12, 1, 2 ]
+    tag: beach-season
+    text: Ferries to St. Mary's Islands run and the sea is calm
+closures:
+  - months: [ 6, 7, 8, 9 ]
+    reason: Boats to St. Mary's Islands stop during the monsoon
+    hard: false
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 20
+remote: 0
+airport: { code: IXE, name: Mangaluru, driveHours: 1.5 }
+railhead: { code: UD, name: Udupi, driveHours: 0.25 }
+about: Coastal temple town famous for its Krishna Matha and vegetarian cuisine, with Malpe beach and basalt islands next door.
+places:
+  - name: Sri Krishna Matha
+    type: Temple
+    desc: Centuries-old Krishna temple where devotees view the deity through a small window.
+  - name: Malpe Beach
+    type: Beach
+    desc: Broad sandy beach and fishing harbour with water sports.
+  - name: St. Mary's Islands
+    type: Island
+    desc: Small islands with rare hexagonal basalt columns, reached by boat from Malpe.
+  - name: Kaup Beach & Lighthouse
+    type: Beach
+    desc: Quiet beach with an old lighthouse you can climb for coastal views.
+  - name: Maravanthe Beach
+    type: Beach
+    desc: Stretch where the highway runs between the sea and the Souparnika river.
+  - name: Manipal End Point
+    type: Viewpoint
+    desc: Sunset viewpoint over the Swarna river valley in the university town.
+  - name: Udupi cuisine
+    type: Food
+    desc: Home of the Udupi restaurant tradition – try a temple-style thali and masala dosa.
+source: https://en.wikipedia.org/wiki/Udupi
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Udupi_Krishna_Temple.jpg/1280px-Udupi_Krishna_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Udupi_Krishna_Temple.jpg
+  author: (WT-en) Ravikiran Rao
+  licence: CC BY-SA 4.0

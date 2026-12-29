@@ -1,0 +1,61 @@
+id: gokarna
+name: Gokarna & Murudeshwar
+state: KA
+lat: 14.55
+lng: 74.32
+cat: [ beach ]
+interests: [ beach, pilgrimage, relax, trekking ]
+fit: { family: 4, friends: 5, couple: 5, solo: 5, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 11, 12, 1 ]
+highlights:
+  - months: [ 11, 12, 1, 2 ]
+    tag: beach-season
+    text: Calm seas, clear skies and shacks open on the cove beaches
+  - months: [ 2, 3 ]
+    tag: festival
+    text: Maha Shivaratri draws large crowds to the Mahabaleshwar temple
+closures:
+  - months: [ 6, 7, 8, 9 ]
+    reason: Monsoon seas are rough – swimming unsafe and most beach shacks shut
+    hard: false
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 10
+remote: 0.5
+airport: { code: GOI, name: Goa (Dabolim), driveHours: 3.5 }
+railhead: { code: GOK, name: Gokarna Road, driveHours: 0.5 }
+about: Temple town with a string of laid-back cove beaches linked by cliff trails, plus the giant Shiva statue at Murudeshwar further south.
+note: Murudeshwar is about 1.5–2 hours south by road. Currents can be strong – swim only where it is safe and flagged.
+places:
+  - name: Mahabaleshwar Temple
+    type: Temple
+    desc: Ancient Shiva temple said to house the Atmalinga; dress code applies.
+  - name: Om Beach
+    type: Beach
+    desc: Twin crescent coves forming an Om shape, with cafés and water sports.
+  - name: Kudle Beach
+    type: Beach
+    desc: Relaxed cove with guesthouses and sunset views.
+  - name: Half Moon & Paradise Beaches
+    type: Beach
+    desc: Secluded coves reached by a rocky coastal trail or a short boat ride.
+  - name: Murudeshwar Temple
+    type: Temple
+    desc: Seaside temple with a tall gopuram and one of the world's largest Shiva statues.
+  - name: Netrani Island
+    type: Island
+    desc: Rocky island off Murudeshwar known for scuba diving and snorkelling trips.
+  - name: Mirjan Fort
+    type: Fort
+    desc: Moss-covered laterite fort with moats and bastions near Kumta.
+  - name: Yana Rocks
+    type: Nature
+    desc: Towering black karst rock outcrops in the forest, reached by a short walk.
+source: https://en.wikipedia.org/wiki/Gokarna,_Karnataka
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/d/dd/Delight_india.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Delight_india.jpg
+  author: Aleksriis
+  licence: CC BY-SA 4.0

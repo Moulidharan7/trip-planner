@@ -1,0 +1,52 @@
+id: hampi
+name: Hampi
+state: KA
+lat: 15.33
+lng: 76.46
+cat: [ plains ]
+interests: [ heritage, adventure, relax ]
+fit: { family: 4, friends: 5, couple: 5, solo: 5, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2 ]
+peak: [ 11, 12, 1 ]
+highlights: []
+closures: []
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 470
+remote: 0.5
+airport: { code: HBX, name: Hubballi, driveHours: 3.5 }
+railhead: { code: HPT, name: Hosapete Junction, driveHours: 0.5 }
+about: Ruins of Vijayanagara, the 14th–16th century imperial capital, spread across a surreal boulder landscape on the Tungabhadra – a UNESCO World Heritage Site.
+note: Monuments are spread out – hire a bicycle, scooter or auto for the day. April–May afternoons are very hot.
+places:
+  - name: Virupaksha Temple
+    type: Temple
+    desc: Living temple with a towering gateway at the head of the old Hampi Bazaar.
+  - name: Vijaya Vittala Temple
+    type: Heritage
+    desc: Finest carving in Hampi, with the iconic stone chariot and 'musical' pillars.
+  - name: Lotus Mahal
+    type: Palace
+    desc: Graceful two-storey pavilion in the walled Zenana Enclosure.
+  - name: Elephant Stables
+    type: Heritage
+    desc: Long domed building that once housed the royal elephants.
+  - name: Matanga Hill
+    type: Viewpoint
+    desc: Rocky climb for the best sunrise over the ruins and boulders.
+  - name: Hemakuta Hill
+    type: Viewpoint
+    desc: Easy hill with early temples and a popular sunset spot.
+  - name: Coracle Ride
+    type: Experience
+    desc: Round basket-boat ride on the Tungabhadra among giant boulders.
+  - name: Anegundi
+    type: Heritage
+    desc: Older village across the river with temples, a fort and a slower pace.
+source: https://en.wikipedia.org/wiki/Hampi
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg/1280px-Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Wide_angle_of_Galigopuram_of_Virupaksha_Temple,_Hampi_(04)_(cropped).jpg
+  author: iMahesh
+  licence: CC BY-SA 4.0

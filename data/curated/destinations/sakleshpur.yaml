@@ -1,0 +1,51 @@
+id: sakleshpur
+name: Sakleshpur
+state: KA
+lat: 12.89
+lng: 75.73
+cat: [ hills, forest ]
+interests: [ trekking, relax, waterfalls, heritage ]
+fit: { family: 4, friends: 5, couple: 5, solo: 4, kids: 4, seniors: 3 }
+best: [ 9, 10, 11, 12, 1, 2 ]
+peak: [ 10, 11, 12 ]
+highlights:
+  - months: [ 6, 7, 8, 9 ]
+    tag: monsoon
+    text: Mist-covered ghats and streams in full flow (expect leeches and slippery roads)
+closures: []
+days: [ 2, 2 ]
+budget: 2
+stayAltitudeM: 930
+remote: 0.5
+airport: { code: IXE, name: Mangaluru, driveHours: 3 }
+railhead: { code: SKLR, name: Sakleshpur, driveHours: 0.25 }
+about: Quiet coffee-and-cardamom country in the Western Ghats with estate stays, a star-shaped fort and misty forest viewpoints.
+places:
+  - name: Manjarabad Fort
+    type: Fort
+    desc: Star-shaped hill fort attributed to Tipu Sultan, with views over the ghats.
+  - name: Bisle Viewpoint
+    type: Viewpoint
+    desc: Viewpoint in the Bisle reserve forest overlooking rolling Western Ghats ranges.
+  - name: Mookanamane Falls
+    type: Waterfall
+    desc: Forest waterfall reached by a short walk; best after the monsoon.
+  - name: Sakleshwara Temple
+    type: Temple
+    desc: Old Shiva temple in town on the banks of the Hemavathi river.
+  - name: Ghat railway line
+    type: Experience
+    desc: Scenic train stretch towards Subrahmanya through tunnels and bridges (walking on the tracks is not allowed).
+  - name: Belur & Halebidu
+    type: Heritage
+    desc: Famous Hoysala temples with intricate stone carving, about an hour away.
+  - name: Coffee estate stay
+    type: Experience
+    desc: Homestays on working coffee and spice plantations.
+source: https://en.wikipedia.org/wiki/Sakleshpur
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Places_in_western_ghat_karntataka_between_subramanya_and_sakleshpur_14.jpg/1280px-Places_in_western_ghat_karntataka_between_subramanya_and_sakleshpur_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Places_in_western_ghat_karntataka_between_subramanya_and_sakleshpur_14.jpg
+  author: Iamg
+  licence: CC BY-SA 3.0

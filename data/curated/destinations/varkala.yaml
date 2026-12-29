@@ -1,0 +1,58 @@
+id: varkala
+name: Varkala
+state: KL
+lat: 8.74
+lng: 76.70
+cat: [ beach ]
+interests: [ beach, relax, food, pilgrimage ]
+fit: { family: 4, friends: 5, couple: 5, solo: 5, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 11, 12, 1, 2, 3 ]
+    tag: beach-season
+    text: Calm sea and sunny days; cliff cafés in full swing
+closures:
+  - months: [ 6, 7, 8 ]
+    reason: Monsoon seas are rough and many cliff-top cafés close
+    hard: false
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 20
+remote: 0
+airport: { code: TRV, name: Thiruvananthapuram, driveHours: 1.25 }
+railhead: { code: VAK, name: Varkala Sivagiri, driveHours: 0.25 }
+about: Red laterite cliffs above a sandy beach, lined with cafés and guesthouses, beside an old temple and a holy bathing spot.
+note: Currents can be strong – swim only in lifeguard-watched stretches. The cliff path has steep steps.
+places:
+  - name: Varkala Cliff
+    type: Viewpoint
+    desc: Cliff-top walkway with sea views, cafés and shops.
+  - name: Papanasam Beach
+    type: Beach
+    desc: Main beach below the cliff, also a sacred spot for ritual bathing.
+  - name: Janardhana Swamy Temple
+    type: Temple
+    desc: Ancient Vishnu temple on the hill above the beach.
+  - name: Sivagiri Mutt
+    type: Culture
+    desc: Ashram and resting place of the social reformer Sree Narayana Guru.
+  - name: Black Beach
+    type: Beach
+    desc: Quieter northern beach with dark sand below the cliffs.
+  - name: Kappil Beach
+    type: Beach
+    desc: Spot where a backwater lake meets the sea, north of Varkala.
+  - name: Anchuthengu Fort
+    type: Fort
+    desc: 17th-century English East India Company fort by the sea.
+  - name: Ponnumthuruthu Island
+    type: Island
+    desc: Backwater island with a temple, reached by a short boat ride.
+source: https://en.wikipedia.org/wiki/Varkala
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/4/49/Varkala_Beach%2C_Varkala%2C_Kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Varkala_Beach,_Varkala,_Kerala.jpg
+  author: Devender Goyal
+  licence: CC BY-SA 4.0

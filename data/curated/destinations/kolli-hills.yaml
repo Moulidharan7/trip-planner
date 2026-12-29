@@ -1,0 +1,52 @@
+id: kolli-hills
+name: Kolli Hills
+state: TN
+lat: 11.33
+lng: 78.39
+cat: [ hills ]
+interests: [ waterfalls, trekking, relax, pilgrimage ]
+fit: { family: 4, friends: 4, couple: 4, solo: 3, kids: 3, seniors: 3 }
+best: [ 9, 10, 11, 12, 1, 2, 3 ]
+peak: []
+highlights:
+  - months: [ 9, 10, 11 ]
+    tag: waterfalls
+    text: Agaya Gangai falls in full flow after the rains
+  - months: [ 8 ]
+    tag: festival
+    text: Valvil Ori festival honouring the hills' legendary chieftain
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 1300
+remote: 0.5
+airport: { code: TRZ, name: Tiruchirappalli, driveHours: 3 }
+railhead: { code: SA, name: Salem Junction, driveHours: 2.5 }
+about: Uncrowded Eastern Ghats plateau reached by a road of 70 hairpin bends – known for waterfalls, pepper and jackfruit farms.
+note: The ghat road is steep and narrow; drive carefully, especially in the dark.
+places:
+  - name: 70 Hairpin Bends
+    type: Experience
+    desc: Famous winding ghat road climbing from the plains to the plateau.
+  - name: Agaya Gangai Falls
+    type: Waterfall
+    desc: Tall waterfall on the Aiyaru river, reached by a long flight of steps down and back.
+  - name: Arapaleeswarar Temple
+    type: Temple
+    desc: Old Shiva temple near the top of the falls trail.
+  - name: Seekuparai Viewpoint
+    type: Viewpoint
+    desc: Viewpoint over the plains and hairpin road below.
+  - name: Masila Falls
+    type: Waterfall
+    desc: Smaller, easier-to-reach falls where you can bathe.
+  - name: Vasalurpatti Boat House
+    type: Lake
+    desc: Small lake with pedal boats.
+source: https://en.wikipedia.org/wiki/Kolli_Hills
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Forest_in_kolli_hills.jpg/1280px-Forest_in_kolli_hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Forest_in_kolli_hills.jpg
+  author: Dhiviyan R
+  licence: CC BY-SA 4.0

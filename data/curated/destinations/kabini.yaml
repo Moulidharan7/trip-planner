@@ -1,0 +1,49 @@
+id: kabini
+name: Kabini (Nagarhole)
+state: KA
+lat: 11.95
+lng: 76.34
+cat: [ forest ]
+interests: [ wildlife, relax ]
+fit: { family: 4, friends: 4, couple: 5, solo: 3, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3, 4, 5 ]
+peak: [ 12, 4, 5 ]
+highlights:
+  - months: [ 3, 4, 5 ]
+    tag: wildlife
+    text: Dry season – elephant herds gather along the Kabini backwaters
+closures: []
+days: [ 2, 2 ]
+budget: 3
+stayAltitudeM: 700
+remote: 0.5
+airport: { code: BLR, name: Bengaluru (Kempegowda), driveHours: 5 }
+railhead: { code: MYS, name: Mysuru Junction, driveHours: 2 }
+about: Riverside lodges on the edge of Nagarhole Tiger Reserve, known for elephants, tigers, leopards and rare black-panther sightings.
+note: Jeep and boat safaris are limited – book with the forest department or your lodge well in advance.
+places:
+  - name: Nagarhole Jeep Safari
+    type: Wildlife
+    desc: Morning and evening drives through teak and bamboo forest looking for big cats and elephants.
+  - name: Kabini Boat Safari
+    type: Wildlife
+    desc: Boat ride on the reservoir to see elephants, crocodiles and water birds from the water.
+  - name: Coracle Ride
+    type: Experience
+    desc: Round basket-boat paddle along the riverbank.
+  - name: Kabini Dam
+    type: Dam
+    desc: Dam on the Kabini river that forms the backwaters wildlife gathers around.
+  - name: Backwater sunset
+    type: Viewpoint
+    desc: Open grassy banks where herds often come to drink at dusk.
+  - name: Birding walks
+    type: Nature
+    desc: Guided walks outside the core forest for kingfishers, raptors and hornbills.
+source: https://en.wikipedia.org/wiki/Nagarhole_National_Park
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/2/27/Bengal_Tiger_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Bengal_Tiger_Karnataka.jpg
+  author: Paul Mannix
+  licence: CC BY 2.0

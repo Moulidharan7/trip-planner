@@ -1,0 +1,55 @@
+id: madurai
+name: Madurai
+state: TN
+lat: 9.93
+lng: 78.12
+cat: [ plains ]
+interests: [ pilgrimage, heritage, food ]
+fit: { family: 5, friends: 4, couple: 4, solo: 4, kids: 3, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1, 4 ]
+highlights:
+  - months: [ 4, 5 ]
+    tag: festival
+    text: Chithirai festival – the celestial wedding of Meenakshi and Kallazhagar's entry into the Vaigai
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 130
+remote: 0
+airport: { code: IXM, name: Madurai, driveHours: 0.5 }
+railhead: { code: MDU, name: Madurai Junction, driveHours: 0.25 }
+about: One of India's oldest living cities, built around the vast Meenakshi Amman temple, with legendary street food late into the night.
+note: Phones and cameras are not allowed inside the Meenakshi temple; dress modestly.
+places:
+  - name: Meenakshi Amman Temple
+    type: Temple
+    desc: Sprawling temple with towering, brightly painted gopurams and the Hall of a Thousand Pillars.
+  - name: Thirumalai Nayakkar Mahal
+    type: Palace
+    desc: 17th-century palace with giant pillars and an evening sound-and-light show.
+  - name: Gandhi Memorial Museum
+    type: Museum
+    desc: Museum on the freedom struggle, holding the cloth Gandhi wore when he was shot.
+  - name: Vandiyur Mariamman Teppakulam
+    type: Heritage
+    desc: Huge temple tank with a central island shrine, the venue of the float festival.
+  - name: Thiruparankundram
+    type: Temple
+    desc: Rock-cut temple of Murugan, one of his six sacred abodes.
+  - name: Alagar Koil
+    type: Temple
+    desc: Vishnu temple at the foot of forested hills north of the city.
+  - name: Madurai street food
+    type: Food
+    desc: Jigarthanda, kari dosa, bun parotta and idli stalls that stay busy late.
+  - name: Puthu Mandapam
+    type: Shopping
+    desc: Pillared hall full of tailors, brassware and bangle shops by the temple.
+source: https://en.wikipedia.org/wiki/Madurai
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Meenakshi_Amman_West_Tower.jpg/1280px-Meenakshi_Amman_West_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Meenakshi_Amman_West_Tower.jpg
+  author: KennyOMG
+  licence: CC BY-SA 4.0

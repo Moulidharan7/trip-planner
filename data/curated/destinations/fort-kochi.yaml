@@ -1,0 +1,55 @@
+id: fort-kochi
+name: Fort Kochi
+state: KL
+lat: 9.97
+lng: 76.24
+cat: [ backwaters, plains ]
+interests: [ heritage, food, relax ]
+fit: { family: 5, friends: 5, couple: 5, solo: 5, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 12, 1, 2, 3 ]
+    tag: festival
+    text: Kochi-Muziris Biennale contemporary art festival (held every two years, from December)
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 5
+remote: 0
+airport: { code: COK, name: Kochi, driveHours: 1.25 }
+railhead: { code: ERS, name: Ernakulam Junction, driveHours: 0.75 }
+about: Old port quarter layered with Portuguese, Dutch, British and Jewish history – Chinese fishing nets, art cafés and walkable lanes.
+note: Mattancherry Palace is closed on Fridays and the Paradesi Synagogue on Fridays, Saturdays and Jewish holidays – plan the Jew Town walk accordingly.
+places:
+  - name: Chinese Fishing Nets
+    type: Heritage
+    desc: Giant cantilevered nets on the waterfront, best watched at sunset.
+  - name: St. Francis Church
+    type: Heritage
+    desc: One of India's oldest European churches, where Vasco da Gama was first buried.
+  - name: Mattancherry Palace
+    type: Palace
+    desc: The 'Dutch Palace', with remarkable Kerala murals and royal portraits.
+  - name: Paradesi Synagogue
+    type: Heritage
+    desc: 16th-century synagogue with hand-painted floor tiles and glass chandeliers.
+  - name: Jew Town
+    type: Shopping
+    desc: Lanes of antique, spice and craft shops around the synagogue.
+  - name: Santa Cruz Basilica
+    type: Heritage
+    desc: Gothic-style cathedral with painted ceilings.
+  - name: Kathakali performance
+    type: Culture
+    desc: Evening shows where you can watch the elaborate make-up being applied.
+  - name: Ferry across the harbour
+    type: Experience
+    desc: Cheap public ferries and the Water Metro link Fort Kochi with the mainland.
+source: https://en.wikipedia.org/wiki/Fort_Kochi
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Kochi%2C_Fishing_nets_at_sunset%2C_Kerala%2C_India.jpg/1280px-Kochi%2C_Fishing_nets_at_sunset%2C_Kerala%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Kochi,_Fishing_nets_at_sunset,_Kerala,_India.jpg
+  author: Vyacheslav Argenberg
+  licence: CC BY 4.0

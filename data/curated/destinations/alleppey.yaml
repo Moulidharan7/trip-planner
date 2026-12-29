@@ -1,0 +1,58 @@
+id: alleppey
+name: Alleppey & Kumarakom
+state: KL
+lat: 9.49
+lng: 76.33
+cat: [ backwaters ]
+interests: [ relax, food, wildlife ]
+fit: { family: 5, friends: 5, couple: 5, solo: 3, kids: 4, seniors: 5 }
+best: [ 9, 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 8 ]
+    tag: festival
+    text: Nehru Trophy snake-boat race on Punnamada Lake (usually the second Saturday of August)
+  - months: [ 11, 12, 1, 2 ]
+    tag: wildlife
+    text: Migratory birds at Kumarakom Bird Sanctuary
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 0
+remote: 0
+airport: { code: COK, name: Kochi, driveHours: 2 }
+railhead: { code: ALLP, name: Alappuzha, driveHours: 0.25 }
+about: Kerala's backwater heartland – houseboat cruises along palm-lined canals, paddy fields below sea level and Vembanad lake.
+note: Overnight houseboats stop cruising and moor at dusk, then sail again in the morning; choose a licensed operator.
+places:
+  - name: Houseboat cruise
+    type: Experience
+    desc: Day or overnight cruise on a kettuvallam with home-style Kerala meals.
+  - name: Kumarakom Bird Sanctuary
+    type: Wildlife
+    desc: Wooded sanctuary on the shore of Vembanad lake, good for herons, egrets and cormorants.
+  - name: Kuttanad paddy fields
+    type: Nature
+    desc: Region farming rice below sea level, best seen from a small canoe.
+  - name: Alappuzha Beach
+    type: Beach
+    desc: Town beach with the remains of an old pier and a lighthouse.
+  - name: Marari Beach
+    type: Beach
+    desc: Quiet fishing-village beach north of Alappuzha.
+  - name: Pathiramanal Island
+    type: Island
+    desc: Small bird-rich island in Vembanad lake, reached by boat.
+  - name: Ambalappuzha Sri Krishna Temple
+    type: Temple
+    desc: Kerala-style temple famous for its sweet milk payasam offering.
+  - name: Karimeen and toddy-shop fare
+    type: Food
+    desc: Pearl-spot fish, duck roast and tapioca in local eateries.
+source: https://en.wikipedia.org/wiki/Alappuzha
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Alappuzha_Boat_Beauty_W.jpg/1280px-Alappuzha_Boat_Beauty_W.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Alappuzha_Boat_Beauty_W.jpg
+  author: Augustus Binu/ facebook
+  licence: CC BY-SA 3.0
