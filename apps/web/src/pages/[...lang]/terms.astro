@@ -1,0 +1,51 @@
+---
+// /terms – plain-English terms of use (English; hi/ta fall back to English).
+import Base from "../../layouts/Base.astro";
+import { href, langFromParam, langPaths, t } from "../../i18n";
+export const getStaticPaths = langPaths;
+const lang = langFromParam(Astro.params.lang);
+const s = (k: string) => t(lang, `terms.${k}`);
+const sections: { id: string; items?: string[] }[] = [
+  { id: "approx", items: ["travel", "dates", "closures", "permits"] },
+  { id: "verify" },
+  { id: "bookings" },
+  { id: "content", items: ["lawful", "names", "remove", "feedback"] },
+  { id: "warranty" },
+  { id: "data" },
+  { id: "changes" },
+  { id: "contact" },
+];
+---
+<Base lang={lang} path="/terms" title={s("metaTitle")} description={s("metaDescription")}>
+  <article class="mx-auto max-w-2xl">
+    <h1 class="text-3xl font-extrabold tracking-tight">{s("title")}</h1>
+    <p class="mt-1 text-sm text-muted">{s("updated")}</p>
+
+    <section class="mt-6 rounded-2xl bg-gradient-to-br from-orange-50 to-amber-50 p-5 ring-1 ring-orange-200">
+      <h2 class="text-lg font-bold">{s("short.title")}</h2>
+      <p class="mt-2 leading-relaxed">{s("short.body")}</p>
+    </section>
+
+    {sections.map(({ id, items }) => (
+      <section class="mt-8" aria-labelledby={`t-${id}`}>
+        <h2 id={`t-${id}`} class="text-lg font-bold">{s(`${id}.title`)}</h2>
+        {items ? (
+          <>
+            <p class="mt-2 leading-relaxed">{s(`${id}.intro`)}</p>
+            <ul class="mt-2 list-disc space-y-1.5 pl-5 leading-relaxed">
+              {items.map((i) => <li>{s(`${id}.${i}`)}</li>)}
+            </ul>
+          </>
+        ) : (
+          <p class="mt-2 leading-relaxed">{s(`${id}.body`)}</p>
+        )}
+      </section>
+    ))}
+
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href={href("/feedback", lang)} class="inline-flex min-h-11 items-center rounded-full bg-brand px-5 font-semibold text-white hover:bg-brand-dark">{s("contact.cta")}</a>
+      <a href={href("/privacy", lang)} class="inline-flex min-h-11 items-center rounded-full px-5 font-semibold ring-1 ring-stone-300 hover:bg-stone-50">{s("privacyLink")}</a>
+      <a href="/attribution" class="inline-flex min-h-11 items-center rounded-full px-5 font-semibold ring-1 ring-stone-300 hover:bg-stone-50">{s("attributionLink")}</a>
+    </div>
+  </article>
+</Base>
