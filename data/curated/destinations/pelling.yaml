@@ -1,0 +1,53 @@
+id: pelling
+name: Pelling
+state: SK
+lat: 27.3
+lng: 88.23
+cat: [hills]
+interests: [heritage, relax, trekking, waterfalls]
+fit: { family: 4, friends: 4, couple: 5, solo: 4, kids: 3, seniors: 3 }
+best: [3, 4, 5, 10, 11, 12]
+peak: [4, 5, 10]
+highlights:
+  - months: [10, 11, 12]
+    tag: clear-views
+    text: Clearest views of Kanchenjunga at sunrise
+  - months: [3, 4]
+    tag: blooms
+    text: Rhododendrons in bloom on the forest slopes
+closures: []
+days: [2, 3]
+budget: 2
+stayAltitudeM: 2150
+remote: 1
+airport: { code: IXB, name: Bagdogra, driveHours: 6 }
+railhead: { code: NJP, name: New Jalpaiguri, driveHours: 6 }
+about: Quiet West Sikkim ridge town facing Kanchenjunga, with old monasteries, royal ruins and sacred lakes nearby.
+note: Mountain roads are slow and landslides can block them in the monsoon (June–September).
+places:
+  - name: Pemayangtse Monastery
+    type: Culture
+    desc: One of Sikkim's oldest monasteries, known for its carved wooden model of paradise.
+  - name: Rabdentse Ruins
+    type: Heritage
+    desc: Ruins of the second capital of the old Sikkim kingdom, reached by a forest walk.
+  - name: Pelling Skywalk and Chenrezig Statue
+    type: Viewpoint
+    desc: Glass-floored skywalk beside a tall statue of Chenrezig.
+  - name: Sangachoeling Monastery
+    type: Culture
+    desc: Hilltop monastery reached by a steep walk, with wide mountain views.
+  - name: Khecheopalri Lake
+    type: Lake
+    desc: Sacred lake in the forest, revered by Buddhists and Hindus.
+  - name: Kanchenjunga Falls
+    type: Waterfall
+    desc: Tall roadside waterfall, strongest after the monsoon.
+  - name: Rimbi Falls
+    type: Waterfall
+    desc: Waterfall near the Rimbi river on the way to Khecheopalri.
+  - name: Yuksom
+    type: Heritage
+    desc: Sikkim's first capital and the starting point of the Dzongri trek.
+source: https://en.wikipedia.org/wiki/Pelling
+verified: false

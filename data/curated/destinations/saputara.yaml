@@ -1,0 +1,49 @@
+id: saputara
+name: Saputara
+state: GJ
+lat: 20.58
+lng: 73.75
+cat: [hills]
+interests: [relax, waterfalls]
+fit: { family: 5, friends: 4, couple: 4, solo: 3, kids: 5, seniors: 4 }
+best: [7, 8, 9, 10, 11, 12, 1, 2]
+peak: [8, 10, 11, 5]
+highlights:
+  - months: [7, 8, 9]
+    tag: waterfalls
+    text: Gira Falls and hillside streams in full flow
+  - months: [8]
+    tag: monsoon
+    text: Saputara Monsoon Festival with cultural events around the lake
+closures: []
+days: [1, 2]
+budget: 1
+stayAltitudeM: 870
+remote: 0
+airport: { code: STV, name: Surat, driveHours: 4 }
+railhead: { code: NK, name: Nashik Road, driveHours: 2 }
+about: Gujarat's only real hill station in the Sahyadri forests of the Dangs – a lake, sunset points and tribal craft villages.
+places:
+  - name: Saputara Lake
+    type: Lake
+    desc: Central lake with boating and a lakeside promenade.
+  - name: Sunset Point
+    type: Viewpoint
+    desc: Ridge viewpoint reached by ropeway or a short walk.
+  - name: Governor's Hill
+    type: Viewpoint
+    desc: Flat-topped hill used for sunrise views over the Dang forests.
+  - name: Gira Falls
+    type: Waterfall
+    desc: Wide waterfall near Waghai, at its best in the monsoon.
+  - name: Artist Village
+    type: Culture
+    desc: Workshop space showcasing Warli painting and tribal crafts.
+  - name: Saputara Tribal Museum
+    type: Museum
+    desc: Small museum on the life and crafts of the Dang tribes.
+  - name: Vansda National Park
+    type: Wildlife
+    desc: Dense deciduous forest park on the way from Surat.
+source: https://en.wikipedia.org/wiki/Saputara
+verified: false

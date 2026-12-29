@@ -1,0 +1,51 @@
+id: gir
+name: Gir National Park
+state: GJ
+lat: 21.17
+lng: 70.6
+cat: [forest]
+interests: [wildlife]
+fit: { family: 5, friends: 4, couple: 4, solo: 4, kids: 5, seniors: 4 }
+best: [12, 1, 2, 3]
+peak: [10, 11, 12, 1]
+highlights:
+  - months: [3, 4, 5]
+    tag: wildlife
+    text: Hot, dry weeks when lions stay near waterholes – the best sighting odds
+closures:
+  - months: [7, 8, 9]
+    reason: Gir jungle safaris are closed from 16 June to 15 October for the monsoon
+    hard: true
+days: [1, 2]
+budget: 2
+stayAltitudeM: 150
+remote: 0.5
+airport: { code: RAJ, name: Rajkot, driveHours: 4 }
+railhead: { code: JND, name: Junagadh, driveHours: 1.5 }
+about: The only wild home of the Asiatic lion – dry teak forest with open-jeep safaris from Sasan Gir.
+note: April and May are very hot (above 40°C) but give good sightings. Diu airport is about 2.5 hours away.
+permits: Safari permits must be booked online in advance on the official Gir booking site; weekend and holiday slots sell out fast.
+places:
+  - name: Gir Jungle Trail safari
+    type: Wildlife
+    desc: Open-jeep safari on fixed routes for Asiatic lions, leopards and deer.
+  - name: Devalia Safari Park
+    type: Wildlife
+    desc: Fenced section of Gir with short bus safaris and near-certain lion sightings.
+  - name: Kamleshwar Dam
+    type: Dam
+    desc: Reservoir inside the park where marsh crocodiles bask on the banks.
+  - name: Sasan crocodile breeding centre
+    type: Wildlife
+    desc: Breeding centre for marsh crocodiles near the park entrance.
+  - name: Tulsishyam
+    type: Temple
+    desc: Krishna temple with hot springs deep in the Gir forest.
+  - name: Jambur Siddi village
+    type: Culture
+    desc: Village of the Siddi community, known for its African-origin dance.
+  - name: Uparkot Fort and Girnar, Junagadh
+    type: Fort
+    desc: Ancient fort and a holy mountain with thousands of steps, about 1.5 hours away.
+source: https://en.wikipedia.org/wiki/Gir_National_Park
+verified: false

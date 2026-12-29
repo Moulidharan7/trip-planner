@@ -1,0 +1,54 @@
+id: rann-of-kutch
+name: Rann of Kutch
+state: GJ
+lat: 23.83
+lng: 69.67
+cat: [desert]
+interests: [heritage, relax, food]
+fit: { family: 5, friends: 5, couple: 5, solo: 4, kids: 4, seniors: 4 }
+best: [11, 12, 1, 2]
+peak: [12, 1]
+highlights:
+  - months: [11, 12, 1, 2]
+    tag: festival
+    text: Rann Utsav – tent city, folk music and crafts at Dhordo (roughly November to February)
+  - months: [11, 12, 1, 2]
+    tag: clear-views
+    text: Full-moon nights on the white salt flats
+closures:
+  - months: [6, 7, 8, 9]
+    reason: The White Rann floods in the monsoon and loses its salt crust; the tent city is closed
+    hard: false
+days: [2, 3]
+budget: 2
+stayAltitudeM: 15
+remote: 0.5
+airport: { code: BHJ, name: Bhuj, driveHours: 1.5 }
+railhead: { code: BHUJ, name: Bhuj, driveHours: 1.5 }
+about: A vast white salt desert near the Pakistan border, best seen in winter with Kutch's palaces, craft villages and Harappan ruins nearby.
+note: Winter nights can be cold, while days get very hot from March onwards.
+permits: A permit is needed to enter the White Rann – get it online or at the Bhirandiyara check post on the way to Dhordo (carry photo ID).
+places:
+  - name: White Rann at Dhordo
+    type: Nature
+    desc: Endless salt flat that glows white at sunset and under the full moon.
+  - name: Kala Dungar
+    type: Viewpoint
+    desc: Highest point in Kutch with sweeping views across the Rann.
+  - name: Aina Mahal and Prag Mahal, Bhuj
+    type: Palace
+    desc: 18th-century mirror palace and a 19th-century Italian-Gothic palace in Bhuj.
+  - name: Kutch Museum
+    type: Museum
+    desc: Gujarat's oldest museum, with tribal artefacts and old coins.
+  - name: Bhujodi and Nirona craft villages
+    type: Culture
+    desc: Watch weaving, Rogan art and bell-making by local craft families.
+  - name: Dholavira
+    type: Heritage
+    desc: UNESCO-listed Harappan city on Khadir island, a long day trip.
+  - name: Mandvi Beach and Vijay Vilas Palace
+    type: Beach
+    desc: Quiet beach town with a royal summer palace and dhow-building yard.
+source: https://en.wikipedia.org/wiki/Rann_of_Kutch
+verified: false

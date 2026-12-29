@@ -1,0 +1,47 @@
+id: statue-of-unity
+name: Statue of Unity (Ekta Nagar)
+state: GJ
+lat: 21.84
+lng: 73.72
+cat: [plains]
+interests: [heritage, relax]
+fit: { family: 5, friends: 4, couple: 4, solo: 3, kids: 5, seniors: 4 }
+best: [10, 11, 12, 1, 2, 3]
+peak: [10, 11, 12]
+highlights:
+  - months: [8, 9]
+    tag: monsoon
+    text: Green Narmada valley; the Sardar Sarovar dam often overflows after heavy rain
+closures: []
+days: [1, 2]
+budget: 2
+stayAltitudeM: 50
+remote: 0
+airport: { code: BDQ, name: Vadodara, driveHours: 2 }
+railhead: { code: BRC, name: Vadodara Junction, driveHours: 2 }
+about: The world's tallest statue, of Sardar Vallabhbhai Patel, set beside the Sardar Sarovar dam with parks and a safari for families.
+note: The Statue of Unity is closed on Mondays; book viewing-gallery tickets online. Ekta Nagar also has its own railway station.
+places:
+  - name: Statue of Unity viewing gallery
+    type: Viewpoint
+    desc: Lift to a gallery inside the 182 m statue with views of the dam and valley.
+  - name: Sardar Sarovar Dam
+    type: Dam
+    desc: Massive concrete dam on the Narmada, one of India's largest.
+  - name: Valley of Flowers (Bharat Van)
+    type: Garden
+    desc: Landscaped flower garden along the river below the statue.
+  - name: Sardar Patel Zoological Park (Jungle Safari)
+    type: Wildlife
+    desc: Large zoo and safari park with Indian and exotic animals.
+  - name: Cactus Garden
+    type: Garden
+    desc: Glass dome and gardens with hundreds of cactus species.
+  - name: Arogya Van
+    type: Garden
+    desc: Garden of medicinal and wellness plants.
+  - name: Laser light and sound show
+    type: Experience
+    desc: Evening projection show on the statue telling Patel's story.
+source: https://en.wikipedia.org/wiki/Statue_of_Unity
+verified: false
