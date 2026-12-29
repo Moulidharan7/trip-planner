@@ -1,0 +1,55 @@
+id: jodhpur
+name: Jodhpur
+state: RJ
+lat: 26.28
+lng: 73.02
+cat: [ desert, plains ]
+interests: [ heritage, food ]
+fit: { family: 5, friends: 5, couple: 4, solo: 4, kids: 4, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 11, 12, 1 ]
+highlights:
+  - months: [ 10 ]
+    tag: festival
+    text: Rajasthan International Folk Festival (RIFF) at Mehrangarh Fort
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 230
+remote: 0
+airport: { code: JDH, name: Jodhpur, driveHours: 0.25 }
+railhead: { code: JU, name: Jodhpur Junction, driveHours: 0.25 }
+about: The 'Blue City' at the edge of the Thar – a mighty clifftop fort above indigo houses, stepwells and spicy Marwari food.
+note: Mehrangarh sits on a steep hill; there is a lift inside, but the old city lanes involve slopes and steps.
+places:
+  - name: Mehrangarh Fort
+    type: Fort
+    desc: Massive fort on a rocky outcrop with palace rooms, galleries and city views.
+  - name: Jaswant Thada
+    type: Heritage
+    desc: White-marble royal cenotaph beside a small lake below the fort.
+  - name: Umaid Bhawan Palace Museum
+    type: Palace
+    desc: Art-deco palace, part museum, part royal home and hotel.
+  - name: Clock Tower & Sardar Market
+    type: Shopping
+    desc: Old-city bazaar for spices, textiles and the famous makhaniya lassi.
+  - name: Toorji ka Jhalra
+    type: Heritage
+    desc: Restored 18th-century stepwell in the old city.
+  - name: Mandore Gardens
+    type: Garden
+    desc: Gardens with temple-like cenotaphs of the Marwar rulers.
+  - name: Rao Jodha Desert Rock Park
+    type: Nature
+    desc: Restored rocky desert landscape with walking trails below Mehrangarh.
+  - name: Blue City Walk
+    type: Culture
+    desc: Wander the blue-washed lanes of Brahmpuri around the fort.
+source: https://en.wikipedia.org/wiki/Jodhpur
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/9/99/Mehrangarh_Fort_sanhita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Mehrangarh_Fort_sanhita.jpg
+  author: Sanhitasinha
+  licence: CC BY-SA 4.0

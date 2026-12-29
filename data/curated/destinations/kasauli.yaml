@@ -1,0 +1,52 @@
+id: kasauli
+name: Kasauli
+state: HP
+lat: 30.90
+lng: 76.96
+cat: [ hills ]
+interests: [ relax ]
+fit: { family: 5, friends: 4, couple: 5, solo: 4, kids: 5, seniors: 4 }
+best: [ 3, 4, 5, 6, 9, 10, 11, 12 ]
+peak: [ 5, 6, 12 ]
+highlights:
+  - months: [ 10, 11 ]
+    tag: clear-views
+    text: Crisp post-monsoon air with long views over the plains
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 1800
+remote: 0
+airport: { code: IXC, name: Chandigarh, driveHours: 1.5 }
+railhead: { code: KLK, name: Kalka, driveHours: 1 }
+about: Small, quiet colonial cantonment among pine and oak forest – easy weekend escape from Chandigarh and Delhi.
+note: Monkey Point lies inside an Air Force station – carry photo ID; cameras and phones may be restricted.
+places:
+  - name: Monkey Point
+    type: Viewpoint
+    desc: Highest point of Kasauli with a small Hanuman temple and wide views.
+  - name: Christ Church
+    type: Heritage
+    desc: 19th-century church with stained-glass windows on the Mall.
+  - name: Gilbert Trail
+    type: Nature
+    desc: Easy cliffside walking trail through pine forest, good for birdwatching.
+  - name: Sunset Point
+    type: Viewpoint
+    desc: Popular evening spot looking out over the plains.
+  - name: Mall Road
+    type: Shopping
+    desc: Short, quiet Mall with old bakeries and shops.
+  - name: Kalka–Shimla Railway
+    type: Experience
+    desc: UNESCO toy train that stops at nearby Dharampur, below Kasauli.
+  - name: Timber Trail, Parwanoo
+    type: Adventure
+    desc: Cable car ride over a deep valley, about 30 km away.
+source: https://en.wikipedia.org/wiki/Kasauli
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kasauli_hills.jpg/1280px-Kasauli_hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Kasauli_hills.jpg
+  author: Vijitgrover77
+  licence: CC BY-SA 4.0

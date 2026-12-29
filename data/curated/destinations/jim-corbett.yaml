@@ -1,0 +1,55 @@
+id: jim-corbett
+name: Jim Corbett National Park
+state: UK
+lat: 29.39
+lng: 79.13
+cat: [ forest ]
+interests: [ wildlife, adventure, relax ]
+fit: { family: 5, friends: 5, couple: 4, solo: 3, kids: 5, seniors: 4 }
+best: [ 11, 12, 1, 2, 3, 4, 5, 6 ]
+peak: [ 5, 6, 12 ]
+highlights:
+  - months: [ 3, 4, 5 ]
+    tag: wildlife
+    text: Dry season – elephants along the Ramganga and better chances of tiger sightings
+closures:
+  - months: [ 7, 8, 9 ]
+    reason: Most safari zones (Dhikala, Bijrani, Durga Devi) shut for the monsoon; Jhirna and Dhela usually stay open
+    hard: false
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 345
+remote: 0
+airport: { code: PGH, name: Pantnagar, driveHours: 2.5 }
+railhead: { code: RMR, name: Ramnagar, driveHours: 0.25 }
+about: India's oldest national park (1936) in the Himalayan foothills – sal forest, grasslands and river valleys with tigers, elephants and 500-plus bird species.
+note: Dhikala opens roughly mid-November to mid-June and its forest lodges book out months ahead – use the official Corbett booking portal.
+places:
+  - name: Dhikala Zone
+    type: Wildlife
+    desc: The park's heart – wide grasslands on the Ramganga with overnight forest lodges.
+  - name: Bijrani Zone
+    type: Wildlife
+    desc: Popular day-safari zone of sal forest and open meadows near Ramnagar.
+  - name: Jhirna Zone
+    type: Wildlife
+    desc: Southern zone that usually stays open all year, good for elephants and sloth bears.
+  - name: Garjia Devi Temple
+    type: Temple
+    desc: Temple perched on a large rock in the middle of the Kosi river.
+  - name: Corbett Falls
+    type: Waterfall
+    desc: Waterfall in a forest glade near Kaladhungi, a short walk from the road.
+  - name: Corbett Museum, Kaladhungi
+    type: Museum
+    desc: Jim Corbett's former winter home with his belongings and stories.
+  - name: Kosi River
+    type: Nature
+    desc: Riverside walks, birdwatching and relaxed resort stays along the park edge.
+source: https://en.wikipedia.org/wiki/Jim_Corbett_National_Park
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/7/78/Bengal-Tiger_Corbett_Uttarakhand_Dec-2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Bengal-Tiger_Corbett_Uttarakhand_Dec-2013.jpg
+  author: Soumyajit Nandy
+  licence: CC BY-SA 3.0

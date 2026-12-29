@@ -1,0 +1,58 @@
+id: jibhi
+name: Jibhi & Tirthan Valley
+state: HP
+lat: 31.59
+lng: 77.36
+cat: [ hills, forest ]
+interests: [ relax, trekking, waterfalls ]
+fit: { family: 4, friends: 5, couple: 5, solo: 5, kids: 3, seniors: 3 }
+best: [ 3, 4, 5, 6, 9, 10, 11 ]
+peak: [ 5, 6, 10 ]
+highlights:
+  - months: [ 1, 2 ]
+    tag: snow
+    text: Snow on Jalori Pass and often in the village itself
+  - months: [ 10, 11 ]
+    tag: clear-views
+    text: Clear autumn weather for treks to Serolsar Lake and Raghupur Fort
+closures:
+  - months: [ 1, 2 ]
+    reason: Jalori Pass road is often blocked by snow (sometimes from December to March)
+    hard: false
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 1800
+remote: 0.5
+airport: { code: KUU, name: Kullu (Bhuntar), driveHours: 2 }
+railhead: { code: CDG, name: Chandigarh, driveHours: 7 }
+about: Quiet villages of wooden homestays, trout streams and pine forest in the Banjar valley – gateway to the Great Himalayan National Park.
+permits: Treks into the Great Himalayan National Park need a park entry permit from the park office.
+places:
+  - name: Jibhi Waterfall
+    type: Waterfall
+    desc: Small waterfall in the forest, a short walk from the village.
+  - name: Jalori Pass
+    type: Viewpoint
+    desc: Mountain pass at about 3,100 m with wide views and a small temple.
+  - name: Serolsar Lake
+    type: Lake
+    desc: Quiet forest lake reached by an easy 5 km trail from Jalori Pass.
+  - name: Raghupur Fort
+    type: Fort
+    desc: Ruins on a grassy ridge, a 3 km hike from Jalori Pass, with panoramic views.
+  - name: Chehni Kothi
+    type: Heritage
+    desc: Tall old tower built of stone and wood in traditional kath-kuni style.
+  - name: Great Himalayan National Park
+    type: Wildlife
+    desc: UNESCO-listed park entered via Gushaini in the Tirthan valley, for multi-day treks.
+  - name: Tirthan River
+    type: Nature
+    desc: Clear trout river lined with riverside homestays and walking trails.
+source: https://en.wikipedia.org/wiki/Great_Himalayan_National_Park
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Himalayn_National_Park_01.jpg/1280px-Himalayn_National_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Himalayn_National_Park_01.jpg
+  author: Suresh Karia
+  licence: CC BY-SA 4.0

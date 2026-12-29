@@ -1,0 +1,58 @@
+id: amritsar
+name: Amritsar
+state: PB
+lat: 31.63
+lng: 74.87
+cat: [ plains ]
+interests: [ pilgrimage, heritage, food ]
+fit: { family: 5, friends: 5, couple: 4, solo: 5, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 10, 11, 12 ]
+highlights:
+  - months: [ 10, 11 ]
+    tag: festival
+    text: Bandi Chhor Divas and Diwali – the Golden Temple glows with lamps and fireworks
+  - months: [ 4 ]
+    tag: festival
+    text: Vaisakhi celebrations at the Golden Temple
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 230
+remote: 0
+airport: { code: ATQ, name: Amritsar, driveHours: 0.5 }
+railhead: { code: ASR, name: Amritsar Junction, driveHours: 0.25 }
+about: Spiritual heart of Sikhism – the shimmering Golden Temple, its free community kitchen, moving history and legendary Punjabi food.
+note: Cover your head and remove shoes at the Golden Temple. For the Attari–Wagah ceremony, reach 1–2 hours before sunset and carry ID.
+places:
+  - name: Golden Temple (Harmandir Sahib)
+    type: Temple
+    desc: Gilded shrine in a sacred pool – visit both at dawn and when lit up at night.
+  - name: Guru ka Langar
+    type: Experience
+    desc: Free community kitchen serving tens of thousands of meals a day – volunteer or eat.
+  - name: Jallianwala Bagh
+    type: Heritage
+    desc: Memorial garden at the site of the 1919 massacre.
+  - name: Partition Museum
+    type: Museum
+    desc: Oral histories and objects from the 1947 Partition, in the Town Hall.
+  - name: Attari–Wagah Border Ceremony
+    type: Experience
+    desc: Evening flag-lowering ceremony at the India–Pakistan border, about 30 km away.
+  - name: Gobindgarh Fort
+    type: Fort
+    desc: Restored 18th-century fort with shows and Punjabi food stalls.
+  - name: Durgiana Temple
+    type: Temple
+    desc: Hindu temple in a lake, built in a style similar to the Golden Temple.
+  - name: Amritsari Kulcha Trail
+    type: Food
+    desc: Stuffed kulchas, lassi and jalebis in the old-city dhabas.
+source: https://en.wikipedia.org/wiki/Amritsar
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Golden_Temple_Amritsar_Gurudwara_%28cropped%29.jpg/1280px-Golden_Temple_Amritsar_Gurudwara_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Golden_Temple_Amritsar_Gurudwara_(cropped).jpg
+  author: Shubhashish
+  licence: CC BY-SA 4.0

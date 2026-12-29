@@ -1,0 +1,52 @@
+id: bandhavgarh
+name: Bandhavgarh National Park
+state: MP
+lat: 23.70
+lng: 80.96
+cat: [ forest ]
+interests: [ wildlife, heritage ]
+fit: { family: 4, friends: 4, couple: 4, solo: 3, kids: 4, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3, 4, 5 ]
+peak: [ 12, 1, 4, 5 ]
+highlights:
+  - months: [ 3, 4, 5 ]
+    tag: wildlife
+    text: Hot months with thinning foliage – peak season for tiger sightings
+closures:
+  - months: [ 7, 8, 9 ]
+    reason: Core zones closed for the monsoon (about 1 July to 30 September); only limited buffer-zone safaris
+    hard: false
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 450
+remote: 0.5
+airport: { code: JLR, name: Jabalpur, driveHours: 4.5 }
+railhead: { code: UMR, name: Umaria, driveHours: 1 }
+about: Compact park of rocky hills, sal forest and meadows below an ancient fort, known for one of the highest densities of tigers in India.
+note: Safari permits are released online by MP Forest and go fast. MP parks usually run no afternoon safari on Wednesdays and close on Holi and Diwali.
+places:
+  - name: Tala Zone
+    type: Wildlife
+    desc: The most famous core zone, with meadows, streams and the fort hill.
+  - name: Magadhi Zone
+    type: Wildlife
+    desc: Core zone with grasslands and good chances of tigers and leopards.
+  - name: Khitauli Zone
+    type: Wildlife
+    desc: Quieter core zone with dense forest and rich birdlife.
+  - name: Bandhavgarh Fort
+    type: Fort
+    desc: Ancient hilltop fort inside the park; access is restricted and depends on forest rules.
+  - name: Shesh Shaiya
+    type: Heritage
+    desc: Large stone statue of Vishnu reclining on a serpent, at the source of a spring.
+  - name: Baghel Museum, Tala
+    type: Museum
+    desc: Small museum with belongings of the former rulers of Rewa.
+source: https://en.wikipedia.org/wiki/Bandhavgarh_National_Park
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Tigress_in_Bandhavgarh_NP.jpg/1280px-Tigress_in_Bandhavgarh_NP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Tigress_in_Bandhavgarh_NP.jpg
+  author: Archith
+  licence: CC BY-SA 3.0

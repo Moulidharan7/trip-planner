@@ -1,0 +1,58 @@
+id: jaisalmer
+name: Jaisalmer
+state: RJ
+lat: 26.91
+lng: 70.91
+cat: [ desert ]
+interests: [ heritage, adventure ]
+fit: { family: 4, friends: 5, couple: 5, solo: 4, kids: 4, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 11, 12, 1 ]
+highlights:
+  - months: [ 1, 2 ]
+    tag: festival
+    text: Desert Festival with camel races, folk music and events at the Sam dunes
+closures:
+  - months: [ 5, 6, 7, 8 ]
+    reason: Extreme heat; many desert camps around Sam and Khuri close for the season
+    hard: false
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 230
+remote: 0.5
+airport: { code: JDH, name: Jodhpur, driveHours: 5 }
+railhead: { code: JSM, name: Jaisalmer, driveHours: 0.25 }
+about: The 'Golden City' deep in the Thar – a living sandstone fort, carved havelis and nights under the stars on the dunes.
+note: Jaisalmer's own airport has limited, mostly winter-season flights. Summer days can exceed 45°C.
+places:
+  - name: Jaisalmer Fort (Sonar Qila)
+    type: Fort
+    desc: Golden sandstone fort where people still live, with shops, temples and guesthouses inside.
+  - name: Patwon ki Haveli
+    type: Heritage
+    desc: Cluster of five merchant mansions with lace-like stone carving.
+  - name: Gadisar Lake
+    type: Lake
+    desc: Old reservoir lined with shrines and ghats, lovely at sunrise.
+  - name: Sam Sand Dunes
+    type: Experience
+    desc: Camel or jeep rides on the dunes and an overnight desert camp, about 40 km out.
+  - name: Kuldhara
+    type: Heritage
+    desc: Abandoned village of the Paliwal community, surrounded by local legends.
+  - name: Bada Bagh
+    type: Heritage
+    desc: Hillock of royal cenotaphs, a favourite sunset spot.
+  - name: Jain Temples in the Fort
+    type: Temple
+    desc: Group of intricately carved Jain temples from the 12th–16th centuries.
+  - name: Desert National Park
+    type: Wildlife
+    desc: Protected Thar grassland, home to the rare great Indian bustard.
+source: https://en.wikipedia.org/wiki/Jaisalmer
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Jaisalmer_Fort.jpg/1280px-Jaisalmer_Fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Jaisalmer_Fort.jpg
+  author: Adrian Sulc
+  licence: CC BY-SA 3.0

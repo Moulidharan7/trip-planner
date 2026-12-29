@@ -1,0 +1,57 @@
+id: udaipur
+name: Udaipur
+state: RJ
+lat: 24.58
+lng: 73.68
+cat: [ plains ]
+interests: [ heritage, relax, food ]
+fit: { family: 5, friends: 4, couple: 5, solo: 4, kids: 4, seniors: 4 }
+best: [ 9, 10, 11, 12, 1, 2, 3 ]
+peak: [ 10, 11, 12, 1 ]
+highlights:
+  - months: [ 7, 8, 9 ]
+    tag: monsoon
+    text: Lakes refill and the surrounding Aravalli hills turn green
+  - months: [ 3, 4 ]
+    tag: festival
+    text: Mewar Festival and Gangaur processions to Lake Pichola
+closures: []
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 580
+remote: 0
+airport: { code: UDR, name: Udaipur (Dabok), driveHours: 0.5 }
+railhead: { code: UDZ, name: Udaipur City, driveHours: 0.25 }
+about: The 'City of Lakes' – marble palaces reflected in Lake Pichola, rooftop cafés and Aravalli sunsets.
+places:
+  - name: City Palace
+    type: Palace
+    desc: Sprawling lakeside palace complex with museums, courtyards and balconies.
+  - name: Lake Pichola Boat Ride
+    type: Lake
+    desc: Evening boat ride past the ghats, Lake Palace and old havelis.
+  - name: Jag Mandir
+    type: Island
+    desc: Island palace on Lake Pichola reached by boat.
+  - name: Sajjangarh (Monsoon Palace)
+    type: Viewpoint
+    desc: Hilltop palace with panoramic sunset views over the lakes.
+  - name: Saheliyon-ki-Bari
+    type: Garden
+    desc: 18th-century garden with fountains, lotus pools and marble elephants.
+  - name: Fateh Sagar Lake
+    type: Lake
+    desc: Lively lakeside promenade with boating and street food.
+  - name: Bagore ki Haveli
+    type: Culture
+    desc: Restored haveli museum with an evening Rajasthani folk-dance show.
+  - name: Jagdish Temple
+    type: Temple
+    desc: Carved 17th-century Vishnu temple near the City Palace.
+source: https://en.wikipedia.org/wiki/Udaipur
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Evening_view%2C_City_Palace%2C_Udaipur.jpg/1280px-Evening_view%2C_City_Palace%2C_Udaipur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Evening_view,_City_Palace,_Udaipur.jpg
+  author: Geri from Biel/Bienne, Schweiz
+  licence: CC BY-SA 2.0

@@ -1,0 +1,61 @@
+id: chopta
+name: Chopta (Tungnath)
+state: UK
+lat: 30.48
+lng: 79.20
+cat: [ hills, forest ]
+interests: [ trekking, pilgrimage, snow ]
+fit: { family: 3, friends: 5, couple: 4, solo: 5, kids: 2, seniors: 1 }
+best: [ 4, 5, 6, 9, 10, 11, 12 ]
+peak: [ 5, 6, 10 ]
+highlights:
+  - months: [ 3, 4 ]
+    tag: blooms
+    text: Rhododendron forests in bloom on the way up to Tungnath
+  - months: [ 12, 1, 2, 3 ]
+    tag: snow
+    text: Snow treks to Tungnath and Chandrashila (the road can close after heavy snow)
+  - months: [ 10, 11 ]
+    tag: clear-views
+    text: Crisp views of Chaukhamba, Nanda Devi and Trishul from Chandrashila
+closures:
+  - months: [ 12, 1, 2, 3, 4 ]
+    reason: Tungnath temple is shut for winter (around early November to late April/May); the deity moves to Makkumath
+    hard: false
+  - months: [ 7, 8 ]
+    reason: Monsoon landslides often disrupt roads in the Rudraprayag district
+    hard: false
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 2700
+remote: 1
+airport: { code: DED, name: Dehradun (Jolly Grant), driveHours: 7 }
+railhead: { code: RKSH, name: Rishikesh, driveHours: 6.5 }
+about: Meadows and rhododendron forest in the Kedarnath Wildlife Sanctuary – base for the climb to Tungnath, the highest Shiva temple in the world.
+note: Tungnath is a steep 3.5 km trek from Chopta, with Chandrashila (about 4,000 m) another 1.5 km above. Stays are basic camps and lodges; mobile network and ATMs are scarce.
+places:
+  - name: Tungnath Temple
+    type: Temple
+    desc: One of the Panch Kedar shrines at about 3,680 m, reached by a steep paved trail.
+  - name: Chandrashila Summit
+    type: Viewpoint
+    desc: Rocky summit above Tungnath with a 360° Himalayan panorama at sunrise.
+  - name: Deoria Tal
+    type: Lake
+    desc: Forest lake reflecting the Chaukhamba peaks, a 2.5 km hike from Sari village.
+  - name: Chopta Bugyals
+    type: Nature
+    desc: Rolling alpine meadows ringed by oak, deodar and rhododendron.
+  - name: Kedarnath Wildlife Sanctuary
+    type: Wildlife
+    desc: Protected forest home to musk deer, Himalayan monal and many birds.
+  - name: Omkareshwar Temple, Ukhimath
+    type: Temple
+    desc: Winter seat of Kedarnath and Madhyamaheshwar on the drive in.
+source: https://en.wikipedia.org/wiki/Chopta
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Chopta%2C_starting_point_for_treks_to_Tungnath_and_Chandrashila.jpg/1280px-Chopta%2C_starting_point_for_treks_to_Tungnath_and_Chandrashila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Chopta,_starting_point_for_treks_to_Tungnath_and_Chandrashila.jpg
+  author: Alok
+  licence: CC BY-SA 3.0

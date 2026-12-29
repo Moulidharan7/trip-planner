@@ -1,0 +1,55 @@
+id: ranthambore
+name: Ranthambore
+state: RJ
+lat: 26.02
+lng: 76.35
+cat: [ forest ]
+interests: [ wildlife, heritage ]
+fit: { family: 4, friends: 4, couple: 4, solo: 3, kids: 4, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3, 4, 5 ]
+peak: [ 10, 12, 1 ]
+highlights:
+  - months: [ 3, 4, 5 ]
+    tag: wildlife
+    text: Hot, dry months when tigers gather near waterholes – the best odds of a sighting
+closures:
+  - months: [ 7, 8, 9 ]
+    reason: Core safari zones are closed for the monsoon (roughly July–September); some buffer zones may stay open
+    hard: false
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 260
+remote: 0
+airport: { code: JAI, name: Jaipur, driveHours: 3 }
+railhead: { code: SWM, name: Sawai Madhopur, driveHours: 0.25 }
+about: Dry deciduous forest with lakes, ruins and a thousand-year-old fort – one of the best places in India to see wild tigers.
+note: Safari seats (jeep or canter) sell out – book early on the official Rajasthan forest booking site.
+places:
+  - name: Tiger Safari
+    type: Wildlife
+    desc: Morning and afternoon jeep or canter safaris through allotted park zones.
+  - name: Ranthambore Fort
+    type: Fort
+    desc: UNESCO-listed hill fort inside the park with views over the forest.
+  - name: Trinetra Ganesh Temple
+    type: Temple
+    desc: Ancient Ganesha temple within the fort, visited by a steady stream of pilgrims.
+  - name: Padam Talao & Jogi Mahal
+    type: Lake
+    desc: The park's largest lake, edged by an old hunting lodge and a giant banyan.
+  - name: Rajbagh Talao
+    type: Lake
+    desc: Lake with crumbling pavilions – a classic spot for tiger photographs.
+  - name: Surwal Lake
+    type: Lake
+    desc: Seasonal lake outside the park, good for winter birdwatching.
+  - name: Dastkar Ranthambhore
+    type: Shopping
+    desc: Village crafts cooperative selling block prints and textiles.
+source: https://en.wikipedia.org/wiki/Ranthambore_National_Park
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ranthambore_National_Park.JPG/1280px-Ranthambore_National_Park.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Ranthambore_National_Park.JPG
+  author: THerrington
+  licence: CC BY-SA 3.0

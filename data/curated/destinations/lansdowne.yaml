@@ -1,0 +1,49 @@
+id: lansdowne
+name: Lansdowne
+state: UK
+lat: 29.83
+lng: 78.68
+cat: [ hills, forest ]
+interests: [ relax ]
+fit: { family: 5, friends: 4, couple: 5, solo: 4, kids: 4, seniors: 4 }
+best: [ 3, 4, 5, 6, 9, 10, 11, 12 ]
+peak: [ 5, 6, 12 ]
+highlights:
+  - months: [ 10, 11 ]
+    tag: clear-views
+    text: Clear autumn days with Himalayan peaks visible from Tip-n-Top
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 1700
+remote: 0
+airport: { code: DED, name: Dehradun (Jolly Grant), driveHours: 4.5 }
+railhead: { code: KTW, name: Kotdwar, driveHours: 1.5 }
+about: Peaceful army cantonment of the Garhwal Rifles among oak and pine – walks, old churches and no commercial bustle.
+note: A quiet town with few late-night options. Monsoon (July–August) can bring landslides on the Kotdwar road.
+places:
+  - name: Tip-n-Top
+    type: Viewpoint
+    desc: Ridge-top viewpoint with Himalayan panoramas on clear days.
+  - name: Bhulla Tal
+    type: Lake
+    desc: Small army-maintained lake with paddle boats and a garden.
+  - name: St Mary's Church
+    type: Heritage
+    desc: Old stone church from the 1890s, now housing a small exhibition.
+  - name: Darwan Singh Regimental Museum
+    type: Museum
+    desc: Museum of the Garhwal Rifles with medals, weapons and history.
+  - name: Tarkeshwar Mahadev Temple
+    type: Temple
+    desc: Shiva temple deep in deodar forest, about 35 km away.
+  - name: Kaleshwar Mahadev Temple
+    type: Temple
+    desc: Old Shiva temple in town, revered by the Garhwal Rifles.
+source: https://en.wikipedia.org/wiki/Lansdowne,_India
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Lansdowne_Landscape.jpg/1280px-Lansdowne_Landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Lansdowne_Landscape.jpg
+  author: Ravi krishnan gupta
+  licence: CC BY-SA 4.0

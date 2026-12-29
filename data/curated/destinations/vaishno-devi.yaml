@@ -1,0 +1,56 @@
+id: vaishno-devi
+name: Vaishno Devi (Katra)
+state: JK
+lat: 32.99
+lng: 74.93
+cat: [ hills ]
+interests: [ pilgrimage, trekking ]
+fit: { family: 4, friends: 4, couple: 3, solo: 4, kids: 3, seniors: 3 }
+best: [ 3, 4, 5, 9, 10, 11 ]
+peak: [ 5, 6, 10, 12 ]
+highlights:
+  - months: [ 3, 4, 10 ]
+    tag: festival
+    text: Navratri – the shrine is decorated and at its busiest
+closures:
+  - months: [ 7, 8 ]
+    reason: Heavy monsoon rain can trigger landslides and temporarily halt the yatra
+    hard: false
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 750
+remote: 0
+airport: { code: IXJ, name: Jammu, driveHours: 1.5 }
+railhead: { code: SVDK, name: Shri Mata Vaishno Devi Katra, driveHours: 0.25 }
+about: Revered cave shrine of the Mother Goddess on the Trikuta hills, reached by a well-paved uphill trek of about 13 km from Katra.
+note: The track is open day and night. Ponies, palkis, battery cars (Ardhkuwari to Bhawan) and helicopters (Katra to Sanjichhat) help those who cannot walk the whole way. Winters are cold at the Bhawan.
+permits: A yatra registration (RFID card) is mandatory – register online or at the counters in Katra before starting.
+places:
+  - name: Holy Cave (Bhawan)
+    type: Temple
+    desc: The main shrine at about 1,600 m with the three natural rock forms of the goddess.
+  - name: Banganga
+    type: Temple
+    desc: Start of the trek, with a stream and temple where pilgrims pause.
+  - name: Ardhkuwari
+    type: Cave
+    desc: Midway shrine with the narrow Garbh Joon cave.
+  - name: Bhairon Temple
+    type: Temple
+    desc: Shrine above the Bhawan, traditionally visited to complete the yatra.
+  - name: Bhawan–Bhairon Ropeway
+    type: Experience
+    desc: Short cable car that saves the steep climb from the Bhawan to Bhairon.
+  - name: Katra–Sanjichhat Helicopter
+    type: Experience
+    desc: Quick shuttle that cuts most of the trek – book well ahead on the shrine board site.
+  - name: Shiv Khori
+    type: Cave
+    desc: Cave shrine of Shiva in Reasi district, a long day trip from Katra.
+source: https://en.wikipedia.org/wiki/Vaishno_Devi_Temple
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b0/Snowfall_in_Vaishno_Devi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Snowfall_in_Vaishno_Devi.jpg
+  author: Yatin. 123
+  licence: CC BY-SA 4.0

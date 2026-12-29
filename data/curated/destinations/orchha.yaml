@@ -1,0 +1,49 @@
+id: orchha
+name: Orchha
+state: MP
+lat: 25.35
+lng: 78.64
+cat: [ plains ]
+interests: [ heritage, relax ]
+fit: { family: 4, friends: 4, couple: 5, solo: 4, kids: 3, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights: []
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 230
+remote: 0
+airport: { code: GWL, name: Gwalior, driveHours: 2.5 }
+railhead: { code: VGLJ, name: Jhansi, driveHours: 0.5 }
+about: A quiet riverside town of Bundela palaces, towering temples and royal cenotaphs on the Betwa.
+note: Easy to pair with Khajuraho or Gwalior. Ram Raja Temple follows fixed darshan hours.
+places:
+  - name: Jahangir Mahal
+    type: Palace
+    desc: Multi-storey palace built for Emperor Jahangir's visit, with rooftop views.
+  - name: Raja Mahal
+    type: Palace
+    desc: Older palace with well-preserved religious murals inside.
+  - name: Ram Raja Temple
+    type: Temple
+    desc: The only temple where Ram is worshipped as a king, with a guard of honour.
+  - name: Chaturbhuj Temple
+    type: Temple
+    desc: Soaring temple on a high plinth – climb up for views of the town.
+  - name: Chhatris on the Betwa
+    type: Heritage
+    desc: Row of royal cenotaphs along the river, best at sunset.
+  - name: Laxmi Narayan Temple
+    type: Temple
+    desc: Hilltop temple-fort known for its colourful wall paintings.
+  - name: Orchha Wildlife Sanctuary
+    type: Wildlife
+    desc: Forested island between the Betwa and Jamni rivers with trails and birdlife.
+source: https://en.wikipedia.org/wiki/Orchha
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Chaturbhuj_Temple%2C_Orchha.jpg/1280px-Chaturbhuj_Temple%2C_Orchha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Chaturbhuj_Temple,_Orchha.jpg
+  author: Yann (talk)
+  licence: CC BY-SA 4.0

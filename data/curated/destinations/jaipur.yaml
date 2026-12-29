@@ -1,0 +1,58 @@
+id: jaipur
+name: Jaipur
+state: RJ
+lat: 26.92
+lng: 75.82
+cat: [ plains ]
+interests: [ heritage, food ]
+fit: { family: 5, friends: 5, couple: 5, solo: 4, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 10, 11, 12, 1 ]
+highlights:
+  - months: [ 1 ]
+    tag: festival
+    text: Jaipur Literature Festival draws writers and readers from around the world
+  - months: [ 7, 8 ]
+    tag: festival
+    text: Teej procession through the old city during the monsoon
+closures: []
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 430
+remote: 0
+airport: { code: JAI, name: Jaipur, driveHours: 0.5 }
+railhead: { code: JP, name: Jaipur Junction, driveHours: 0.25 }
+about: Rajasthan's 'Pink City' – hilltop forts, royal palaces, an 18th-century observatory and bazaars full of block prints and gems.
+note: April–June regularly crosses 40°C; plan sightseeing for mornings and evenings.
+places:
+  - name: Amber Fort
+    type: Fort
+    desc: Hilltop palace-fort with mirror halls and courtyards above Maota Lake.
+  - name: Hawa Mahal
+    type: Palace
+    desc: Honeycomb pink facade with hundreds of small windows – best seen in morning light.
+  - name: City Palace
+    type: Palace
+    desc: Royal residence and museum with textiles, arms and ornate gateways.
+  - name: Jantar Mantar
+    type: Heritage
+    desc: UNESCO-listed set of giant stone astronomical instruments.
+  - name: Nahargarh Fort
+    type: Viewpoint
+    desc: Ridge-top fort with sweeping sunset views over the city.
+  - name: Jal Mahal
+    type: Palace
+    desc: Palace standing in the middle of Man Sagar Lake, viewed from the shore.
+  - name: Albert Hall Museum
+    type: Museum
+    desc: Indo-Saracenic building housing the state museum, lit up at night.
+  - name: Johari & Bapu Bazaar
+    type: Shopping
+    desc: Old-city markets for jewellery, block-printed fabric and mojris.
+source: https://en.wikipedia.org/wiki/Jaipur
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/1280px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg
+  author: Chainwit.
+  licence: CC BY-SA 4.0

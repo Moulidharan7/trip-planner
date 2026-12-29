@@ -1,0 +1,62 @@
+id: kedarnath
+name: Kedarnath
+state: UK
+lat: 30.73
+lng: 79.07
+cat: [ hills ]
+interests: [ pilgrimage, trekking ]
+fit: { family: 3, friends: 4, couple: 3, solo: 4, kids: 1, seniors: 2 }
+best: [ 5, 6, 9, 10 ]
+peak: [ 5, 6 ]
+highlights:
+  - months: [ 9, 10 ]
+    tag: clear-views
+    text: Post-monsoon skies with clear views of the Kedarnath peaks and thinner crowds
+closures:
+  - months: [ 11, 12, 1, 2, 3, 4 ]
+    reason: Temple shut for winter – it closes on Bhai Dooj (Oct/Nov) and reopens around Akshaya Tritiya (late April/May); worship moves to Ukhimath
+    hard: true
+  - months: [ 7, 8 ]
+    reason: Monsoon landslides often block the road or trek and the yatra may be paused
+    hard: false
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 3580
+remote: 1.5
+airport: { code: DED, name: Dehradun (Jolly Grant), driveHours: 8.5 }
+railhead: { code: RKSH, name: Rishikesh, driveHours: 8 }
+about: One of the 12 Jyotirlingas and a Char Dham shrine, an ancient stone temple at about 3,580 m reached by a long uphill trek from Gaurikund.
+note: The trek from Gaurikund is about 16 km one way and steep; ponies, palkis and helicopter shuttles (from the Guptkashi–Phata area) are available. Nights are cold even in June – acclimatise and carry warm layers. Not ideal for small children or people with heart or lung problems.
+permits: Free, mandatory Char Dham yatra registration with Uttarakhand Tourism. Helicopter tickets are sold only via the official IRCTC HeliYatra site – beware of fake sellers.
+places:
+  - name: Kedarnath Temple
+    type: Temple
+    desc: Grey-stone temple to Shiva set against snow peaks, open roughly from late April/May to October/November.
+  - name: Gaurikund
+    type: Temple
+    desc: Village with a hot spring and Gauri temple, where the trek begins.
+  - name: Bhairavnath Temple
+    type: Temple
+    desc: Small shrine on a ridge above Kedarnath, a short steep climb for valley views.
+  - name: Adi Shankaracharya Samadhi
+    type: Heritage
+    desc: Memorial and statue of the sage behind the main temple.
+  - name: Chorabari Tal (Gandhi Sarovar)
+    type: Lake
+    desc: Glacial lake about 3 km above Kedarnath, for fit and acclimatised walkers.
+  - name: Vasuki Tal
+    type: Lake
+    desc: High-altitude lake around 4,100 m – a tough full-day trek for experienced trekkers only.
+  - name: Triyuginarayan Temple
+    type: Temple
+    desc: Temple with an ever-burning fire where Shiva and Parvati are said to have married, near Sonprayag.
+  - name: Guptkashi
+    type: Temple
+    desc: Town with the Vishwanath temple and a common base for helicopter shuttles.
+source: https://en.wikipedia.org/wiki/Kedarnath_Temple
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kedarnath_Temple_in_Rainy_season.jpg/1280px-Kedarnath_Temple_in_Rainy_season.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_in_Rainy_season.jpg
+  author: Shivam Kumar 766
+  licence: CC BY-SA 4.0

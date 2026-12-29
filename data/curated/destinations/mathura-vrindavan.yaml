@@ -1,0 +1,58 @@
+id: mathura-vrindavan
+name: Mathura & Vrindavan
+state: UP
+lat: 27.49
+lng: 77.67
+cat: [ plains ]
+interests: [ pilgrimage, heritage, food ]
+fit: { family: 5, friends: 3, couple: 3, solo: 4, kids: 3, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 3, 8, 9 ]
+highlights:
+  - months: [ 2, 3 ]
+    tag: festival
+    text: Week-long Holi celebrations, including Lathmar Holi at Barsana and Nandgaon
+  - months: [ 8, 9 ]
+    tag: festival
+    text: Janmashtami – Krishna's birthday celebrated through the night
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 175
+remote: 0
+airport: { code: AGR, name: Agra, driveHours: 1.5 }
+railhead: { code: MTJ, name: Mathura Junction, driveHours: 0.25 }
+about: Krishna's birthplace and childhood land on the Yamuna – hundreds of temples, ghats, devotional music and famous pedas.
+note: Holi and Janmashtami bring enormous crowds. Most temples close for a few hours around midday.
+places:
+  - name: Shri Krishna Janmabhoomi
+    type: Temple
+    desc: Temple complex at the traditional birthplace of Krishna (strict security, no phones).
+  - name: Banke Bihari Temple, Vrindavan
+    type: Temple
+    desc: Vrindavan's most beloved temple, packed and joyful – hold on to valuables.
+  - name: Prem Mandir
+    type: Temple
+    desc: White-marble temple with colourful light shows in the evening.
+  - name: ISKCON Vrindavan
+    type: Temple
+    desc: Krishna Balaram temple known for kirtans and a clean, calm campus.
+  - name: Vishram Ghat
+    type: Culture
+    desc: Main ghat of Mathura with an evening Yamuna aarti and boat rides.
+  - name: Govardhan Parikrama
+    type: Experience
+    desc: Roughly 21 km barefoot circuit around Govardhan hill, walked by pilgrims.
+  - name: Barsana
+    type: Temple
+    desc: Hilltop Radha Rani temple and home of Lathmar Holi.
+  - name: Government Museum, Mathura
+    type: Museum
+    desc: Fine collection of Mathura-school sculpture from the Kushan and Gupta eras.
+source: https://en.wikipedia.org/wiki/Mathura
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Vishram_Ghat.jpg/1280px-Vishram_Ghat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Vishram_Ghat.jpg
+  author: Umang108
+  licence: CC BY-SA 4.0

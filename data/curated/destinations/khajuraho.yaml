@@ -1,0 +1,55 @@
+id: khajuraho
+name: Khajuraho
+state: MP
+lat: 24.85
+lng: 79.93
+cat: [ plains ]
+interests: [ heritage, wildlife ]
+fit: { family: 4, friends: 4, couple: 5, solo: 4, kids: 3, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1, 2 ]
+highlights:
+  - months: [ 2 ]
+    tag: festival
+    text: Khajuraho Dance Festival – classical dance against the lit-up temples
+closures:
+  - months: [ 7, 8, 9 ]
+    reason: Nearby Panna National Park core zone is closed for the monsoon
+    hard: false
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 280
+remote: 0
+airport: { code: HJR, name: Khajuraho, driveHours: 0.25 }
+railhead: { code: KURJ, name: Khajuraho, driveHours: 0.25 }
+about: UNESCO-listed Chandela temples from around 1000 years ago, covered in some of India's finest stone sculpture.
+note: April–June is very hot; start temple visits early.
+places:
+  - name: Western Group of Temples
+    type: Heritage
+    desc: The main walled complex of richly carved Hindu temples.
+  - name: Kandariya Mahadeva Temple
+    type: Temple
+    desc: The largest and most ornate temple, with hundreds of sculpted figures.
+  - name: Light and Sound Show
+    type: Experience
+    desc: Evening show at the Western Group narrating the Chandela story.
+  - name: Eastern Group (Jain Temples)
+    type: Temple
+    desc: Parsvanath and other Jain temples with delicate carvings.
+  - name: Archaeological Museum
+    type: Museum
+    desc: Sculptures recovered from the temple sites, near the Western Group.
+  - name: Raneh Falls
+    type: Waterfall
+    desc: Canyon of coloured rock on the Ken river, about 20 km away – best after the rains.
+  - name: Panna National Park
+    type: Wildlife
+    desc: Tiger reserve along the Ken river, roughly 30 km from town.
+source: https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/1_Khajuraho.jpg/1280px-1_Khajuraho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:1_Khajuraho.jpg
+  author: PLBechly
+  licence: CC BY-SA 4.0
