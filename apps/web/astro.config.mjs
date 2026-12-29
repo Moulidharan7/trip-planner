@@ -25,7 +25,7 @@ export default defineConfig({
   integrations: [
     devPages,
     preact(),
-    sitemap({ filter: (page) => !page.includes("/dev/") }),
+    sitemap({ filter: (page) => !/\/(dev|compare|results|saved|account|signin)\b/.test(page) }),
     AstroPWA({
       registerType: "autoUpdate",
       manifest: false, // we ship public/manifest.webmanifest ourselves
