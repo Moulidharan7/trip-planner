@@ -31,6 +31,7 @@ import {
   winner,
   zodMessage,
 } from "./logic";
+import { weather } from "./weather";
 
 export interface Env {
   DB: D1Database;
@@ -46,6 +47,7 @@ const fail = (c: C, status: ContentfulStatusCode, code: string, message: string)
   c.json({ error: { code, message } }, status);
 
 const app = new Hono<{ Bindings: Env }>();
+app.route("/api/weather", weather); // GET /api/weather – mounted before the /api/* middleware so it keeps its own CORS + cache headers
 
 /* ------------------------------ middleware ------------------------------ */
 
