@@ -1,6 +1,7 @@
 /**
- * Personal part of a destination page. With a query in the URL: travel options from the user's city,
- * match reasons/warnings and the day-by-day plan (+ WhatsApp share). Without: a mini "plan from your city" form.
+ * Personal part of a destination page. With a query in the URL: travel options from the user's start
+ * (city, town or rounded GPS point), match reasons/warnings and the day-by-day plan (+ WhatsApp share).
+ * Without: a mini "plan from your city" form.
  */
 import { useEffect, useState } from "preact/hooks";
 import { buildItinerary, explain } from "@kc/engine";
@@ -12,6 +13,8 @@ import {
   MODE_EMOJI,
   itemText, msgText,
   optionLine,
+  originName,
+  originText,
   PLACE_EMOJI,
   querySummary,
   thumbUrl,
@@ -20,7 +23,17 @@ import {
   type Lang,
   type Tr,
 } from "../../lib/format";
-import { GROUPS, loadBundle, MAX_DAYS, readQuery, rememberCity, rememberedCity, writeQuery } from "../../lib/query";
+import {
+  applyOrigin,
+  GROUPS,
+  loadBundle,
+  MAX_DAYS,
+  readQuery,
+  rememberOrigin,
+  withRememberedOrigin,
+  writeQuery,
+  type OriginPlace,
+} from "../../lib/query";
 import Chip from "../../components/ui/Chip";
 import CityPicker from "../../components/ui/CityPicker";
 import ShareBar from "../../components/share/ShareBar";
@@ -32,23 +45,28 @@ export interface TripPlanProps {
   cities: City[];
 }
 
-type Plan = { dest: Destination; query: Query; city: City; result: Result; days: ItineraryDay[] };
+type Plan = { dest: Destination; query: Query; place?: OriginPlace; city: City; result: Result; days: ItineraryDay[] };
 
 export default function TripPlan({ lang, strings, destId, cities }: TripPlanProps) {
   const t = makeT(strings);
   const [mode, setMode] = useState<"init" | "form" | "loading" | "plan" | "error">("init");
   const [plan, setPlan] = useState<Plan | null>(null);
   const [query, setQuery] = useState<Query | null>(null);
+  const [place, setPlace] = useState<OriginPlace | null>(null);
 
   useEffect(() => {
-    const { query: q, hasCity } = readQuery(location.search, cities.map((c) => c.id));
-    if (!hasCity) {
-      const saved = rememberedCity();
-      if (saved && cities.some((c) => c.id === saved)) q.originId = saved;
-      setQuery(q);
+    const ids = cities.map((c) => c.id);
+    const read = readQuery(location.search, ids);
+    if (!read.hasCity) {
+      // no trip in the URL: prefill the form with the remembered city / town / GPS point
+      const saved = withRememberedOrigin(read, ids);
+      setQuery(saved.query);
+      setPlace(saved.place ?? null);
       return setMode("form");
     }
+    const { query: q, place: start } = read;
     setQuery(q);
+    setPlace(start ?? null);
     setMode("loading");
     loadBundle()
       .then((data: DataBundle) => {
@@ -56,7 +74,7 @@ export default function TripPlan({ lang, strings, destId, cities }: TripPlanProp
         const result = dest && explain(q, data, destId);
         const city = cities.find((c) => c.id === q.originId)!;
         if (!dest || !result) return setMode("error");
-        setPlan({ dest, query: q, city, result, days: buildItinerary(dest, result, q.days, q.pace ?? "relaxed") });
+        setPlan({ dest, query: q, place: start, city, result, days: buildItinerary(dest, result, q.days, q.pace ?? "relaxed") });
         setMode("plan");
       })
       .catch(() => setMode("error"));
@@ -69,18 +87,19 @@ export default function TripPlan({ lang, strings, destId, cities }: TripPlanProp
         {t("dest.plan.loading")}
       </p>
     );
-  if (mode === "error" || (mode === "form" && query)) return <PlanForm t={t} cities={cities} initial={query!} />;
+  if (mode === "error" || (mode === "form" && query)) return <PlanForm t={t} cities={cities} initial={query!} initialPlace={place} />;
   if (!plan) return null;
   return <PlanView t={t} lang={lang} strings={strings} plan={plan} />;
 }
 
 function PlanView({ t, lang, strings, plan }: { t: Tr; lang: Lang; strings: Dict; plan: Plan }) {
-  const { dest, query, city, result, days } = plan;
-  const summary = querySummary(t, query, city.name);
-  const qs = writeQuery(query);
+  const { dest, query, place, city, result, days } = plan;
+  const from = originName(city.name, place);
+  const summary = querySummary(t, query, originText(t, city.name, place));
+  const qs = writeQuery(query, undefined, place);
   const shareText = [
     `*${t("dest.plan.share.title", { days: query.days, name: dest.name })}*`,
-    t("dest.plan.share.from", { city: city.name, summary }),
+    t("dest.plan.share.from", { city: from, summary }),
     `${MODE_EMOJI[result.travel.mode]} ${travelLine(t, result)}`,
     "",
     ...days.flatMap((d) => [
@@ -95,7 +114,7 @@ function PlanView({ t, lang, strings, plan }: { t: Tr; lang: Lang; strings: Dict
       <div class="flex flex-wrap items-start justify-between gap-2">
         <div>
           <h2 id="plan-h" class="text-lg font-bold">
-            {t("dest.plan.title", { city: city.name })}
+            {t("dest.plan.title", { city: from })}
           </h2>
           <p class="text-sm text-muted">{summary}</p>
         </div>
@@ -178,7 +197,7 @@ function PlanView({ t, lang, strings, plan }: { t: Tr; lang: Lang; strings: Dict
           url={location.href}
           card={{
             title: dest.name,
-            subtitle: t("dest.plan.share.from", { city: city.name, summary }),
+            subtitle: t("dest.plan.share.from", { city: from, summary }),
             badge: t("results.match", { n: result.score }),
             photoUrl: thumbUrl(dest.photo?.url, 960),
           }}
@@ -188,8 +207,9 @@ function PlanView({ t, lang, strings, plan }: { t: Tr; lang: Lang; strings: Dict
   );
 }
 
-function PlanForm({ t, cities, initial }: { t: Tr; cities: City[]; initial: Query }) {
+function PlanForm({ t, cities, initial, initialPlace }: { t: Tr; cities: City[]; initial: Query; initialPlace: OriginPlace | null }) {
   const [q, setQ] = useState<Query>(initial);
+  const [place, setPlace] = useState<OriginPlace | null>(initialPlace);
   const [error, setError] = useState("");
   return (
     <form
@@ -197,8 +217,8 @@ function PlanForm({ t, cities, initial }: { t: Tr; cities: City[]; initial: Quer
       onSubmit={(e) => {
         e.preventDefault();
         if (!q.originId) return setError(t("finder.needCity"));
-        rememberCity(q.originId);
-        location.search = writeQuery(q);
+        rememberOrigin(q.originId, place);
+        location.search = writeQuery(q, undefined, place);
       }}
     >
       <div>
@@ -211,9 +231,11 @@ function PlanForm({ t, cities, initial }: { t: Tr; cities: City[]; initial: Quer
         label={t("dest.plan.form.city")}
         cities={cities}
         value={q.originId}
+        place={place}
         error={error}
-        onChange={(id) => {
-          setQ({ ...q, originId: id });
+        onChange={(id, start) => {
+          setQ(applyOrigin(q, id, start));
+          setPlace(start);
           setError("");
         }}
       />

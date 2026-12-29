@@ -52,5 +52,6 @@
   "saved.empty": "Nothing saved yet. Open a destination and tap “Save offline”.",
   "saved.find": "Find a trip",
   "saved.remove": "Remove",
-  "saved.savedOn": "Saved {date}"
+  "saved.savedOn": "Saved {date}",
+  "dest.near": "📍 Near {place}"
 }

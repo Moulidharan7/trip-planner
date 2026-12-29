@@ -1,86 +1,162 @@
 /**
- * Searchable city picker (ARIA combobox) with "Use my location" → nearest city by haversine.
- * Matches names and aliases ("bangalore", "madras", "vizag"); metros are listed first.
+ * Searchable start-point picker (ARIA combobox).
+ * - Curated cities first (metros first; aliases like "bangalore", "madras", "vizag" match).
+ * - From 2 typed characters, every Indian town / suburb from /data/places.json (fetched lazily, never on
+ *   page load) is listed under the cities: "Anna Nagar · Ambattur, TN", "Hosur · TN".
+ * - "Use my location": GPS rounded to 2 decimals (~1 km), labelled "📍 Near Whitefield, Bengaluru".
+ * For towns and GPS the picker reports the nearest curated city id (engine fallback + airport) plus the
+ * point (`OriginPlace`); for a curated city `place` is null.
  */
 import { useMemo, useRef, useState } from "preact/hooks";
 import { haversineKm } from "@kc/engine";
 import type { City } from "@kc/schema";
 import type { Tr } from "../../lib/format";
+import type { OriginPlace } from "../../lib/query";
+import { areaName, inIndia, loadPlaces, nearestCity, nearestPlace, normName, placeContext, roundPoint, searchPlaces, type Place } from "../../lib/places";
 
 export interface CityPickerProps {
   t: Tr;
   cities: City[];
+  /** Curated city id ("" = none) */
   value: string;
-  onChange: (id: string) => void;
+  /** Town / GPS start point currently chosen (null/undefined = the plain curated city) */
+  place?: OriginPlace | null;
+  /** `id` = curated city (nearest one for a town/GPS); `place` = the town/GPS point, null for a curated city */
+  onChange: (id: string, place: OriginPlace | null) => void;
   id: string;
   label: string;
   /** Show an error under the field */
   error?: string;
 }
 
-const norm = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9 ]/g, "").trim();
+type Opt = { key: string; city: City; place?: undefined } | { key: string; place: Place; city?: undefined };
 
-export default function CityPicker({ t, cities, value, onChange, id, label, error }: CityPickerProps) {
+/** Max towns/suburbs listed under the matching cities. */
+const MAX_PLACES = 30;
+
+export default function CityPicker({ t, cities, value, place, onChange, id, label, error }: CityPickerProps) {
   const selected = cities.find((c) => c.id === value);
-  const [text, setText] = useState<string | null>(null); // null = show selected name
+  const [text, setText] = useState<string | null>(null); // null = show the selected name
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
-  const [loc, setLoc] = useState<"" | "busy" | "error" | string>("");
+  const [loc, setLoc] = useState<"" | "busy" | { error: string }>("");
+  const [places, setPlaces] = useState<Place[] | null>(null);
+  const [placesState, setPlacesState] = useState<"idle" | "loading" | "error">("idle");
   const inputRef = useRef<HTMLInputElement>(null);
 
-  const matches = useMemo(() => {
-    const q = norm(text ?? "");
-    const sorted = [...cities].sort((a, b) => Number(b.metro) - Number(a.metro) || a.name.localeCompare(b.name));
-    if (!q) return sorted;
+  const sortedCities = useMemo(
+    () => [...cities].sort((a, b) => Number(b.metro) - Number(a.metro) || a.name.localeCompare(b.name)),
+    [cities],
+  );
+  // Town rows that duplicate a curated city are hidden: same name within 30 km ("Delhi" ≈ "Delhi NCR"),
+  // or an alias within 3 km ("New Delhi"). Alias towns further out (Noida, Mohali, Thane) stay listed –
+  // starting from the town itself gives better travel times.
+  const cityByKey = useMemo(() => {
+    const m = new Map<string, { city: City; km: number }>();
+    for (const c of cities) for (const n of c.aliases) m.set(normName(n), { city: c, km: 3 });
+    for (const c of cities) m.set(normName(c.name.replace(/\s*\(.*\)|\s+NCR$/g, "")), { city: c, km: 30 });
+    return m;
+  }, [cities]);
+
+  const q = normName(text ?? "");
+  const opts = useMemo<Opt[]>(() => {
+    if (!q) return sortedCities.map((c) => ({ key: c.id, city: c }));
     const score = (c: City) => {
-      const names = [c.name, ...c.aliases].map(norm);
+      const names = [c.name, ...c.aliases].map(normName);
       if (names.some((n) => n.startsWith(q))) return 2;
       if (names.some((n) => n.includes(q))) return 1;
       return 0;
     };
-    return sorted.filter((c) => score(c) > 0).sort((a, b) => score(b) - score(a));
-  }, [text, cities]);
+    const out: Opt[] = sortedCities
+      .filter((c) => score(c) > 0)
+      .sort((a, b) => score(b) - score(a))
+      .map((c) => ({ key: c.id, city: c }));
+    if (places && q.length >= 2) {
+      const hits = searchPlaces(q, places, MAX_PLACES + 10).filter((p) => {
+        const dup = p.kind === "t" ? cityByKey.get(p.key) : undefined;
+        return !(dup && haversineKm(dup.city, p) < dup.km);
+      });
+      hits.slice(0, MAX_PLACES).forEach((p, i) => out.push({ key: `p${i}`, place: p }));
+    }
+    return out;
+  }, [q, sortedCities, places, cityByKey]);
+  const firstPlace = opts.findIndex((o) => o.place);
 
-  function pick(c: City) {
-    onChange(c.id);
+  function ensurePlaces() {
+    if (places || placesState === "loading") return;
+    setPlacesState("loading");
+    loadPlaces()
+      .then((list) => {
+        setPlaces(list);
+        setPlacesState("idle");
+      })
+      .catch(() => setPlacesState("error"));
+  }
+
+  function close() {
     setText(null);
     setOpen(false);
+  }
+
+  function pick(o: Opt) {
+    if (o.city) onChange(o.city.id, null);
+    else {
+      const near = nearestCity(o.place, cities);
+      if (near) onChange(near.id, { label: o.place.name, lat: o.place.lat, lng: o.place.lng, me: false });
+    }
+    setLoc("");
+    close();
   }
 
   function onKey(e: KeyboardEvent) {
     if (e.key === "ArrowDown") {
       e.preventDefault();
       setOpen(true);
-      setActive((a) => Math.min(a + 1, matches.length - 1));
+      setActive((a) => Math.min(a + 1, opts.length - 1));
     } else if (e.key === "ArrowUp") {
       e.preventDefault();
       setActive((a) => Math.max(a - 1, 0));
-    } else if (e.key === "Enter" && open && matches[active]) {
+    } else if (e.key === "Enter" && open && opts[active]) {
       e.preventDefault();
-      pick(matches[active]!);
+      pick(opts[active]!);
     } else if (e.key === "Escape") {
-      setOpen(false);
-      setText(null);
+      close();
     }
   }
 
   function locate() {
-    if (!("geolocation" in navigator)) return setLoc("error");
+    if (!("geolocation" in navigator)) return setLoc({ error: "finder.city.locUnsupported" });
     setLoc("busy");
+    // fetch the town list while the browser asks for permission; fall back to the city name if it fails
+    const list = loadPlaces().catch(() => null);
     navigator.geolocation.getCurrentPosition(
-      (pos) => {
-        const me = { lat: pos.coords.latitude, lng: pos.coords.longitude };
-        const nearest = [...cities].sort((a, b) => haversineKm(me, a) - haversineKm(me, b))[0];
-        if (nearest) {
-          pick(nearest);
-          setLoc(t("finder.city.nearest", { city: nearest.name }));
-        } else setLoc("error");
+      async (pos) => {
+        // never keep the exact position: ~1 km is enough for travel times and safe to share
+        const pt = roundPoint({ lat: pos.coords.latitude, lng: pos.coords.longitude }, 2);
+        if (!inIndia(pt.lat, pt.lng)) return setLoc({ error: "finder.city.locOutside" });
+        const city = nearestCity(pt, cities);
+        if (!city) return setLoc({ error: "finder.city.locError" });
+        const all = await list;
+        if (all) setPlaces(all);
+        const near = all && nearestPlace(pt, all);
+        onChange(city.id, { ...pt, label: near ? areaName(near) : city.name, me: true });
+        setLoc("");
+        close();
       },
-      () => setLoc("error"),
-      { timeout: 10000, maximumAge: 600000 },
+      (err) =>
+        setLoc({ error: err.code === 1 ? "finder.city.locDenied" : err.code === 3 ? "finder.city.locTimeout" : "finder.city.locError" }),
+      { timeout: 15000, maximumAge: 600000 },
     );
   }
 
+  const shown = place
+    ? place.me
+      ? t("finder.city.near", { place: place.label || selected?.name || "" })
+      : place.label || selected?.name || ""
+    : selected?.name ?? "";
+  const isSelected = (o: Opt) =>
+    o.city ? o.city.id === value && !place : !!place && !place.me && place.lat === o.place.lat && place.lng === o.place.lng;
+  const optId = (o: Opt) => `${id}-opt-${o.key}`;
   const listId = `${id}-list`;
   return (
     <div class="relative">
@@ -95,23 +171,25 @@ export default function CityPicker({ t, cities, value, onChange, id, label, erro
         aria-expanded={open}
         aria-controls={listId}
         aria-autocomplete="list"
-        aria-activedescendant={open && matches[active] ? `${id}-opt-${matches[active]!.id}` : undefined}
+        aria-activedescendant={open && opts[active] ? optId(opts[active]!) : undefined}
         aria-invalid={!!error}
         autocomplete="off"
         placeholder={t("finder.city.placeholder")}
         class={`w-full min-h-12 rounded-xl border bg-white px-4 text-base ${error ? "border-red-600" : "border-stone-300"}`}
-        value={text ?? selected?.name ?? ""}
+        value={text ?? shown}
         onFocus={(e) => {
           (e.currentTarget as HTMLInputElement).select();
           setOpen(true);
         }}
         onInput={(e) => {
-          setText((e.currentTarget as HTMLInputElement).value);
+          const v = (e.currentTarget as HTMLInputElement).value;
+          setText(v);
           setActive(0);
           setOpen(true);
+          if (normName(v).length >= 2) ensurePlaces();
         }}
         onKeyDown={onKey}
-        onBlur={() => setTimeout(() => (setOpen(false), setText(null)), 150)}
+        onBlur={() => setTimeout(close, 150)}
       />
       {open && (
         <ul
@@ -120,21 +198,32 @@ export default function CityPicker({ t, cities, value, onChange, id, label, erro
           aria-label={label}
           class="absolute z-30 mt-1 max-h-72 w-full overflow-auto rounded-xl border border-stone-200 bg-white shadow-lg"
         >
-          {matches.length === 0 && <li class="px-4 py-3 text-sm text-muted">{t("finder.city.noMatch")}</li>}
-          {matches.map((c, i) => (
+          {opts.map((o, i) => [
+            i === firstPlace && (
+              <li key="towns-h" aria-hidden="true" class="border-t border-stone-100 px-4 pb-1 pt-2 text-xs font-semibold text-muted">
+                {t("finder.city.towns")}
+              </li>
+            ),
             <li
-              key={c.id}
-              id={`${id}-opt-${c.id}`}
+              key={o.key}
+              id={optId(o)}
               role="option"
-              aria-selected={c.id === value}
-              class={`flex min-h-11 cursor-pointer items-center justify-between px-4 ${i === active ? "bg-orange-50" : ""}`}
+              aria-selected={isSelected(o)}
+              class={`flex min-h-11 cursor-pointer items-center justify-between gap-3 px-4 ${i === active ? "bg-orange-50" : ""}`}
               onMouseDown={(e) => e.preventDefault()}
-              onClick={() => pick(c)}
+              onClick={() => pick(o)}
             >
-              <span>{c.name}</span>
-              <span class="text-xs text-muted">{c.state}</span>
+              <span class="min-w-0 [overflow-wrap:anywhere]">{o.city ? o.city.name : o.place.name}</span>
+              <span class="shrink-0 text-right text-xs text-muted">{o.city ? o.city.state : placeContext(o.place)}</span>
+            </li>,
+          ])}
+          {q.length >= 2 && placesState === "loading" && (
+            <li aria-hidden="true" class="px-4 py-3 text-sm text-muted">
+              {t("finder.city.loadingTowns")}
             </li>
-          ))}
+          )}
+          {q.length >= 2 && placesState === "error" && <li class="px-4 py-3 text-sm text-muted">{t("finder.city.townsError")}</li>}
+          {opts.length === 0 && placesState !== "loading" && <li class="px-4 py-3 text-sm text-muted">{t("finder.city.noMatch")}</li>}
         </ul>
       )}
       <div class="mt-2 flex flex-wrap items-center gap-2 text-sm">
@@ -147,7 +236,7 @@ export default function CityPicker({ t, cities, value, onChange, id, label, erro
           <span aria-hidden="true">📍</span> {loc === "busy" ? t("finder.city.locating") : t("finder.city.useLocation")}
         </button>
         <span role="status" class="text-muted">
-          {loc === "error" ? t("finder.city.locError") : loc !== "busy" ? loc : ""}
+          {typeof loc === "object" ? t(loc.error) : loc === "" && place?.me ? t("finder.city.privacy") : ""}
         </span>
       </div>
       {error && <p class="mt-1 text-sm text-red-700">{error}</p>}
