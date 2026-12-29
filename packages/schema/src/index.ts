@@ -176,7 +176,7 @@ export const Destination = z.object({
   photo: Photo.optional(),
   /** false = drafted, not yet checked by a human. */
   verified: z.boolean().default(false),
-  /** Date (YYYY-MM-DD) a person last checked the facts against the sources; set together with verified: true. */
+  /** Date (YYYY-MM-DD) the facts were last cross-checked against the cited public sources; set together with verified: true. */
   checkedOn: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
   /**
    * Translations of the curated text. `placeDesc[i]` translates `places[i].desc` (place names stay as-is).

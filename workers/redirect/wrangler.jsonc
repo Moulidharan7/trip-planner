@@ -1,0 +1,6 @@
+// Old address (kahaan-chalein.*) → permanent redirect to the renamed app, keeping path + query.
+{
+  "name": "kahaan-chalein",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01"
+}
