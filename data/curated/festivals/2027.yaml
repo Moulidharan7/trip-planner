@@ -1,0 +1,487 @@
+# Festivals & events calendar 2027 (English only for now; hi/ta fall back to English).
+# confirmed: true  = fixed calendar date or officially announced dates.
+# confirmed: false = estimated from the lunar calendar (cross-checked with the DoPT 2027 holiday list
+#                    where possible) or from last year's pattern – check locally before travelling.
+# Lunar anchors used (DoPT 2027): Maha Shivratri 6 Mar, Holi 23 Mar, Rath Yatra 5 Jul, Janmashtami 25 Aug,
+# Ganesh Chaturthi 4 Sep, Onam 12 Sep, Navami 8 Oct, Dussehra 9 Oct, Guru Nanak Jayanti / Kartik Purnima 14 Nov.
+year: 2027
+festivals:
+  - id: rann-utsav-2026-27
+    name: Rann Utsav
+    start: "2026-11-01"
+    end: "2027-02-28"
+    destinations: [ rann-of-kutch ]
+    state: GJ
+    desc: Tent city at Dhordo on the white salt desert, with full-moon nights, Kutchi crafts, folk music and camel rides.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Dhordo
+
+  - id: mamallapuram-dance-festival
+    name: Mamallapuram Dance Festival
+    start: "2026-12-24"
+    end: "2027-01-24"
+    destinations: [ mahabalipuram ]
+    state: TN
+    desc: Month-long open-air classical dance evenings – Bharatanatyam, Kathakali, Odissi and more – against the Pallava rock carvings.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram
+
+  - id: jaipur-kite-festival
+    name: Makar Sankranti kite festival
+    start: "2027-01-14"
+    end: "2027-01-14"
+    destinations: [ jaipur ]
+    state: RJ
+    desc: The whole Pink City flies kites from its rooftops on Makar Sankranti, with lanterns and fireworks after dark.
+    confirmed: true
+    source: https://en.wikipedia.org/wiki/Makar_Sankranti
+
+  - id: pongal-jallikattu
+    name: Pongal and Jallikattu
+    start: "2027-01-14"
+    end: "2027-01-17"
+    destinations: [ madurai, thanjavur ]
+    state: TN
+    desc: Tamil harvest festival with kolams and sweet pongal; famous bull-taming events at Avaniyapuram, Palamedu and Alanganallur near Madurai.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Jallikattu
+
+  - id: jaipur-literature-festival
+    name: Jaipur Literature Festival
+    start: "2027-01-21"
+    end: "2027-01-25"
+    destinations: [ jaipur ]
+    state: RJ
+    desc: One of the world's biggest free literary festivals – author talks, music and food stalls at Hotel Clarks Amer.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Jaipur_Literature_Festival
+
+  - id: hampi-utsav
+    name: Hampi Utsav
+    start: "2027-02-05"
+    end: "2027-02-07"
+    destinations: [ hampi ]
+    state: KA
+    desc: Karnataka's state festival among the Vijayanagara ruins – music and dance on lit-up stages, light shows and a food fair. Dates vary year to year.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Hampi
+
+  - id: goa-carnival
+    name: Goa Carnival
+    start: "2027-02-06"
+    end: "2027-02-09"
+    destinations: [ north-goa, south-goa ]
+    state: GA
+    desc: Four days of colourful float parades, music and street parties led by King Momo, just before Lent.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Goa_Carnival
+
+  - id: losar-tawang
+    name: Losar (Monpa New Year)
+    start: "2027-02-07"
+    end: "2027-02-09"
+    destinations: [ tawang ]
+    state: AR
+    desc: Tibetan-calendar New Year celebrated at Tawang Monastery with prayers, masked dances and family feasts.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Losar
+
+  - id: jaisalmer-desert-festival
+    name: Jaisalmer Desert Festival
+    start: "2027-02-18"
+    end: "2027-02-20"
+    destinations: [ jaisalmer ]
+    state: RJ
+    desc: Three days of camel races, turban-tying and moustache contests, folk music and a full-moon evening at the Sam dunes.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Jaisalmer
+
+  - id: taj-mahotsav
+    name: Taj Mahotsav
+    start: "2027-02-18"
+    end: "2027-02-27"
+    destinations: [ agra ]
+    state: UP
+    desc: Ten-day crafts, food and culture fair at Shilpgram near the Taj Mahal's east gate.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Taj_Mahotsav
+
+  - id: khajuraho-dance-festival
+    name: Khajuraho Dance Festival
+    start: "2027-02-20"
+    end: "2027-02-26"
+    destinations: [ khajuraho ]
+    state: MP
+    desc: India's leading classical dancers perform in front of the floodlit Western Group of temples.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Khajuraho_Dance_Festival
+
+  - id: attukal-pongala
+    name: Attukal Pongala
+    start: "2027-02-21"
+    end: "2027-02-21"
+    destinations: [ kovalam ]
+    state: KL
+    desc: Lakhs of women cook pongala offerings in clay pots along the streets of Thiruvananthapuram, about 15 km from Kovalam.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Attukal_Pongala
+
+  - id: rishikesh-yoga-festival
+    name: International Yoga Festival
+    start: "2027-03-01"
+    end: "2027-03-07"
+    destinations: [ rishikesh ]
+    state: UK
+    desc: A week of yoga and meditation classes, talks and Ganga aarti by the river, hosted at ashrams in Rishikesh.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Rishikesh
+
+  - id: pachmarhi-shivratri
+    name: Maha Shivratri fair
+    start: "2027-03-03"
+    end: "2027-03-07"
+    destinations: [ pachmarhi, varanasi ]
+    state: MP
+    desc: Pilgrims climb to the Chauragarh and Jata Shankar shrines in Pachmarhi; Varanasi's ghats and Kashi Vishwanath fill up for the night of Shiva.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Maha_Shivaratri
+
+  - id: braj-holi
+    name: Braj Holi (Lathmar Holi)
+    start: "2027-03-15"
+    end: "2027-03-23"
+    destinations: [ mathura-vrindavan ]
+    state: UP
+    desc: A week of Holi in Krishna's land – Lathmar Holi in Barsana and Nandgaon, flower Holi in Vrindavan, then colours everywhere.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Lathmar_Holi
+
+  - id: basanta-utsav
+    name: Basanta Utsav
+    start: "2027-03-22"
+    end: "2027-03-22"
+    destinations: [ shantiniketan ]
+    state: WB
+    desc: Tagore's spring festival – students in yellow sing and dance, then play with gulal on the day of Holi.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Basanta_Utsav
+
+  - id: shigmo
+    name: Shigmo
+    start: "2027-03-23"
+    end: "2027-04-06"
+    destinations: [ north-goa ]
+    state: GA
+    desc: Goa's spring festival – folk dances and big float parades move from town to town over two weeks.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Shigmo
+
+  - id: srinagar-tulip-festival
+    name: Tulip Festival
+    start: "2027-03-25"
+    end: "2027-04-20"
+    destinations: [ kashmir ]
+    state: JK
+    desc: Asia's largest tulip garden on the Zabarwan slopes above Dal Lake blooms with lakhs of tulips for a few weeks.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Indira_Gandhi_Memorial_Tulip_Garden
+
+  - id: madurai-chithirai
+    name: Chithirai Festival
+    start: "2027-04-08"
+    end: "2027-04-22"
+    destinations: [ madurai ]
+    state: TN
+    desc: Meenakshi Amman's celestial wedding, chariot processions and Lord Kallazhagar entering the Vaigai river draw huge crowds.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Chithirai_Thiruvizha
+
+  - id: udaipur-gangaur
+    name: Gangaur and Mewar Festival
+    start: "2027-04-09"
+    end: "2027-04-11"
+    destinations: [ udaipur ]
+    state: RJ
+    desc: Women carry Gauri idols to Lake Pichola's Gangaur Ghat, followed by boat processions, folk shows and fireworks.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Gangaur
+
+  - id: baisakhi-amritsar
+    name: Baisakhi
+    start: "2027-04-14"
+    end: "2027-04-14"
+    destinations: [ amritsar ]
+    state: PB
+    desc: Punjab's harvest and Khalsa foundation day – the Golden Temple is lit up and bhangra fills the streets.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Vaisakhi
+
+  - id: rongali-bihu
+    name: Rongali Bihu
+    start: "2027-04-14"
+    end: "2027-04-16"
+    destinations: [ majuli, kaziranga ]
+    state: AS
+    desc: Assamese New Year with Bihu dance and songs, pitha sweets and community feasts in every village.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Bihu
+
+  - id: thrissur-pooram
+    name: Thrissur Pooram
+    start: "2027-04-16"
+    end: "2027-04-16"
+    destinations: [ athirappilly ]
+    state: KL
+    desc: Kerala's grandest temple festival – caparisoned elephants, percussion orchestras and fireworks in Thrissur town, about 60 km from Athirappilly.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Thrissur_Pooram
+
+  - id: ooty-flower-show
+    name: Ooty Flower Show
+    start: "2027-05-14"
+    end: "2027-05-18"
+    destinations: [ ooty ]
+    state: TN
+    desc: The highlight of the Nilgiris summer festival – giant flower displays at the Government Botanical Garden.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Summer_Festival_in_The_Nilgiris
+
+  - id: buddha-purnima-bodh-gaya
+    name: Buddha Purnima
+    start: "2027-05-20"
+    end: "2027-05-20"
+    destinations: [ bodh-gaya ]
+    state: BR
+    desc: Monks and pilgrims from across Asia gather at the Mahabodhi Temple to mark the Buddha's birth and enlightenment.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Buddha%27s_Birthday
+
+  - id: hemis-festival
+    name: Hemis Festival
+    start: "2027-06-14"
+    end: "2027-06-15"
+    destinations: [ ladakh ]
+    state: LA
+    desc: Masked Cham dances in the courtyard of Hemis Monastery, 45 km from Leh, honouring Guru Padmasambhava. Date follows the Tibetan calendar.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Hemis_Festival
+
+  - id: saga-dawa
+    name: Saga Dawa
+    start: "2027-06-19"
+    end: "2027-06-19"
+    destinations: [ gangtok, pelling ]
+    state: SK
+    desc: Sikkim's holiest Buddhist day – processions carry scriptures around Gangtok and monasteries hold prayers and butter-lamp offerings.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Saga_Dawa
+
+  - id: sao-joao
+    name: São João
+    start: "2027-06-24"
+    end: "2027-06-24"
+    destinations: [ north-goa ]
+    state: GA
+    desc: Monsoon feast of St John – young men wearing leaf crowns leap into wells and ponds; boat parades at Siolim.
+    confirmed: true
+    source: https://en.wikipedia.org/wiki/S%C3%A3o_Jo%C3%A3o_Festival_in_Goa
+
+  - id: puri-rath-yatra
+    name: Rath Yatra
+    start: "2027-07-05"
+    end: "2027-07-05"
+    destinations: [ puri ]
+    state: OR
+    desc: Lord Jagannath and his siblings ride huge wooden chariots pulled by lakhs of devotees down Puri's Grand Road.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Ratha_Yatra_(Puri)
+
+  - id: minjar-mela
+    name: Minjar Mela
+    start: "2027-07-25"
+    end: "2027-08-01"
+    destinations: [ dalhousie ]
+    state: HP
+    desc: Week-long harvest fair at Chamba's Chowgan, about 50 km from Dalhousie, with processions, folk music and a riverside finale.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Minjar_Mela
+
+  - id: nashik-simhastha-kumbh
+    name: Nashik Simhastha Kumbh Mela
+    start: "2027-08-02"
+    end: "2027-09-12"
+    destinations: [ igatpuri, shirdi ]
+    state: MH
+    desc: The 12-yearly Kumbh Mela at Nashik and Trimbakeshwar – main holy baths on 2 Aug, 31 Aug and 11–12 Sep. Expect very heavy crowds.
+    confirmed: true
+    source: https://en.wikipedia.org/wiki/Nashik_Kumbh_Mela
+
+  - id: nehru-trophy-boat-race
+    name: Nehru Trophy Boat Race
+    start: "2027-08-14"
+    end: "2027-08-14"
+    destinations: [ alleppey ]
+    state: KL
+    desc: Snake boats with 100-plus rowers race on Punnamada Lake – Kerala's most famous boat race, usually on the second Saturday of August.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Nehru_Trophy_Boat_Race
+
+  - id: janmashtami
+    name: Krishna Janmashtami
+    start: "2027-08-25"
+    end: "2027-08-25"
+    destinations: [ mathura-vrindavan, dwarka ]
+    state: UP
+    desc: Krishna's birthday – midnight celebrations at his birthplace in Mathura, the temples of Vrindavan and the Dwarkadhish Temple.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Krishna_Janmashtami
+
+  - id: ganesh-chaturthi-ganpatipule
+    name: Ganesh Chaturthi
+    start: "2027-09-04"
+    end: "2027-09-14"
+    destinations: [ ganpatipule ]
+    state: MH
+    desc: Ten days of Ganesh worship – Ganpatipule's seaside Swayambhu Ganpati temple is a major pilgrimage, ending with immersions on Anant Chaturdashi.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Ganesh_Chaturthi
+
+  - id: onam
+    name: Onam
+    start: "2027-09-03"
+    end: "2027-09-12"
+    destinations: [ alleppey, fort-kochi ]
+    state: KL
+    desc: Kerala's harvest festival – flower carpets, the grand Onam sadya feast, snake-boat races and Pulikali tiger dances.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Onam
+
+  - id: ziro-festival-of-music
+    name: Ziro Festival of Music
+    start: "2027-09-23"
+    end: "2027-09-26"
+    destinations: [ ziro ]
+    state: AR
+    desc: Outdoor indie music festival in the rice fields of the Apatani valley – camping, local food and rice beer.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Ziro_Festival_of_Music
+
+  - id: bathukamma
+    name: Bathukamma
+    start: "2027-09-29"
+    end: "2027-10-07"
+    destinations: [ warangal ]
+    state: TG
+    desc: Telangana's flower festival – women stack flowers into towering Bathukammas and sing and dance around them each evening.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Bathukamma
+
+  - id: mysuru-dasara
+    name: Mysuru Dasara
+    start: "2027-09-30"
+    end: "2027-10-09"
+    destinations: [ mysuru ]
+    state: KA
+    desc: Ten days of festivities with the Mysore Palace lit by about a lakh bulbs, ending in the Jamboo Savari elephant procession.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Mysore_Dasara
+
+  - id: tirupati-brahmotsavam
+    name: Tirumala Brahmotsavam
+    start: "2027-09-30"
+    end: "2027-10-08"
+    destinations: [ tirupati ]
+    state: AP
+    desc: Nine-day festival of Lord Venkateswara with grand vahana processions around the Tirumala temple; the Garuda Seva night is the busiest.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Brahmotsavam
+
+  - id: kullu-dussehra
+    name: Kullu Dussehra
+    start: "2027-10-09"
+    end: "2027-10-15"
+    destinations: [ manali ]
+    state: HP
+    desc: Hundreds of village deities are carried to Dhalpur maidan in Kullu, 40 km from Manali, for a week-long fair that starts on Vijayadashami.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Kullu_Dussehra
+
+  - id: marwar-festival
+    name: Marwar Festival
+    start: "2027-10-14"
+    end: "2027-10-15"
+    destinations: [ jodhpur ]
+    state: RJ
+    desc: Folk music and dance of Marwar at Mehrangarh Fort and Umaid Bhawan around Sharad Purnima.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Jodhpur
+
+  - id: rann-utsav-2027-28
+    name: Rann Utsav
+    start: "2027-11-01"
+    end: "2028-02-28"
+    destinations: [ rann-of-kutch ]
+    state: GJ
+    desc: Tent city at Dhordo on the white salt desert, with full-moon nights, Kutchi crafts, folk music and camel rides.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Dhordo
+
+  - id: pushkar-camel-fair
+    name: Pushkar Camel Fair
+    start: "2027-11-07"
+    end: "2027-11-14"
+    destinations: [ pushkar ]
+    state: RJ
+    desc: Thousands of camels and traders gather on the dunes, with races, folk shows and the Kartik Purnima holy dip in Pushkar Lake.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Pushkar_Fair
+
+  - id: majuli-raas-mahotsav
+    name: Raas Mahotsav
+    start: "2027-11-13"
+    end: "2027-11-15"
+    destinations: [ majuli ]
+    state: AS
+    desc: Majuli's satras stage all-night plays of Krishna's life around Kartik Purnima – the island's biggest festival.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Majuli
+
+  - id: dev-deepawali
+    name: Dev Deepawali
+    start: "2027-11-14"
+    end: "2027-11-14"
+    destinations: [ varanasi ]
+    state: UP
+    desc: Lakhs of clay lamps light up every ghat of Varanasi on Kartik Purnima, with a grand Ganga aarti and fireworks.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Dev_Deepawali
+
+  - id: konark-dance-festival
+    name: Konark Dance Festival
+    start: "2027-12-01"
+    end: "2027-12-05"
+    destinations: [ puri ]
+    state: OR
+    desc: Classical dance at the open-air theatre beside the Sun Temple in Konark, about 35 km from Puri.
+    confirmed: true
+    source: https://en.wikipedia.org/wiki/Konark_Dance_Festival
+
+  - id: cochin-carnival
+    name: Cochin Carnival
+    start: "2027-12-20"
+    end: "2028-01-01"
+    destinations: [ fort-kochi ]
+    state: KL
+    desc: Year-end street festival in Fort Kochi – parades, beach games and the burning of the giant Pappanji at midnight on New Year's Eve.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Cochin_Carnival
+
+  - id: poush-mela
+    name: Poush Mela
+    start: "2027-12-23"
+    end: "2027-12-26"
+    destinations: [ shantiniketan ]
+    state: WB
+    desc: Shantiniketan's winter fair – Baul singers, rural crafts and food stalls, started by the Tagore family.
+    confirmed: false
+    source: https://en.wikipedia.org/wiki/Poush_Mela
