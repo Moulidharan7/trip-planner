@@ -1,0 +1,55 @@
+id: bir-billing
+name: Bir Billing
+state: HP
+lat: 32.04
+lng: 76.73
+cat: [ hills ]
+interests: [ adventure, relax, trekking ]
+fit: { family: 3, friends: 5, couple: 4, solo: 5, kids: 2, seniors: 2 }
+best: [ 3, 4, 5, 9, 10, 11 ]
+peak: [ 10, 11 ]
+highlights:
+  - months: [ 10, 11 ]
+    tag: clear-views
+    text: Clear autumn skies – the main paragliding season over the Kangra valley
+closures:
+  - months: [ 7, 8 ]
+    reason: Paragliding is suspended during the monsoon (roughly mid-July to mid-September)
+    hard: false
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 1525
+remote: 0.5
+airport: { code: DHM, name: Kangra (Gaggal), driveHours: 2 }
+railhead: { code: PTK, name: Pathankot, driveHours: 4 }
+about: India's paragliding capital – tandem flights from the Billing meadows to Bir, Tibetan monasteries and a relaxed café village.
+note: Fly only with registered tandem operators; flights depend on the weather on the day.
+places:
+  - name: Billing to Bir Paragliding
+    type: Adventure
+    desc: Tandem flight from the Billing launch site (about 2,400 m) down to the Bir landing field.
+  - name: Chokling Monastery
+    type: Culture
+    desc: Colourful monastery at the centre of the Bir Tibetan colony.
+  - name: Sherab Ling Monastery
+    type: Culture
+    desc: Large, peaceful monastery set in pine forest near Bir.
+  - name: Deer Park Institute
+    type: Culture
+    desc: Study centre offering meditation, philosophy and art courses.
+  - name: Tibetan Colony Cafés
+    type: Food
+    desc: Momos, thukpa and coffee in the laid-back cafés around the landing site.
+  - name: Baijnath Temple
+    type: Temple
+    desc: 13th-century stone Shiva temple, about 15 km away.
+  - name: Rajgundha Trek
+    type: Adventure
+    desc: Forest trek from Billing to a remote valley village, usually with an overnight stay.
+source: https://en.wikipedia.org/wiki/Bir,_Himachal_Pradesh
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/An_aerial_view_of_Bir%2C_Kangra_valley_sights_nature_culture_Himachal_Pradesh_India_2015.jpg/1280px-An_aerial_view_of_Bir%2C_Kangra_valley_sights_nature_culture_Himachal_Pradesh_India_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Bir,_Kangra_valley_sights_nature_culture_Himachal_Pradesh_India_2015.jpg
+  author: Fredi Bach from Switzerland
+  licence: CC BY 2.0

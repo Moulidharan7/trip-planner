@@ -1,0 +1,52 @@
+id: agra
+name: Agra
+state: UP
+lat: 27.18
+lng: 78.02
+cat: [ plains ]
+interests: [ heritage, food ]
+fit: { family: 5, friends: 4, couple: 5, solo: 4, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 11, 12, 1 ]
+highlights:
+  - months: [ 2 ]
+    tag: festival
+    text: Taj Mahotsav crafts, food and music fair near the Taj
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 170
+remote: 0
+airport: { code: AGR, name: Agra, driveHours: 0.5 }
+railhead: { code: AGC, name: Agra Cantt, driveHours: 0.25 }
+about: Mughal capital on the Yamuna – the Taj Mahal, a red-sandstone fort and Akbar's abandoned city of Fatehpur Sikri nearby.
+note: The Taj Mahal is closed on Fridays. Summer (April–June) is very hot – go at sunrise.
+places:
+  - name: Taj Mahal
+    type: Heritage
+    desc: White-marble mausoleum built by Shah Jahan – visit at sunrise for soft light and thinner crowds.
+  - name: Agra Fort
+    type: Fort
+    desc: Huge red-sandstone Mughal fort with palaces looking across the river to the Taj.
+  - name: Fatehpur Sikri
+    type: Heritage
+    desc: Akbar's short-lived capital with Buland Darwaza and Salim Chishti's tomb, about 40 km away.
+  - name: Itimad-ud-Daulah's Tomb
+    type: Heritage
+    desc: The 'Baby Taj' – a small tomb covered in delicate stone inlay.
+  - name: Mehtab Bagh
+    type: Garden
+    desc: Riverside garden opposite the Taj, popular for sunset views.
+  - name: Akbar's Tomb, Sikandra
+    type: Heritage
+    desc: Grand tomb of Emperor Akbar set in a large walled garden.
+  - name: Sadar Bazaar & Kinari Bazaar
+    type: Food
+    desc: Busy markets for Agra petha, chaat and marble handicrafts.
+source: https://en.wikipedia.org/wiki/Agra
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Taj_Mahal%2C_Agra%2C_India.jpg/1280px-Taj_Mahal%2C_Agra%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India.jpg
+  author: Yann (talk)
+  licence: CC BY-SA 4.0

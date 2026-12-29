@@ -1,0 +1,58 @@
+id: varanasi
+name: Varanasi
+state: UP
+lat: 25.32
+lng: 83.01
+cat: [ plains ]
+interests: [ pilgrimage, heritage, food ]
+fit: { family: 4, friends: 5, couple: 4, solo: 5, kids: 3, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 11, 12, 1 ]
+highlights:
+  - months: [ 11 ]
+    tag: festival
+    text: Dev Deepawali – the ghats glow with lakhs of oil lamps on Kartik Purnima
+closures:
+  - months: [ 8, 9 ]
+    reason: When the Ganga floods, boat rides are suspended and the aarti moves to higher ground
+    hard: false
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 80
+remote: 0
+airport: { code: VNS, name: Varanasi, driveHours: 1 }
+railhead: { code: BSB, name: Varanasi Junction, driveHours: 0.5 }
+about: One of the world's oldest living cities – sunrise on the ghats, the Ganga aarti, narrow lanes, silk and street food.
+note: Phones and bags are not allowed inside Kashi Vishwanath – use the lockers. Old-city lanes are crowded and best explored on foot.
+places:
+  - name: Dashashwamedh Ghat Ganga Aarti
+    type: Culture
+    desc: Grand evening aarti with lamps, conch shells and chanting – watch from a boat or the steps.
+  - name: Kashi Vishwanath Temple
+    type: Temple
+    desc: One of the 12 Jyotirlingas, now reached through a wide new corridor from the river.
+  - name: Sunrise Boat Ride
+    type: Experience
+    desc: Row along the ghats at dawn as the city bathes and prays.
+  - name: Assi Ghat
+    type: Culture
+    desc: Southern ghat with morning music and yoga, and a relaxed café scene.
+  - name: Manikarnika Ghat
+    type: Culture
+    desc: The principal cremation ghat – observe quietly and respectfully.
+  - name: Sarnath
+    type: Heritage
+    desc: Where the Buddha gave his first sermon – stupa, ruins and a fine museum, 10 km away.
+  - name: Ramnagar Fort
+    type: Fort
+    desc: 18th-century sandstone fort and museum on the east bank of the Ganga.
+  - name: Old City Food Walk
+    type: Food
+    desc: Kachori-sabzi, malaiyo in winter, lassi and Banarasi paan in the lanes.
+source: https://en.wikipedia.org/wiki/Varanasi
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Ahilya_Ghat_by_the_Ganges%2C_Varanasi.jpg/1280px-Ahilya_Ghat_by_the_Ganges%2C_Varanasi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Ahilya_Ghat_by_the_Ganges,_Varanasi.jpg
+  author: Ken Wieland
+  licence: CC BY-SA 2.0

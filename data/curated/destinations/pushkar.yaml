@@ -1,0 +1,52 @@
+id: pushkar
+name: Pushkar
+state: RJ
+lat: 26.49
+lng: 74.55
+cat: [ desert, plains ]
+interests: [ pilgrimage, relax, food ]
+fit: { family: 4, friends: 5, couple: 4, solo: 5, kids: 3, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 10, 11 ]
+highlights:
+  - months: [ 10, 11 ]
+    tag: festival
+    text: Pushkar Camel Fair and Kartik Purnima bathing festival
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 510
+remote: 0
+airport: { code: KQH, name: Kishangarh, driveHours: 1 }
+railhead: { code: AII, name: Ajmer Junction, driveHours: 0.5 }
+about: A small holy town around a sacred lake – ghats, a rare Brahma temple, hilltop shrines and a laid-back café scene.
+note: Pushkar is a holy town – meat, eggs and alcohol are not served. Remove shoes on the ghats.
+places:
+  - name: Pushkar Lake & Ghats
+    type: Lake
+    desc: Sacred lake ringed by 50-plus ghats, with evening aarti.
+  - name: Brahma Temple
+    type: Temple
+    desc: One of the very few temples in India dedicated to Lord Brahma.
+  - name: Savitri Mata Temple
+    type: Viewpoint
+    desc: Hilltop shrine reached by ropeway or a steep climb, with sunrise views.
+  - name: Pushkar Fair Ground
+    type: Culture
+    desc: Site of the annual camel fair with traders, folk music and competitions.
+  - name: Sadar Bazaar
+    type: Shopping
+    desc: Long market street for clothes, silver jewellery and malpua.
+  - name: Varaha Temple
+    type: Temple
+    desc: Old temple dedicated to Vishnu's boar avatar.
+  - name: Ajmer Sharif Dargah
+    type: Culture
+    desc: Revered Sufi shrine of Khwaja Moinuddin Chishti, about 15 km away.
+source: https://en.wikipedia.org/wiki/Pushkar
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Pushkar.jpg/1280px-Pushkar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Pushkar.jpg
+  author: Bernard Gagnon
+  licence: CC BY-SA 3.0

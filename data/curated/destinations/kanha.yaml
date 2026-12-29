@@ -1,0 +1,58 @@
+id: kanha
+name: Kanha National Park
+state: MP
+lat: 22.23
+lng: 80.65
+cat: [ forest ]
+interests: [ wildlife, relax ]
+fit: { family: 4, friends: 4, couple: 4, solo: 3, kids: 4, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3, 4, 5 ]
+peak: [ 12, 1, 4, 5 ]
+highlights:
+  - months: [ 3, 4, 5 ]
+    tag: wildlife
+    text: Dry months when animals stay near water – the best tiger odds
+  - months: [ 11, 12, 1, 2 ]
+    tag: wildlife
+    text: Misty winter mornings on the meadows with herds of barasingha
+closures:
+  - months: [ 7, 8, 9 ]
+    reason: Core zones closed for the monsoon (about 1 July to 30 September); only limited buffer-zone safaris
+    hard: false
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 600
+remote: 0.5
+airport: { code: JLR, name: Jabalpur, driveHours: 4 }
+railhead: { code: JBP, name: Jabalpur, driveHours: 4 }
+about: Vast sal and bamboo forest with open meadows in the Maikal hills – tigers, leopards and the hard-ground barasingha saved from extinction here.
+note: Safari permits are released online by MP Forest and go fast. MP parks usually run no afternoon safari on Wednesdays and close on Holi and Diwali.
+places:
+  - name: Kanha Zone
+    type: Wildlife
+    desc: Famous meadows of the core with barasingha, gaur and good tiger territory.
+  - name: Kisli Zone
+    type: Wildlife
+    desc: Core zone entered from the Khatia side, with dense sal forest.
+  - name: Mukki Zone
+    type: Wildlife
+    desc: Eastern core zone, often quieter, reached from the Mukki gate.
+  - name: Sarhi Zone
+    type: Wildlife
+    desc: Less-visited core zone with hilly forest and streams.
+  - name: Bamni Dadar
+    type: Viewpoint
+    desc: Plateau viewpoint inside the park known for sunsets over the forest.
+  - name: Kanha Museum
+    type: Museum
+    desc: Small interpretation centre on the park's ecology and history.
+  - name: Baiga Villages
+    type: Culture
+    desc: Glimpse of the Baiga and Gond tribal way of life in the buffer villages.
+source: https://en.wikipedia.org/wiki/Kanha_Tiger_Reserve
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Tiger_Kanha_National_Park.jpg/1280px-Tiger_Kanha_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Tiger_Kanha_National_Park.jpg
+  author: Davidvraju
+  licence: CC BY-SA 4.0
