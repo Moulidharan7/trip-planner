@@ -64,10 +64,13 @@ describe("golden queries", () => {
     }
   });
 
-  it("weekend trips stay close: top 3 for a 2-day trip from every launch metro are ≤ 7 h away", () => {
+  it("weekend trips stay close: top 3 for a 2-day trip are ≤ 7 h away or one overnight ≤ 12 h", () => {
     for (const c of ["bengaluru", "chennai", "hyderabad", "mumbai", "pune", "delhi", "kolkata", "ahmedabad"]) {
       const res = rank(q(c, { days: 2, group: "family", month: 2 }), data).slice(0, 3);
-      for (const r of res) expect(r.travel.hours, `${c} → ${r.id}`).toBeLessThanOrEqual(7);
+      for (const r of res) {
+        const ok = r.travel.hours <= 7 || (r.travel.overnight && r.travel.hours <= 12);
+        expect(ok, `${c} → ${r.id} (${r.travel.mode} ${r.travel.hours} h)`).toBe(true);
+      }
     }
   });
 

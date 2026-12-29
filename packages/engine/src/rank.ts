@@ -35,6 +35,8 @@ const FLIGHT_PENALTY = 0.2;
  * not for a weekend): 2-day trip → 12 h costs ~0.48, 2 h costs ~0.08; 7-day trip → 12 h ≈ 0.18.
  */
 const HOUR_BURDEN = 0.027;
+/** A journey longer than this is more than one night on board. */
+const ONE_NIGHT_HOURS = 12;
 const hoursBurden = (hours: number, days: number) => HOUR_BURDEN * hours * Math.min(1.5, 3 / Math.max(2, days));
 const MAX_REASONS = 5;
 
@@ -123,7 +125,11 @@ export function scoreDestination(q: Query, d: Destination, ctx: Ctx): Result {
     1 -
       (2 * travel.dayCost) / Math.max(1, q.days) -
       // sleeping on a night train is far less tiring than the same hours on a bus
-      hoursBurden(travel.overnight && travel.mode === "train" ? travel.hours / 2 : travel.hours, q.days) -
+      // (on short trips only when the whole journey fits in about one night)
+      hoursBurden(
+        travel.overnight && travel.mode === "train" && (q.days > 3 || travel.hours <= ONE_NIGHT_HOURS) ? travel.hours / 2 : travel.hours,
+        q.days,
+      ) -
       (travel.mode === "flight" ? FLIGHT_PENALTY : 0),
   );
   const daysFit =
