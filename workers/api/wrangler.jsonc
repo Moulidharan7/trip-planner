@@ -1,7 +1,7 @@
 {
   // ONE Worker serves the whole app:
   //   - static site (apps/web/dist) as free static assets – works even if the API code fails
-  //   - /api/* routes (group votes) handled by src/index.ts with D1
+  //   - /api/* routes (group votes, optional accounts, feedback) handled by src/index.ts with D1
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "trippick",
   "main": "src/index.ts",
@@ -15,8 +15,18 @@
   },
   // Comma-separated origins allowed for CORS (local dev only – in production site and API share one origin).
   // Optional secret (never in this file): `wrangler secret put TURNSTILE_SECRET` enables Turnstile on poll creation.
-  "vars": { "ALLOWED_ORIGINS": "http://localhost:4321,http://127.0.0.1:4321" },
-  // Daily 03:00 UTC: delete expired polls (60 days) and old rate-limit rows.
+  // Optional sign-in (see docs/setup-auth.md). Each method switches on only when fully configured:
+  //   Google  = GOOGLE_CLIENT_ID (var, public) + secret GOOGLE_CLIENT_SECRET
+  //   Email   = EMAIL_FROM (var, a Brevo-verified sender) + secret BREVO_API_KEY
+  //   Passkey = always on (no configuration).
+  // Secrets are set with `wrangler secret put …` – never in this file (the repo is public).
+  "vars": {
+    "ALLOWED_ORIGINS": "http://localhost:4321,http://127.0.0.1:4321",
+    "GOOGLE_CLIENT_ID": "",
+    "EMAIL_FROM": "",
+    "EMAIL_FROM_NAME": "Trippick"
+  },
+  // Daily 03:00 UTC: delete expired polls (60 days), old rate-limit rows, expired sessions/sign-in links.
   "triggers": { "crons": ["0 3 * * *"] },
   "d1_databases": [
     { "binding": "DB", "database_name": "kahaan-chalein", "database_id": "3f30f1c7-d098-4aa9-8f04-d9ebd0ee1891", "migrations_dir": "migrations" }
