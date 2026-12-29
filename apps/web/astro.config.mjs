@@ -28,7 +28,7 @@ export default defineConfig({
             options: { cacheName: "pages", expiration: { maxEntries: 200 } },
           },
           {
-            urlPattern: /^https:\/\/upload\.wikimedia\.org\//,
+            urlPattern: /^https:\/\/(upload|thumb)\.wikimedia\.org\//,
             handler: "CacheFirst",
             options: { cacheName: "photos", expiration: { maxEntries: 300, maxAgeSeconds: 60 * 60 * 24 * 30 } },
           },
