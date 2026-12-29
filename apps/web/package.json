@@ -17,6 +17,7 @@
     "@astrojs/sitemap": "^3.6.0",
     "@kc/engine": "workspace:*",
     "@kc/schema": "workspace:*",
+    "@simplewebauthn/browser": "^14.2.0",
     "@tailwindcss/vite": "^4.1.0",
     "astro": "^5.16.0",
     "maplibre-gl": "^5.9.0",

@@ -1,0 +1,15 @@
+---
+// /account – profile, sign-in methods, synced trips, my polls, sign out, delete account.
+import Base from "../../layouts/Base.astro";
+import Account from "../../islands/auth/Account";
+import { langFromParam, langPaths, t } from "../../i18n";
+import { authStrings } from "../../components/auth/strings";
+export const getStaticPaths = langPaths;
+const lang = langFromParam(Astro.params.lang);
+const strings = authStrings(lang, ["auth.account.", "auth.error.", "auth.feedback.back"]);
+---
+<Base lang={lang} path="/account" title={t(lang, "auth.account.metaTitle")}>
+  <meta slot="head" name="robots" content="noindex" />
+  <h1 class="mb-4 text-2xl font-bold">{t(lang, "auth.account.title")}</h1>
+  <Account client:load lang={lang} strings={strings} />
+</Base>

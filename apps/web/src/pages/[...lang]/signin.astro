@@ -1,0 +1,55 @@
+---
+// /signin – optional sign-in front page (Google, passkey, email link). Content is never gated.
+import Base from "../../layouts/Base.astro";
+import SignIn from "../../islands/auth/SignIn";
+import { href, langFromParam, langPaths, t } from "../../i18n";
+import { authStrings } from "../../components/auth/strings";
+export const getStaticPaths = langPaths;
+const lang = langFromParam(Astro.params.lang);
+const strings = authStrings(lang, ["auth.signin.", "auth.error.", "auth.account.noName"]);
+const perks = [
+  ["sync", "M4 7h16M4 12h16M4 17h10"],
+  ["polls", "M8 21V11M16 21V5M12 21v-6"],
+  ["prefs", "M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"],
+  ["private", "M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"],
+] as const;
+---
+<Base lang={lang} path="/signin" title={t(lang, "auth.signin.metaTitle")} description={t(lang, "auth.signin.metaDescription")}>
+  <meta slot="head" name="robots" content="noindex, follow" />
+  <div class="relative -mx-4 -mt-4 overflow-hidden px-4 pb-10 pt-8 sm:pt-12">
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-orange-100 via-amber-50 to-transparent"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute -right-24 -top-24 -z-10 size-72 rounded-full bg-orange-300/30 blur-3xl"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute -left-24 top-40 -z-10 size-64 rounded-full bg-amber-200/40 blur-3xl"></div>
+
+    <div class="mx-auto grid max-w-md gap-8 md:max-w-none md:grid-cols-2 md:items-center md:gap-10">
+      <section>
+        <img src="/icons/icon.svg" alt="" width="64" height="64" class="size-16 rounded-2xl shadow-lg shadow-orange-900/20" />
+        <p class="mt-5 text-sm font-semibold uppercase tracking-wider text-brand-dark">{t(lang, "auth.signin.eyebrow")}</p>
+        <h1 class="mt-1 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">{t(lang, "auth.signin.title")}</h1>
+        <p class="mt-3 text-muted">{t(lang, "auth.signin.value")}</p>
+        <ul class="mt-5 space-y-3 text-sm">
+          {perks.map(([k, d]) => (
+            <li class="flex items-center gap-3">
+              <span class="grid size-9 shrink-0 place-items-center rounded-full bg-white text-brand shadow-sm ring-1 ring-orange-100" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d={d} /></svg>
+              </span>
+              {t(lang, `auth.signin.perk.${k}`)}
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <div>
+        <SignIn client:load lang={lang} strings={strings} />
+        <noscript><p class="mt-3 rounded-xl bg-white p-4 text-sm ring-1 ring-stone-200">JavaScript is needed to sign in. Everything else on Trippick works without it.</p></noscript>
+        <a href={href("/", lang)} class="mt-5 flex min-h-11 items-center justify-center font-semibold text-brand-dark hover:underline">
+          {t(lang, "auth.signin.skip")} →
+        </a>
+        <p class="mt-2 text-center text-xs text-muted">{t(lang, "auth.signin.optional")}</p>
+        <p class="mt-1 text-center text-xs text-muted">
+          {t(lang, "auth.signin.legalPrefix")} <a class="underline" href={href("/privacy", lang)}>{t(lang, "auth.signin.privacyLink")}</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+</Base>
