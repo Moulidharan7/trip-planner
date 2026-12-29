@@ -60,8 +60,8 @@ railhead:
   name: Chandigarh
   driveHours: 8
 about: Snow-capped peaks, adventure sports and the gateway to Lahaul through the Atal Tunnel.
-note: Rohtang Pass is open roughly May–Oct and needs a permit; Solang & Sissu offer snow in winter.
-permits: Rohtang Pass needs an online permit (seasonal, roughly May–Oct).
+note: Rohtang Pass is open roughly May–Nov and needs a permit; Solang & Sissu offer snow in winter.
+permits: Rohtang Pass needs an online permit (seasonal, roughly May–Nov).
 places:
   - name: Hadimba Devi Temple
     type: Temple
@@ -86,12 +86,13 @@ places:
     desc: Short trek from Vashisht to a sacred waterfall.
   - name: Naggar Castle
     type: Heritage
-    desc: 15th-century castle and the Roerich art gallery.
+    desc: 15th-century castle; the Roerich art gallery is about 1.5 km uphill.
   - name: Mall Road
     type: Shopping
     desc: Shawls, woollens and local food.
 source: https://en.wikipedia.org/wiki/Manali,_Himachal_Pradesh
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Manali_City.jpg/1280px-Manali_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Manali_City.jpg

@@ -36,7 +36,7 @@ places:
     desc: Island town on the Kaveri with Tipu Sultan's summer palace and the Ranganathaswamy temple.
   - name: Mysuru Zoo
     type: Wildlife
-    desc: One of India's oldest zoos, well kept and good for children.
+    desc: One of India's oldest zoos (1892), well kept and good for children; closed Tuesdays.
   - name: St. Philomena's Church
     type: Heritage
     desc: Neo-Gothic church with tall twin spires and stained glass.
@@ -47,7 +47,8 @@ places:
     type: Wildlife
     desc: River islets with nesting water birds and crocodiles, seen by boat.
 source: https://en.wikipedia.org/wiki/Mysore
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://upload.wikimedia.org/wikipedia/commons/5/56/Mysuru_Montage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
   page: https://commons.wikimedia.org/wiki/File:Mysuru_Montage.jpg

@@ -48,6 +48,7 @@ railhead:
   name: Kodai Road
   driveHours: 2.5
 about: The 'Princess of Hill Stations' – a star-shaped lake, pine forests and cliff-side walks in the Palani Hills.
+permits: Tourist vehicles need a free TN e-pass (epass.tnega.org) to enter; Berijam Lake needs a same-day pass from the forest office.
 places:
   - name: Kodai Lake
     type: Lake
@@ -60,7 +61,7 @@ places:
     desc: Three 120 m granite pillars rising out of the valley.
   - name: Guna Caves (Devil's Kitchen)
     type: Nature
-    desc: Deep caves between boulders, made famous by films.
+    desc: Deep caves made famous by films – seen only from a fenced viewpoint, no entry.
   - name: Bryant Park
     type: Garden
     desc: Lakeside botanical park with a large glasshouse.
@@ -74,7 +75,8 @@ places:
     type: Nature
     desc: Tall pine plantations, great for photos and short walks.
 source: https://en.wikipedia.org/wiki/Kodaikanal
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Boating_in_Kodaikanal_Lake_with_Mist.jpg/1280px-Boating_in_Kodaikanal_Lake_with_Mist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Boating_in_Kodaikanal_Lake_with_Mist.jpg

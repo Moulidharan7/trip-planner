@@ -102,7 +102,8 @@ places:
     type: Experience
     desc: Evening boat cruises from Panaji with music and folk dances.
 source: https://en.wikipedia.org/wiki/North_Goa_district
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sunset_at_Calangute.jpg/1280px-Sunset_at_Calangute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Sunset_at_Calangute.jpg

@@ -27,7 +27,7 @@ places:
     desc: White-marble mausoleum built by Shah Jahan – visit at sunrise for soft light and thinner crowds.
   - name: Agra Fort
     type: Fort
-    desc: Huge red-sandstone Mughal fort with palaces looking across the river to the Taj.
+    desc: Huge red-sandstone Mughal fort on the Yamuna, with marble palaces looking downriver to the Taj.
   - name: Fatehpur Sikri
     type: Heritage
     desc: Akbar's short-lived capital with Buland Darwaza and Salim Chishti's tomb, about 40 km away.
@@ -44,7 +44,8 @@ places:
     type: Food
     desc: Busy markets for Agra petha, chaat and marble handicrafts.
 source: https://en.wikipedia.org/wiki/Agra
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Taj_Mahal%2C_Agra%2C_India.jpg/1280px-Taj_Mahal%2C_Agra%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India.jpg

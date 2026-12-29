@@ -52,6 +52,7 @@ railhead:
   driveHours: 1.5
 about: The 'Queen of the Nilgiris' – tea gardens, lakes, misty viewpoints and the UNESCO-listed toy train.
 note: December–January nights can drop close to 0°C; carry warm layers.
+permits: Tourist vehicles registered outside the Nilgiris need a free TN e-pass (epass.tnega.org); daily caps apply in summer – check before you drive.
 places:
   - name: Government Botanical Garden
     type: Garden
@@ -78,7 +79,8 @@ places:
     type: Lake
     desc: Pristine, less-crowded lake surrounded by shola forest (forest-department trip).
 source: https://en.wikipedia.org/wiki/Ooty
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ooty_lake.jpg/1280px-Ooty_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Ooty_lake.jpg

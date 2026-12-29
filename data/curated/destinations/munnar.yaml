@@ -66,7 +66,7 @@ places:
     desc: Home of the endangered Nilgiri tahr with grassland views of Anamudi.
   - name: Tea Museum (KDHP)
     type: Museum
-    desc: See how tea is processed and taste fresh brews.
+    desc: See how tea is processed and taste fresh brews (closed Mondays).
   - name: Mattupetty Dam
     type: Lake
     desc: Boating on the reservoir surrounded by hills.
@@ -75,7 +75,7 @@ places:
     desc: Lakeside spot famous for its natural echo.
   - name: Top Station
     type: Viewpoint
-    desc: Highest point on the Munnar–Kodaikanal road with views into Tamil Nadu.
+    desc: Viewpoint on the Kerala–Tamil Nadu border with sweeping views into Tamil Nadu.
   - name: Attukal Waterfalls
     type: Waterfall
     desc: Scenic waterfall framed by tea-covered hills.
@@ -86,7 +86,8 @@ places:
     type: Viewpoint
     desc: Sweeping views of valleys and the Gap Road.
 source: https://en.wikipedia.org/wiki/Munnar
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Munnar_Overview.jpg/1280px-Munnar_Overview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Munnar_Overview.jpg

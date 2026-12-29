@@ -46,7 +46,7 @@ closures:
   - months:
       - 7
       - 8
-    reason: Rafting suspended during the monsoon
+    reason: Rafting suspended for the monsoon (about 1 July–15 September)
     hard: false
 days:
   - 2
@@ -64,15 +64,15 @@ railhead:
   driveHours: 0.75
 about: Yoga capital of the world on the Ganga – rafting, bridges, ashrams and evening aartis.
 places:
-  - name: Laxman Jhula & Ram Jhula
+  - name: Ram Jhula & Bajrang Setu
     type: Culture
-    desc: Iconic suspension bridges over the Ganga.
+    desc: Suspension bridges over the Ganga – the glass-floored Bajrang Setu now replaces the closed Laxman Jhula.
   - name: Triveni Ghat Ganga Aarti
     type: Culture
     desc: Evening river ceremony with lamps and chants.
   - name: White-water Rafting, Shivpuri
     type: Adventure
-    desc: Grade II–IV rapids – usually Sept to June.
+    desc: Grade II–IV rapids – usually mid-September to June.
   - name: Beatles Ashram
     type: Heritage
     desc: Graffiti-covered ashram where the Beatles stayed in 1968.
@@ -89,7 +89,8 @@ places:
     type: Temple
     desc: Famous ghat with a grand Ganga aarti (25 km away).
 source: https://en.wikipedia.org/wiki/Rishikesh
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Trayambakeshwar_Temple_VK.jpg/1280px-Trayambakeshwar_Temple_VK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Trayambakeshwar_Temple_VK.jpg

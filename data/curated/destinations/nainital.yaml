@@ -67,7 +67,8 @@ places:
     type: Viewpoint
     desc: Cliff-side temple and orchards with Himalayan views.
 source: https://en.wikipedia.org/wiki/Nainital
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Nainital_metro.jpg/1280px-Nainital_metro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Nainital_metro.jpg

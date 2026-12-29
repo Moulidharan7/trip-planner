@@ -31,7 +31,7 @@ highlights:
       - 1
       - 2
     tag: festival
-    text: Rann Utsav – tent city, folk music and crafts at Dhordo (roughly November to February)
+    text: Rann Utsav – tent city, folk music and crafts at Dhordo (roughly November to early March)
   - months:
       - 11
       - 12
@@ -87,7 +87,8 @@ places:
     type: Beach
     desc: Quiet beach town with a royal summer palace and dhow-building yard.
 source: https://en.wikipedia.org/wiki/Rann_of_Kutch
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Rann_of_Kutch_-_White_Desert.jpg/1280px-Rann_of_Kutch_-_White_Desert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Rann_of_Kutch_-_White_Desert.jpg

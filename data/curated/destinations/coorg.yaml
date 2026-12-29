@@ -69,7 +69,7 @@ places:
     desc: Watch elephants being bathed and fed on the Kaveri river bank.
   - name: Namdroling Monastery, Bylakuppe
     type: Culture
-    desc: The 'Golden Temple' – one of the largest Tibetan settlements in India.
+    desc: The 'Golden Temple' – a vast Tibetan monastery in Bylakuppe, one of India's largest Tibetan settlements.
   - name: Talacauvery
     type: Temple
     desc: Origin of the River Kaveri on the Brahmagiri hills.
@@ -83,7 +83,8 @@ places:
     type: Experience
     desc: Guided walk through a working coffee estate with tasting.
 source: https://en.wikipedia.org/wiki/Kodagu_district
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tadiandamol_Valley%2C_Western_Ghats.jpg/1280px-Tadiandamol_Valley%2C_Western_Ghats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Tadiandamol_Valley,_Western_Ghats.jpg
