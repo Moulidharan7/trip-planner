@@ -50,5 +50,8 @@
   "results.compare.bar": "Places to compare",
   "results.compare.needMore": "Pick 1 more place to compare",
   "results.compare.clear": "Clear",
-  "results.compare.cta": "Compare ({n})"
+  "results.compare.cta": "Compare ({n})",
+  "results.empty.widen": "Go further: within {km} km",
+  "results.empty.anyDistance": "Remove the distance limit",
+  "results.away": "📍 {km} km away (straight line)"
 }

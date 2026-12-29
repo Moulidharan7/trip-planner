@@ -3,7 +3,7 @@
  */
 import type { DataBundle, Destination, Festival, HighlightTag, Interest, Month, Msg, Query, Result, TravelEstimate } from "@kc/schema";
 import { MONTHS_EN } from "./messages.ts";
-import { estimateTravel, travelOptions, withRoads, type Origin } from "./travel.ts";
+import { estimateTravel, haversineKm, travelOptions, withRoads, type Origin } from "./travel.ts";
 
 /**
  * Score weights (sum 100). Per query, some are scaled and the score is normalised again:
@@ -186,6 +186,11 @@ export function scoreDestination(q: Query, d: Destination, ctx: Ctx): Result {
   const daysThere = Math.max(0, q.days - 2 * travel.dayCost);
 
   /* ---- hard filters ---- */
+  // radius first: when a place is out of range, that's the reason the user cares about
+  if (q.maxKm && q.maxKm > 0) {
+    const km = Math.round(haversineKm(ctx.origin, d));
+    if (km > q.maxKm) failures.push({ code: "excl.tooFar", params: { km, max: q.maxKm } });
+  }
   if (q.landscapes.length && !q.landscapes.some((l) => d.cat.includes(l))) failures.push({ code: "excl.landscape" });
   const hard = d.closures.find((c) => c.hard && c.months.includes(m));
   if (hard) failures.push({ code: "excl.closed", params: { ...mp, reason: hard.reason } });

@@ -121,6 +121,46 @@ html.text-lg-mode { font-size: 118%; }
   /* round info pill (destination facts, tags) */
   .pill { @apply inline-flex items-center gap-1.5 rounded-full bg-surface px-3 py-1.5 text-sm font-medium shadow-xs ring-1 ring-line; }
 
+  /* distance slider: filled teal track up to the thumb (--fill set inline), 28 px thumb, 44 px touch height */
+  .radius-range {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 2.75rem;
+    background: transparent;
+    cursor: pointer;
+    touch-action: pan-y;
+  }
+  .radius-range::-webkit-slider-runnable-track {
+    height: 0.5rem;
+    border-radius: 9999px;
+    background: linear-gradient(to right, var(--color-brand) var(--fill, 100%), var(--color-brand-100) var(--fill, 100%));
+  }
+  .radius-range::-moz-range-track { height: 0.5rem; border-radius: 9999px; background: var(--color-brand-100); }
+  .radius-range::-moz-range-progress { height: 0.5rem; border-radius: 9999px; background: var(--color-brand); }
+  .radius-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 1.75rem;
+    height: 1.75rem;
+    margin-top: -0.625rem;
+    border-radius: 9999px;
+    background: #fff;
+    border: 3px solid var(--color-brand);
+    box-shadow: 0 2px 6px rgb(0 0 0 / 0.2);
+  }
+  .radius-range::-moz-range-thumb {
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 9999px;
+    background: #fff;
+    border: 3px solid var(--color-brand);
+    box-shadow: 0 2px 6px rgb(0 0 0 / 0.2);
+  }
+  .radius-range:focus { box-shadow: none; }
+  .radius-range:focus-visible { outline: none; }
+  .radius-range:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px var(--color-brand-200); }
+  .radius-range:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 4px var(--color-brand-200); }
+
   /* home hero: deep teal with a soft light from the top-left */
   .hero-surface {
     background:

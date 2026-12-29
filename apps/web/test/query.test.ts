@@ -3,6 +3,7 @@ import { GROUPS as SCHEMA_GROUPS, INTERESTS as SCHEMA_INTERESTS, LANDSCAPES as S
 import {
   applyOrigin,
   cleanLabel,
+  cleanRadius,
   GROUPS,
   INTERESTS,
   LANDSCAPES,
@@ -198,5 +199,23 @@ describe("remembered origin (kc.city + kc.place)", () => {
     const r = withRememberedOrigin(readQuery("c=delhi", ids, jan), ids);
     expect(r.query.originId).toBe("delhi");
     expect(r.place).toBeUndefined();
+  });
+});
+
+describe("distance radius (r)", () => {
+  it("round-trips r through the URL and snaps to 50 km stops", () => {
+    const { query } = readQuery("c=bengaluru&d=2&r=100", ids, jan);
+    expect(query.maxKm).toBe(100);
+    expect(writeQuery(query, jan)).toContain("r=100");
+    expect(readQuery("c=bengaluru&r=120", ids, jan).query.maxKm).toBe(100);
+    expect(readQuery("c=bengaluru&r=10", ids, jan).query.maxKm).toBe(50);
+  });
+
+  it("missing, junk or beyond-max radius means any distance (no r written)", () => {
+    for (const r of ["", "abc", "0", "-50", "5000"]) expect(readQuery(`c=bengaluru&r=${r}`, ids, jan).query.maxKm).toBeUndefined();
+    expect(writeQuery(readQuery("c=bengaluru", ids, jan).query, jan)).not.toContain("r=");
+    expect(cleanRadius(undefined)).toBeUndefined();
+    expect(cleanRadius(1000)).toBe(1000);
+    expect(cleanRadius(1050)).toBeUndefined();
   });
 });

@@ -143,7 +143,13 @@ export function querySummary(tr: Tr, q: Query, cityName: string): string {
   const who = [tr(`finder.group.${q.group}`)];
   if (q.kids) who.push(tr("finder.kids"));
   if (q.seniors) who.push(tr("finder.seniors"));
-  return [cityName, tr(q.days === 1 ? "common.day" : "common.days", { n: q.days }), tr(`month.${q.month}`), who.join(" + ")]
+  return [
+    cityName,
+    q.maxKm ? tr("finder.radius.within", { km: q.maxKm }) : "",
+    tr(q.days === 1 ? "common.day" : "common.days", { n: q.days }),
+    tr(`month.${q.month}`),
+    who.join(" + "),
+  ]
     .filter(Boolean)
     .join(" · ");
 }

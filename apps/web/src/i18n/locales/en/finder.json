@@ -101,5 +101,13 @@
   "finder.city.locUnsupported": "This browser can't share your location – please type your town.",
   "finder.city.locOutside": "You seem to be outside India – please type a town in India.",
   "finder.city.privacy": "Rounded to about 1 km, so shared links never show your exact address.",
-  "attr.places": "Town and area names: OpenStreetMap contributors (ODbL) and GeoNames (CC BY 4.0)."
+  "attr.places": "Town and area names: OpenStreetMap contributors (ODbL) and GeoNames (CC BY 4.0).",
+  "finder.radius.label": "How far can you go?",
+  "finder.radius.within": "Within {km} km",
+  "finder.radius.any": "Any distance",
+  "finder.radius.anyShort": "Any",
+  "finder.radius.hint": "Slide to set a range. Distance is measured in a straight line from your start point.",
+  "finder.radius.count": "{n} places within {km} km",
+  "finder.radius.countOne": "1 place within {km} km",
+  "finder.radius.none": "No places that close yet – slide right to go further."
 }

@@ -10,6 +10,7 @@ import type { City, Query, TravelMode } from "@kc/schema";
 import { langHref, makeT, type Dict, type Lang } from "../../lib/format";
 import {
   applyOrigin,
+  cleanRadius,
   GROUPS,
   INTERESTS,
   LANDSCAPES,
@@ -23,6 +24,7 @@ import {
 } from "../../lib/query";
 import Chip from "../../components/ui/Chip";
 import CityPicker from "../../components/ui/CityPicker";
+import RadiusSlider from "../../components/ui/RadiusSlider";
 
 export interface FinderProps {
   lang: Lang;
@@ -86,6 +88,9 @@ export default function Finder({ lang, strings, cities }: FinderProps) {
     if (!start) next = applyOrigin(next, next.originId, null);
     setPlace(start);
     if (next.days) next.days = Math.min(MAX_DAYS, Math.max(1, Math.round(next.days)));
+    const radius = cleanRadius(next.maxKm);
+    if (radius) next.maxKm = radius;
+    else delete next.maxKm;
     setQ(next);
     setCustom(!(DAY_CHIPS as readonly number[]).includes(next.days));
     if (next.landscapes.length || next.interests.length) setMoreOpen(true);
@@ -150,6 +155,17 @@ export default function Finder({ lang, strings, cities }: FinderProps) {
             place={place}
             onChange={setCity}
             error={cityError}
+          />
+          <RadiusSlider
+            t={t}
+            value={q.maxKm}
+            origin={place ?? cities.find((c) => c.id === q.originId)}
+            onChange={(km) =>
+              setQ((prev) => {
+                const { maxKm: _drop, ...rest } = prev;
+                return km ? { ...rest, maxKm: km } : rest;
+              })
+            }
           />
         </section>
 

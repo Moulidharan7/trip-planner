@@ -4,6 +4,7 @@
  *   l=hills,beach  i=snow  b=2 (max budget tier)  t=road,train (modes; omitted = all)
  *   o=0 (no overnight travel)  h=1 (hidden gems)  lw=1 (long weekend)  p=packed
  *   at=12.97,77.75 (exact start point; `c` stays = nearest curated city)  n=Whitefield (its name)  me=1 (from GPS)
+ *   r=100 (only places within 100 km straight-line of the start point; omitted = any distance)
  * Only non-default values are written, so links stay short.
  */
 import type { Group, Interest, Landscape, Month, Query, TravelMode } from "@kc/schema";
@@ -71,6 +72,16 @@ export const INTERESTS = [
 ] as const satisfies readonly Interest[];
 export const MODES: TravelMode[] = ["road", "train", "flight"];
 export const MAX_DAYS = 15;
+/** Distance slider: 50 km steps up to RADIUS_MAX; the stop after it means "any distance" (no filter). */
+export const RADIUS_STEP = 50;
+export const RADIUS_MAX = 1000;
+
+/** Clamp a radius to the slider's stops; undefined (= any distance) for missing, invalid or beyond-max values. */
+export function cleanRadius(raw: unknown): number | undefined {
+  const n = Number(raw);
+  if (raw == null || raw === "" || !Number.isFinite(n) || n <= 0 || n > RADIUS_MAX) return undefined;
+  return Math.max(RADIUS_STEP, Math.round(n / RADIUS_STEP) * RADIUS_STEP);
+}
 
 function list<T extends string>(raw: string | null, allowed: readonly T[]): T[] {
   if (!raw) return [];
@@ -120,6 +131,8 @@ export function readQuery(input: string | URLSearchParams, cityIds: Iterable<str
   if (flag(p.get("h"))) q.hiddenGems = true;
   if (flag(p.get("lw"))) q.longWeekend = true;
   if (p.get("p") === "packed") q.pace = "packed";
+  const r = cleanRadius(p.get("r"));
+  if (r) q.maxKm = r;
   const place = hasCity ? readPlace(p) : undefined;
   if (place) q.originPoint = { lat: place.lat, lng: place.lng };
   return place ? { query: q, hasCity, place } : { query: q, hasCity };
@@ -153,6 +166,8 @@ export function writeQuery(q: Query, now = new Date(), place?: Pick<OriginPlace,
   if (q.hiddenGems) p.set("h", "1");
   if (q.longWeekend) p.set("lw", "1");
   if (q.pace === "packed") p.set("p", "packed");
+  const r = cleanRadius(q.maxKm);
+  if (r) p.set("r", String(r));
   // URLSearchParams encodes "," as %2C – keep lists readable in shared links.
   return p.toString().replace(/%2C/g, ",");
 }

@@ -294,6 +294,8 @@ export interface Query {
   longWeekend?: boolean;
   hiddenGems?: boolean;
   pace?: "relaxed" | "packed";
+  /** Only places within this straight-line distance (km) of the start point; undefined = any distance. */
+  maxKm?: number;
 }
 
 /** i18n-friendly message: the web app translates `code` with `params`. */

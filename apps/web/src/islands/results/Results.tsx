@@ -5,7 +5,7 @@
  */
 import { useEffect, useMemo, useState } from "preact/hooks";
 import type { ComponentType } from "preact";
-import { explain, rank } from "@kc/engine";
+import { explain, haversineKm, rank } from "@kc/engine";
 import type { DataBundle, Destination, Query, Result } from "@kc/schema";
 import {
   fmtDays,
@@ -24,7 +24,7 @@ import {
   type Lang,
   type Tr,
 } from "../../lib/format";
-import { loadBundle, readQuery, withRememberedOrigin, writeQuery, type OriginPlace } from "../../lib/query";
+import { loadBundle, RADIUS_MAX, RADIUS_STEP, readQuery, withRememberedOrigin, writeQuery, type OriginPlace } from "../../lib/query";
 import ShareBar from "../../components/share/ShareBar";
 import AddToVote from "../../components/vote/AddToVote";
 import { useShortlist } from "../../components/vote/store";
@@ -148,7 +148,7 @@ export default function Results({ lang, strings }: ResultsProps) {
       </div>
 
       {results.length === 0 ? (
-        <Empty t={t} />
+        <Empty t={t} widen={query.maxKm ? widenLink(query, data, place, lang) : undefined} />
       ) : (
         <>
           <div class="mt-3 flex items-center justify-between gap-2">
@@ -196,6 +196,7 @@ export default function Results({ lang, strings }: ResultsProps) {
                   lang={lang}
                   strings={strings}
                   qs={qs}
+                  awayKm={query.maxKm ? Math.round(haversineKm({ lat: place?.lat ?? city.lat, lng: place?.lng ?? city.lng }, dests.get(r.id)!)) : undefined}
                   comparing={picked.includes(r.id)}
                   onCompare={() => toggleCompare(r.id)}
                 />
@@ -293,10 +294,12 @@ function Card(props: {
   lang: Lang;
   strings: Dict;
   qs: string;
+  /** straight-line km from the start (shown only for a radius search) */
+  awayKm?: number | undefined;
   comparing: boolean;
   onCompare: () => void;
 }) {
-  const { r, d, t, lang, strings, qs, comparing, onCompare } = props;
+  const { r, d, t, lang, strings, qs, awayKm, comparing, onCompare } = props;
   const link = `${langHref(`/d/${d.id}`, lang)}?${qs}`;
   return (
     <li id={`r-${d.id}`} class="scroll-mt-20 overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-stone-200">
@@ -348,6 +351,7 @@ function Card(props: {
           <p class="mt-1 text-sm">
             {MODE_EMOJI[r.travel.mode]} {travelLine(t, r)} · {t(r.daysThere === 1 ? "results.dayThere" : "results.daysThere", { n: fmtDays(r.daysThere) })}
           </p>
+          {awayKm !== undefined && <p class="mt-0.5 text-xs text-muted">{t("results.away", { km: awayKm })}</p>}
         </div>
       </div>
       {(r.reasons.length > 0 || r.warnings.length > 0) && (
@@ -378,11 +382,36 @@ function Card(props: {
   );
 }
 
-function Empty({ t }: { t: Tr }) {
+/**
+ * "Go further" link for a radius search with no results: the smallest 50 km step that finds ≥ 3 places
+ * (or as many as exist without a limit); past RADIUS_MAX it removes the limit.
+ */
+function widenLink(query: Query, data: DataBundle, place: OriginPlace | undefined, lang: Lang): { href: string; km?: number } {
+  const unlimited = rank({ ...query, maxKm: undefined }, data).length;
+  const want = Math.min(3, unlimited);
+  let km: number | undefined;
+  for (let r = (query.maxKm ?? 0) + RADIUS_STEP; r <= RADIUS_MAX; r += RADIUS_STEP) {
+    if (rank({ ...query, maxKm: r }, data).length >= Math.max(1, want)) {
+      km = r;
+      break;
+    }
+  }
+  const next: Query = { ...query };
+  if (km) next.maxKm = km;
+  else delete next.maxKm;
+  return { href: `${langHref("/results", lang)}?${writeQuery(next, undefined, place)}`, km };
+}
+
+function Empty({ t, widen }: { t: Tr; widen?: { href: string; km?: number } }) {
   return (
     <div class="mt-4 rounded-2xl bg-white p-5 ring-1 ring-stone-200">
       <h2 class="text-lg font-bold">{t("results.empty.title")}</h2>
-      <p class="mt-1 text-sm text-muted">{t("results.empty.body")}</p>
+      {widen && (
+        <a href={widen.href} class="btn btn-primary mt-3">
+          {widen.km ? t("results.empty.widen", { km: widen.km }) : t("results.empty.anyDistance")} →
+        </a>
+      )}
+      <p class="mt-3 text-sm text-muted">{t("results.empty.body")}</p>
       <ul class="mt-2 list-disc space-y-1 pl-5 text-sm">
         {[1, 2, 3, 4].map((i) => (
           <li>{t(`results.empty.tip${i}`)}</li>

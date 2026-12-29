@@ -172,6 +172,9 @@ export function parseText(text: string, cities: City[]): Partial<Query> {
   else if (/\b(?:luxury|premium|5 star|five star)\b/i.test(t)) q.budget = 3;
   if (/\b(?:road ?trip|by car|self ?drive|drive|driving|bike trip)\b/i.test(t)) q.modes = ["road"];
   else if (/\b(?:no flights?|without flights?|train or bus|bus or train)\b/i.test(t)) q.modes = ["road", "train"];
+  // "within 100 km", "under 200kms", "150 kilometres" → radius (the web form snaps it to its 50 km stops)
+  const km = t.match(/\b(\d{2,4})\s*(?:km|kms|kilomet(?:er|re)s?)\b/i);
+  if (km) q.maxKm = Math.min(3000, Math.max(10, Number(km[1])));
   if (/\b(?:packed|hectic|cover maximum|see everything)\b/i.test(t)) q.pace = "packed";
   else if (/\b(?:relaxed|slow|leisurely|aaram se)\b/i.test(t)) q.pace = "relaxed";
 

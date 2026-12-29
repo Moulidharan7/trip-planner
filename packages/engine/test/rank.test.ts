@@ -24,6 +24,21 @@ describe("hard filters", () => {
     expect(all.map((r) => r.id)).toEqual(["sea", "near"]); // excluded listed last
   });
 
+  it("distance radius (maxKm) keeps only places within range, measured from the exact start point", () => {
+    const b = bundle(near, dest({ id: "close", lat: 13.37, lng: 77.68 })); // Nandi Hills area, ~50 km
+    const query = q("bengaluru", { maxKm: 100 });
+    expect(rank(query, b).map((r) => r.id)).toEqual(["close"]);
+    const why = explain(query, b, "near")!;
+    expect(why.excluded?.code).toBe("excl.tooFar");
+    expect(why.excluded?.params).toMatchObject({ max: 100 });
+    expect(formatMsg(why.excluded!)).toMatch(/^\d+ km away – outside your 100 km range$/);
+    // no radius = no distance filter
+    expect(rank(q("bengaluru"), b).map((r) => r.id).sort()).toEqual(["close", "near"]);
+    // a start point next to "near" brings it into range
+    const fromNear = q("bengaluru", { maxKm: 50, originPoint: { lat: 13.3, lng: 75.8 } });
+    expect(rank(fromNear, b).map((r) => r.id)).toEqual(["near"]);
+  });
+
   it("not enough days → excl.days with min/have", () => {
     const far = dest({ id: "far", days: [4, 6], lat: 15.5, lng: 74.0 });
     const r = explain(q("bengaluru", { days: 3 }), bundle(far), "far")!;

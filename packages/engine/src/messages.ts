@@ -72,6 +72,7 @@ export const ENGINE_MESSAGES_EN: Record<string, string> = {
   "excl.altitude": "Too high ({m} m) for kids or seniors",
   "excl.budget": "Above your budget",
   "excl.noMode": "Can't be reached with the travel modes you picked",
+  "excl.tooFar": "{km} km away – outside your {max} km range",
 
   // itinerary titles
   "itin.title.dayTrip": "Day {n} · Day trip",

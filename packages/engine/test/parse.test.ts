@@ -16,6 +16,12 @@ describe("parseQuery – English", () => {
     });
   });
 
+  it("distance radius: 'within 100 km' → maxKm; no km = no radius", () => {
+    expect(p("weekend from Bangalore within 100 km")).toMatchObject({ originId: "bengaluru", days: 2, maxKm: 100 });
+    expect(p("day trip from Pune under 150kms").maxKm).toBe(150);
+    expect(p("3 days hills from Chennai in Jan").maxKm).toBeUndefined();
+  });
+
   it("aliases and full month names", () => {
     expect(p("beach trip from Bangalore in December for 4 days")).toMatchObject({
       originId: "bengaluru",
