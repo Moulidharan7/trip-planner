@@ -13,6 +13,11 @@
     "test": "pnpm -r --if-present run test",
     "typecheck": "pnpm -r --if-present run typecheck",
     "build": "pnpm run data && pnpm --filter @kc/web run build",
-    "dev": "pnpm run data && pnpm --filter @kc/web run dev"
+    "dev": "pnpm run data && pnpm --filter @kc/web run dev",
+    "e2e": "playwright test",
+    "e2e:chrome": "E2E_CHANNEL=chrome playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
   }
 }
