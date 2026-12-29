@@ -90,3 +90,8 @@ places:
     desc: Famous ghat with a grand Ganga aarti (25 km away).
 source: https://en.wikipedia.org/wiki/Rishikesh
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Trayambakeshwar_Temple_VK.jpg/1280px-Trayambakeshwar_Temple_VK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Trayambakeshwar_Temple_VK.jpg
+  author: VK1983
+  licence: CC BY-SA 4.0

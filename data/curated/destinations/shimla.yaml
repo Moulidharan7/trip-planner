@@ -82,3 +82,8 @@ places:
     desc: Apple orchards, pine forests and a historic golf course.
 source: https://en.wikipedia.org/wiki/Shimla
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Landscape_of_Shimla_%2C_Himachal_Pradesh.jpg/1280px-Landscape_of_Shimla_%2C_Himachal_Pradesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Landscape_of_Shimla_,_Himachal_Pradesh.jpg
+  author: Navneet Sharma
+  licence: CC BY-SA 4.0

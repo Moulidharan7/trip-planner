@@ -85,3 +85,8 @@ places:
     desc: 200-year-old monastery in a pine forest.
 source: https://en.wikipedia.org/wiki/Gangtok
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kangch-Goechala.jpg/1280px-Kangch-Goechala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Kangch-Goechala.jpg
+  author: Ashinpt at enwiki
+  licence: CC BY-SA 3.0

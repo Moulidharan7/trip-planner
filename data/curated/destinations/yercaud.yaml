@@ -69,3 +69,8 @@ places:
     desc: Orchids and rare plants of the Eastern Ghats.
 source: https://en.wikipedia.org/wiki/Yercaud
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Yercaud_lake.jpg/1280px-Yercaud_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Yercaud_lake.jpg
+  author: Riju K
+  licence: CC BY-SA 2.0

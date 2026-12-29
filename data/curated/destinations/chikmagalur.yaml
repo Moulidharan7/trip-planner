@@ -81,3 +81,8 @@ places:
     desc: Learn about coffee from bean to cup.
 source: https://en.wikipedia.org/wiki/Chikmagalur
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Chikmagalur%2C_India._%287793316622%29.jpg/1280px-Chikmagalur%2C_India._%287793316622%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Chikmagalur,_India._(7793316622).jpg
+  author: Prof. Mohamed Shareef from Mysore
+  licence: CC BY-SA 2.0

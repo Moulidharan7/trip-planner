@@ -67,3 +67,8 @@ places:
     desc: Rock formation shaped like a toad, with lake views.
 source: https://en.wikipedia.org/wiki/Mount_Abu
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Mount_Abu.jpg/1280px-Mount_Abu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Mount_Abu.jpg
+  author: Andreas Kleemann
+  licence: CC BY-SA 3.0 de

@@ -67,3 +67,8 @@ places:
     desc: Quiet village beside an enchanting pine forest.
 source: https://en.wikipedia.org/wiki/Kasol
 verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Kasol_mountain_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Kasol_mountain_view.jpg
+  author: BenSalo
+  licence: CC BY-SA 3.0

@@ -81,3 +81,8 @@ places:
     desc: Remote, pristine lake in the Changthang plateau.
 source: https://en.wikipedia.org/wiki/Leh
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Leh_City_seen_from_Shanti_Stupa.JPG/1280px-Leh_City_seen_from_Shanti_Stupa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Leh_City_seen_from_Shanti_Stupa.JPG
+  author: Anirvan Shukla
+  licence: CC BY-SA 3.0

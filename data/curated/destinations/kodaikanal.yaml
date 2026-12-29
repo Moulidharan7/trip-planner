@@ -75,3 +75,8 @@ places:
     desc: Tall pine plantations, great for photos and short walks.
 source: https://en.wikipedia.org/wiki/Kodaikanal
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Boating_in_Kodaikanal_Lake_with_Mist.jpg/1280px-Boating_in_Kodaikanal_Lake_with_Mist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Boating_in_Kodaikanal_Lake_with_Mist.jpg
+  author: KARTY JazZ
+  licence: CC BY-SA 4.0

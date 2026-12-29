@@ -67,3 +67,8 @@ places:
     desc: Coffee plantations and valley views.
 source: https://en.wikipedia.org/wiki/Araku_Valley
 verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b0/Araku-valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Araku-valley.jpg
+  author: Eswararaokenguva
+  licence: CC BY-SA 4.0

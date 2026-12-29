@@ -85,3 +85,8 @@ places:
     desc: Asia's largest tulip garden (April).
 source: https://en.wikipedia.org/wiki/Srinagar
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Red_and_Yellow_Tulips.JPG/1280px-Red_and_Yellow_Tulips.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Red_and_Yellow_Tulips.JPG
+  author: Abdars
+  licence: CC BY-SA 3.0
