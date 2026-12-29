@@ -37,6 +37,8 @@ const FLIGHT_PENALTY = 0.2;
 const HOUR_BURDEN = 0.027;
 /** A journey longer than this is more than one night on board. */
 const ONE_NIGHT_HOURS = 12;
+/** Share of a night train's hours that still feels like travel: families with kids/seniors sleep worse on trains. */
+const nightTrainFactor = (q: Pick<Query, "group" | "kids" | "seniors">) => (q.kids || q.seniors || q.group === "family" ? 0.7 : 0.5);
 const hoursBurden = (hours: number, days: number) => HOUR_BURDEN * hours * Math.min(1.5, 3 / Math.max(2, days));
 const MAX_REASONS = 5;
 /** Season bonus when a festival at the destination falls in the travel month (≤ the smallest highlight bonus). */
@@ -169,7 +171,9 @@ export function scoreDestination(q: Query, d: Destination, ctx: Ctx): Result {
       // sleeping on a night train is far less tiring than the same hours on a bus
       // (on short trips only when the whole journey fits in about one night)
       hoursBurden(
-        travel.overnight && travel.mode === "train" && (q.days > 3 || travel.hours <= ONE_NIGHT_HOURS) ? travel.hours / 2 : travel.hours,
+        travel.overnight && travel.mode === "train" && (q.days > 3 || travel.hours <= ONE_NIGHT_HOURS)
+          ? travel.hours * nightTrainFactor(q)
+          : travel.hours,
         q.days,
       ) -
       (travel.mode === "flight" ? FLIGHT_PENALTY : 0),
