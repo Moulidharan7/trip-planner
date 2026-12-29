@@ -39,3 +39,8 @@ places:
     desc: Zorbing, rappelling and zip-lining run by the tourism resort.
 source: https://en.wikipedia.org/wiki/Horsley_Hills
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Horsley_hills_HDR.jpg/1280px-Horsley_hills_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Horsley_hills_HDR.jpg
+  author: Shyamal
+  licence: CC BY-SA 3.0
