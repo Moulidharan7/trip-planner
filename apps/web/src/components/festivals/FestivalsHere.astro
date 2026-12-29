@@ -1,0 +1,33 @@
+---
+/** "Festivals here" – festivals linked to one destination (renders nothing when there are none). */
+import { href, t, type Lang } from "../../i18n";
+import { bundle } from "../../lib/data";
+import { festivalYear, fmtFestDates } from "../../lib/festivals";
+
+interface Props { lang: Lang; destId: string; }
+const { lang, destId } = Astro.props;
+const all = bundle.festivals ?? [];
+const list = all.filter((f) => f.destinations.includes(destId));
+const year = all.length ? festivalYear(all) : undefined;
+---
+{list.length > 0 && (
+  <section aria-labelledby="fest-h">
+    <h2 id="fest-h" class="h-section">{t(lang, "fest.here")}</h2>
+    <ul class="card mt-3 divide-y divide-line">
+      {list.map((f) => (
+        <li class="flex gap-3 p-3.5">
+          <span class="grid size-11 shrink-0 place-items-center rounded-xl bg-accent/15 text-xl" aria-hidden="true">🎉</span>
+          <div>
+            <h3 class="font-semibold leading-snug">{f.name}</h3>
+            <p class="text-sm font-semibold text-brand-dark">
+              <time datetime={f.start}>{fmtFestDates(lang, f)}</time>
+              {!f.confirmed && <span class="ml-1 rounded-full bg-amber-100 px-2 py-0.5 text-xs text-amber-900" title={t(lang, "fest.estimatedInfo")}>{t(lang, "fest.estimated")}</span>}
+            </p>
+            <p class="mt-0.5 text-sm text-muted">{f.desc}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+    <a class="mt-1 inline-flex min-h-11 items-center text-sm font-semibold text-brand-dark underline" href={href("/festivals", lang)}>{t(lang, "fest.hereAll", { year: year ?? "" })} →</a>
+  </section>
+)}

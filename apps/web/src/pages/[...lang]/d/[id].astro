@@ -9,6 +9,7 @@ import DestinationMap from "../../../components/map/DestinationMap";
 import AddToVote from "../../../components/vote/AddToVote";
 import TripPlan from "../../../islands/destination/TripPlan";
 import SaveButton from "../../../islands/destination/SaveButton";
+import FestivalsHere from "../../../components/festivals/FestivalsHere.astro";
 import { pickStrings } from "../../../components/ui/strings";
 import { LANGS, MONTHS, href, langFromParam, t } from "../../../i18n";
 import { cities, destinations, reportUrl } from "../../../lib/data";
@@ -128,6 +129,8 @@ const jsonLd = {
         </>
       )}
     </section>
+
+    <FestivalsHere lang={lang} destId={d.id} />
 
     {(d.permits || d.note) && (
       <section class="space-y-2 rounded-2xl bg-amber-50 p-4 text-sm leading-relaxed ring-1 ring-amber-200">

@@ -1,0 +1,188 @@
+---
+/**
+ * Festival calendar (en; hi/ta fall back to English strings). Fully static: every festival is rendered
+ * month by month at build time; a tiny script filters by month and region (?m=10&r=south, shareable).
+ * Without JS the full list is shown.
+ */
+import Base from "../../layouts/Base.astro";
+import { fmtMonth } from "../../islands/longweekends/util";
+import { href, langFromParam, langPaths, t } from "../../i18n";
+import { bundle, destById, reportUrl } from "../../lib/data";
+import { STATE_NAMES } from "../../lib/format";
+import { REGIONS, festivalRegions, festivalYear, fmtFestDates, monthsInYear } from "../../lib/festivals";
+
+export const getStaticPaths = langPaths;
+const lang = langFromParam(Astro.params.lang);
+
+const all = bundle.festivals ?? [];
+const year = all.length ? festivalYear(all) : new Date().getFullYear();
+const items = all
+  .map((f) => ({ f, months: monthsInYear(f, year), regions: festivalRegions(f, destById) }))
+  .filter((x) => x.months.length);
+const MONTH_NUMS = Array.from({ length: 12 }, (_, i) => i + 1);
+const monthName = (m: number) => fmtMonth(lang, `${year}-${String(m).padStart(2, "0")}-01`);
+const byMonth = MONTH_NUMS.map((m) => ({ m, list: items.filter((x) => x.months.includes(m)) })).filter((g) => g.list.length);
+const total = items.length;
+
+const title = t(lang, "fest.seoTitle", { year });
+const description = t(lang, "fest.seoDesc", { year, n: total });
+const site = Astro.site ?? new URL("https://trippick.kc-api.workers.dev");
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: title,
+  itemListElement: items.map((x, i) => {
+    const d = destById.get(x.f.destinations[0]!);
+    return {
+      "@type": "ListItem",
+      position: i + 1,
+      item: {
+        "@type": "Event",
+        name: x.f.name,
+        description: x.f.desc,
+        startDate: x.f.start,
+        endDate: x.f.end,
+        eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+        location: {
+          "@type": "Place",
+          name: d?.name ?? x.f.name,
+          address: { "@type": "PostalAddress", addressRegion: STATE_NAMES[d?.state ?? x.f.state ?? ""] ?? "", addressCountry: "IN" },
+          ...(d && { url: new URL(href(`/d/${d.id}`, lang), site).toString() }),
+        },
+      },
+    };
+  }),
+};
+const selectCls = "mt-1 block min-h-11 w-full rounded-xl border border-line bg-surface px-3 text-base font-normal";
+---
+<Base lang={lang} path="/festivals" title={title} description={description}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")} />
+
+  <header class="mb-5">
+    <p class="eyebrow">🎉 {t(lang, "fest.kicker", { year })}</p>
+    <h1 class="mt-2 text-[1.75rem] font-extrabold leading-tight sm:text-4xl">{t(lang, "fest.title", { year })}</h1>
+    <p class="mt-2 text-base text-ink/80">{t(lang, "fest.intro", { n: total })}</p>
+  </header>
+
+  <form id="fest-filters" class="card grid grid-cols-2 gap-3 p-4" aria-label={t(lang, "fest.filters")} onsubmit="return false">
+    <label class="block text-sm font-semibold">
+      {t(lang, "fest.month")}
+      <select name="m" class={selectCls}>
+        <option value="">{t(lang, "fest.month.all")}</option>
+        {MONTH_NUMS.map((m) => <option value={m}>{monthName(m)}</option>)}
+      </select>
+    </label>
+    <label class="block text-sm font-semibold">
+      {t(lang, "fest.region")}
+      <select name="r" class={selectCls}>
+        <option value="">{t(lang, "fest.region.all")}</option>
+        {REGIONS.map((r) => <option value={r}>{t(lang, `fest.region.${r}`)}</option>)}
+      </select>
+    </label>
+    <p id="fest-count" class="col-span-2 text-sm text-muted" aria-live="polite" data-tpl={t(lang, "fest.showing", { total })}>
+      {t(lang, "fest.showing", { n: total, total })}
+    </p>
+  </form>
+
+  <div id="fest-empty" class="card mt-5 hidden p-5 text-center" role="status">
+    <p class="font-semibold">{t(lang, "fest.none")}</p>
+    <button type="button" id="fest-reset" class="btn btn-ghost mt-3">{t(lang, "fest.reset")}</button>
+  </div>
+
+  <div class="mt-6 space-y-8">
+    {byMonth.map(({ m, list }) => (
+      <section aria-labelledby={`m-${m}`} data-month={m}>
+        <h2 id={`m-${m}`} class="h-section">{monthName(m)} {year}</h2>
+        <ul class="mt-3 space-y-3">
+          {list.map(({ f, regions }) => (
+            <li class="card p-4" data-id={f.id} data-regions={regions.join(" ")}>
+              <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+                <p class="text-sm font-bold text-brand-dark">
+                  <time datetime={f.start}>{fmtFestDates(lang, f)}</time>
+                </p>
+                {!f.confirmed && (
+                  <span class="rounded-full bg-amber-100 px-2 py-0.5 text-xs font-semibold text-amber-900" title={t(lang, "fest.estimatedInfo")}>
+                    {t(lang, "fest.estimated")}
+                  </span>
+                )}
+              </div>
+              <h3 class="mt-1 text-lg font-bold leading-snug">{f.name}</h3>
+              <p class="mt-1 text-sm leading-relaxed text-ink/80">{f.desc}</p>
+              <ul class="mt-3 flex flex-wrap gap-2">
+                {f.destinations.map((id) => {
+                  const d = destById.get(id);
+                  return d && (
+                    <li>
+                      <a class="pill min-h-11 hover:bg-brand-50 hover:ring-brand-200" href={href(`/d/${d.id}`, lang)} title={t(lang, "fest.plan", { name: d.name })}>
+                        📍 {d.name}<span class="text-muted">· {STATE_NAMES[d.state] ?? d.state}</span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+              <p class="mt-2 text-xs text-muted">
+                <a class="inline-flex min-h-11 items-center underline" href={f.source} rel="noopener">{t(lang, "fest.source")}: {new URL(f.source).hostname.replace(/^\w+\./, "")}</a>
+              </p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+
+  <p class="mt-8 mb-4 text-xs text-muted">
+    {t(lang, "fest.dataNote")} <a class="underline" href={reportUrl(`Festival date ${year}: `)} rel="noopener">{t(lang, "fest.report")}</a>
+  </p>
+</Base>
+
+<script>
+  // Month + region filter. State lives in the URL (?m=10&r=south) so filtered views can be shared.
+  const form = document.getElementById("fest-filters") as HTMLFormElement | null;
+  const count = document.getElementById("fest-count");
+  const empty = document.getElementById("fest-empty");
+  if (form && count && empty) {
+    const month = form.elements.namedItem("m") as HTMLSelectElement;
+    const region = form.elements.namedItem("r") as HTMLSelectElement;
+    const sections = [...document.querySelectorAll<HTMLElement>("section[data-month]")];
+    const valid = (sel: HTMLSelectElement, v: string | null) => [...sel.options].some((o) => o.value === v);
+
+    const apply = (push: boolean) => {
+      const m = month.value;
+      const r = region.value;
+      const shown = new Set<string>();
+      for (const s of sections) {
+        let any = false;
+        for (const li of s.querySelectorAll<HTMLElement>("li[data-id]")) {
+          const ok = !r || (li.dataset.regions ?? "").split(" ").includes(r);
+          li.hidden = !ok;
+          if (ok) {
+            any = true;
+            if (!m || s.dataset.month === m) shown.add(li.dataset.id!);
+          }
+        }
+        s.hidden = !any || (!!m && s.dataset.month !== m);
+      }
+      count.textContent = (count.dataset.tpl ?? "").replace("{n}", String(shown.size));
+      empty.hidden = shown.size > 0;
+      empty.classList.toggle("hidden", shown.size > 0);
+      if (push) {
+        const q = new URLSearchParams();
+        if (m) q.set("m", m);
+        if (r) q.set("r", r);
+        const qs = q.toString();
+        history.replaceState(null, "", `${location.pathname}${qs ? `?${qs}` : ""}`);
+      }
+    };
+
+    const params = new URLSearchParams(location.search);
+    if (valid(month, params.get("m"))) month.value = params.get("m")!;
+    if (valid(region, params.get("r"))) region.value = params.get("r")!;
+    form.addEventListener("change", () => apply(true));
+    document.getElementById("fest-reset")?.addEventListener("click", () => {
+      month.value = "";
+      region.value = "";
+      apply(true);
+    });
+    apply(false);
+  }
+</script>
