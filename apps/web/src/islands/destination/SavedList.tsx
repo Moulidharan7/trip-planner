@@ -11,7 +11,13 @@ export interface SavedListProps {
 export default function SavedList({ lang, strings }: SavedListProps) {
   const t = makeT(strings);
   const [items, setItems] = useState<SavedTrip[] | null>(null);
-  useEffect(() => setItems(listSaved()), []);
+  useEffect(() => {
+    // re-read whenever lib/saved.ts or the account sync fires "kc:saved"
+    const refresh = () => setItems(listSaved());
+    refresh();
+    window.addEventListener("kc:saved", refresh);
+    return () => window.removeEventListener("kc:saved", refresh);
+  }, []);
 
   if (!items) return <div class="min-h-24" />;
   if (items.length === 0)
