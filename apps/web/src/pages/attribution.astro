@@ -1,0 +1,41 @@
+---
+// Sources, licences and per-photo credits for every destination (required by CC BY-SA / ODbL).
+import Base from "../layouts/Base.astro";
+import { t } from "../i18n";
+import { destinations, REPO_URL } from "../lib/data";
+import { shortAuthor, thumbUrl } from "../lib/format";
+const lang = "en" as const;
+const sorted = [...destinations].sort((a, b) => a.name.localeCompare(b.name));
+---
+<Base lang={lang} title={t(lang, "attr.title")} path="/attribution">
+  <h1 class="text-2xl font-bold">{t(lang, "attr.title")}</h1>
+  <p class="mt-2">{t(lang, "attr.intro")}</p>
+
+  <h2 class="mt-6 text-xl font-bold">{t(lang, "attr.sources")}</h2>
+  <ul class="mt-2 list-disc space-y-1 pl-5">
+    <li><a class="underline" href="https://www.openstreetmap.org/copyright">{t(lang, "attr.osm")}</a></li>
+    <li><a class="underline" href="https://openfreemap.org/">{t(lang, "attr.tiles")}</a></li>
+    <li><a class="underline" href="https://github.com/datameet/maps">{t(lang, "attr.outline")}</a></li>
+    <li><a class="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">{t(lang, "attr.wiki")}</a></li>
+    <li><a class="underline" href="https://dopt.gov.in/">{t(lang, "attr.holidays")}</a></li>
+    <li><a class="underline" href={REPO_URL}>{t(lang, "attr.code")}</a></li>
+  </ul>
+
+  <h2 class="mt-6 text-xl font-bold">{t(lang, "attr.photos")}</h2>
+  <ul class="mt-2 divide-y divide-stone-200 rounded-2xl bg-white ring-1 ring-stone-200">
+    {sorted.map((d) => (
+      <li class="flex items-center gap-3 p-3 text-sm">
+        {d.photo && <img src={thumbUrl(d.photo.url, 330)} alt="" width="56" height="56" loading="lazy" class="size-14 shrink-0 rounded-lg bg-stone-200 object-cover" />}
+        <div class="min-w-0">
+          <a class="font-semibold underline" href={`/d/${d.id}`}>{d.name}</a>
+          <p class="text-muted">
+            {d.photo ? (
+              <a class="underline" href={d.photo.page} rel="noopener">{t(lang, "attr.photoLine", { author: shortAuthor(d.photo.author), licence: d.photo.licence })}</a>
+            ) : t(lang, "attr.noPhoto")}
+            {" · "}<a class="underline" href={d.source} rel="noopener">{new URL(d.source).hostname}</a>
+          </p>
+        </div>
+      </li>
+    ))}
+  </ul>
+</Base>
