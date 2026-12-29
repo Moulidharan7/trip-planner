@@ -47,13 +47,14 @@ const og = image ?? new URL("/og-default.png", Astro.site).toString();
           <svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17M8 14h2M14 14h2M8 17h2"/></svg>
           <span class="hidden min-[420px]:inline">{t(lang, "nav.longWeekends")}</span>
         </a>
+        <a href={href("/festivals", lang)} class="inline-flex min-h-11 min-w-11 items-center justify-center gap-1.5 rounded-full px-2.5 text-sm font-semibold text-ink/80 transition-colors hover:bg-brand-50 hover:text-brand-dark" aria-label={t(lang, "fest.nav")} title={t(lang, "fest.nav")}>
+          <svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 4.6L19 8.2l-3.8 3.4 1.1 5L12 14.1 7.7 16.6l1.1-5L5 8.2l5.1-.6z"/><path d="M5 20h14"/></svg>
+          <span class="hidden sm:inline">{t(lang, "fest.nav")}</span>
+        </a>
         <a href={href("/saved", lang)} class="inline-flex min-h-11 min-w-11 items-center justify-center gap-1.5 rounded-full px-2.5 text-sm font-semibold text-ink/80 transition-colors hover:bg-brand-50 hover:text-brand-dark" aria-label={t(lang, "nav.saved")} title={t(lang, "nav.saved")}>
           <svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h11a1 1 0 0 1 1 1V21l-6.5-4.2L5.5 21V4.5a1 1 0 0 1 1-1z"/></svg>
           <span class="hidden sm:inline">{t(lang, "nav.saved")}</span>
         </a>
-        <select aria-label="Language" class="min-h-9 shrink-0 cursor-pointer rounded-full border border-line bg-surface py-1 pr-1 pl-2.5 text-sm font-semibold shadow-xs" onchange="location.href=this.value+location.search+location.hash">
-          {LANGS.map((l) => <option value={href(path, l)} selected={l === lang}>{SHORT_LANG[l]}</option>)}
-        </select>
       </nav>
     </header>
     <main class="mx-auto w-full max-w-3xl flex-1 px-4 py-4 sm:py-6">
@@ -70,6 +71,13 @@ const og = image ?? new URL("/og-default.png", Astro.site).toString();
         <p>{t(lang, "footer.attribution")} <a class="font-medium text-brand underline" href="/attribution">/attribution</a></p>
         <p class="flex flex-wrap gap-x-4 gap-y-1">
           <a class="inline-flex min-h-11 items-center font-medium text-brand underline" href={href("/feedback", lang)}>{t(lang, "footer.report")}</a>
+          <a class="inline-flex min-h-11 items-center font-medium text-brand underline" href={href("/festivals", lang)}>{t(lang, "fest.nav")}</a>
+          <label class="inline-flex min-h-11 items-center gap-2">
+            <span>Language</span>
+            <select aria-label="Language" class="min-h-9 shrink-0 cursor-pointer rounded-full border border-line bg-surface py-1 pr-1 pl-2.5 text-sm font-semibold shadow-xs" onchange="location.href=this.value+location.search+location.hash">
+          {LANGS.map((l) => <option value={href(path, l)} selected={l === lang}>{SHORT_LANG[l]}</option>)}
+        </select>
+          </label>
         </p>
       </div>
     </footer>
