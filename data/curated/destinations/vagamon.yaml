@@ -1,0 +1,52 @@
+id: vagamon
+name: Vagamon
+state: KL
+lat: 9.69
+lng: 76.90
+cat: [ hills ]
+interests: [ relax, adventure, trekking ]
+fit: { family: 4, friends: 5, couple: 5, solo: 4, kids: 4, seniors: 3 }
+best: [ 9, 10, 11, 12, 1, 2, 3, 4, 5 ]
+peak: [ 12, 4, 5 ]
+highlights:
+  - months: [ 6, 7, 8 ]
+    tag: monsoon
+    text: Misty, rain-soaked green meadows and seasonal streams
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 1100
+remote: 0
+airport: { code: COK, name: Kochi, driveHours: 3 }
+railhead: { code: KTYM, name: Kottayam, driveHours: 2 }
+about: A quieter Kerala hill station of rolling grass meadows, pine forest and tea gardens on the Idukki–Kottayam border, known for paragliding.
+note: Roads up from Erattupetta and Kuttikanam are narrow and can see landslides in heavy monsoon rain.
+places:
+  - name: Vagamon Meadows
+    type: Nature
+    desc: Rolling grassy hills, the classic Vagamon view.
+  - name: Vagamon Pine Forest
+    type: Nature
+    desc: Planted pine forest on a slope, popular for walks and photos.
+  - name: Kurisumala
+    type: Temple
+    desc: Christian pilgrimage hill with a monastery and wide views.
+  - name: Thangal Para
+    type: Culture
+    desc: Rocky hill with a Sufi shrine and a huge balanced boulder.
+  - name: Murugan Mala
+    type: Temple
+    desc: Rock-cut Murugan temple on a hill.
+  - name: Paragliding
+    type: Adventure
+    desc: Tandem flights from the hilltop launch site in the dry season.
+  - name: Vagamon Lake
+    type: Lake
+    desc: Small lake surrounded by tea gardens and pine.
+source: https://en.wikipedia.org/wiki/Vagamon
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/e/eb/Vagamon_meadows.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Vagamon_meadows.JPG
+  author: Visakh wiki
+  licence: CC BY-SA 3.0

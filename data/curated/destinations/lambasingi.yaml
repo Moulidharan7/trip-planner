@@ -1,0 +1,49 @@
+id: lambasingi
+name: Lambasingi
+state: AP
+lat: 17.80
+lng: 82.48
+cat: [ hills ]
+interests: [ relax, waterfalls ]
+fit: { family: 4, friends: 5, couple: 4, solo: 4, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 12, 1 ]
+    tag: clear-views
+    text: Near-freezing winter dawns with valleys filled with mist
+  - months: [ 12, 1, 2 ]
+    tag: blooms
+    text: Strawberry-picking season on hillside farms
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 1000
+remote: 0
+airport: { code: VTZ, name: Visakhapatnam, driveHours: 3 }
+railhead: { code: NRP, name: Narsipatnam Road, driveHours: 2 }
+about: A tiny Eastern Ghats village nicknamed the Kashmir of Andhra Pradesh, one of the few places in South India where winter mornings can touch freezing.
+note: Stays are basic camps and homestays – book ahead for December weekends and carry warm clothes. Araku Valley is a few hours away.
+places:
+  - name: Lambasingi sunrise viewpoint
+    type: Viewpoint
+    desc: Watch the sun rise over valleys covered in mist.
+  - name: Strawberry farms
+    type: Experience
+    desc: Pick-your-own strawberry farms in the winter season.
+  - name: Thajangi Reservoir
+    type: Lake
+    desc: Reservoir with a viewpoint and boating, a short drive away.
+  - name: Kothapalli Waterfalls
+    type: Waterfall
+    desc: Forest waterfall with a natural pool, about an hour's drive.
+  - name: Coffee and pepper plantations
+    type: Nature
+    desc: Tribal-grown coffee and pepper estates around Chintapalli.
+source: https://en.wikipedia.org/wiki/Lambasingi
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Valley_near_lambasinghi.jpg/1280px-Valley_near_lambasinghi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Valley_near_lambasinghi.jpg
+  author: IM3847
+  licence: CC BY-SA 4.0

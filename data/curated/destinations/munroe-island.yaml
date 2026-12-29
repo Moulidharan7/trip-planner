@@ -1,0 +1,46 @@
+id: munroe-island
+name: Kollam & Munroe Island
+state: KL
+lat: 8.98
+lng: 76.61
+cat: [ backwaters ]
+interests: [ relax, food, heritage ]
+fit: { family: 4, friends: 4, couple: 5, solo: 5, kids: 3, seniors: 4 }
+best: [ 9, 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights: []
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 5
+remote: 0
+airport: { code: TRV, name: Thiruvananthapuram, driveHours: 2.25 }
+railhead: { code: QLN, name: Kollam Junction, driveHours: 0.75 }
+about: A cluster of tiny islands where the Ashtamudi lake meets the Kallada river – canoe rides through narrow canals past coir-making homes, a quieter alternative to Alleppey.
+note: Canoe tours are best at sunrise or late afternoon. Kollam is also the start of the Kollam–Alappuzha backwater cruise.
+places:
+  - name: Munroe Island canoe tour
+    type: Experience
+    desc: Country-boat ride through narrow canals, low bridges and village homes.
+  - name: Ashtamudi Lake
+    type: Lake
+    desc: Kerala's second-largest backwater lake, with houseboat cruises.
+  - name: Coir-making villages
+    type: Culture
+    desc: See coir rope spun by hand on the islands.
+  - name: Thangassery Lighthouse
+    type: Heritage
+    desc: Tall lighthouse near old Portuguese and Dutch fort remains in Kollam.
+  - name: Kollam Beach
+    type: Beach
+    desc: City beach with a promenade, good at sunset.
+  - name: Jatayu Earth's Center
+    type: Adventure
+    desc: Rock-top park with a giant Jatayu bird sculpture, about an hour away.
+source: https://en.wikipedia.org/wiki/Munroe_Island
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Beautiful_Munroe_Island_%2C_kollam_district_%2C_kerala.jpg/1280px-Beautiful_Munroe_Island_%2C_kollam_district_%2C_kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Beautiful_Munroe_Island_,_kollam_district_,_kerala.jpg
+  author: Kkkriku
+  licence: CC BY-SA 4.0

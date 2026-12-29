@@ -1,0 +1,52 @@
+id: harihareshwar
+name: Harihareshwar & Shrivardhan
+state: MH
+lat: 17.99
+lng: 73.02
+cat: [ beach ]
+interests: [ beach, pilgrimage, relax ]
+fit: { family: 5, friends: 4, couple: 4, solo: 3, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 5 ]
+highlights:
+  - months: [ 2, 3, 4 ]
+    tag: wildlife
+    text: Velas turtle festival – Olive Ridley hatchlings, across the Bankot creek
+closures:
+  - months: [ 6, 7, 8, 9 ]
+    reason: Monsoon – rough sea and strong currents, no swimming
+    hard: false
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 10
+remote: 0
+airport: { code: BOM, name: Mumbai, driveHours: 5 }
+railhead: { code: MNI, name: Mangaon, driveHours: 1.5 }
+about: A Raigad coast getaway pairing the Harihareshwar Shiva temple, known as the Kashi of the south, with the wide sandy beaches of Shrivardhan and Diveagar.
+note: The rocky shore at Harihareshwar has strong currents – swim only at Shrivardhan or Diveagar in calm weather.
+places:
+  - name: Harihareshwar Temple
+    type: Temple
+    desc: Ancient Shiva temple at the foot of the hills, revered by the Peshwas.
+  - name: Pradakshina path
+    type: Nature
+    desc: Walk around the hill over wave-cut rock steps along the sea.
+  - name: Shrivardhan Beach
+    type: Beach
+    desc: Long, clean beach with a promenade, birthplace town of the first Peshwa.
+  - name: Diveagar Beach
+    type: Beach
+    desc: Quiet casuarina-lined beach and the Suvarna Ganesh temple.
+  - name: Bankot Fort
+    type: Fort
+    desc: Small sea fort across the Savitri creek, reached by ferry.
+  - name: Velas village
+    type: Wildlife
+    desc: Village known for community-run Olive Ridley turtle conservation.
+source: https://en.wikipedia.org/wiki/Harihareshwar
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Harihareshwar_beach.jpg/1280px-Harihareshwar_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Harihareshwar_beach.jpg
+  author: Ankur P
+  licence: CC BY-SA 2.0

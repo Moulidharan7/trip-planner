@@ -1,0 +1,49 @@
+id: ponmudi
+name: Ponmudi
+state: KL
+lat: 8.76
+lng: 77.12
+cat: [ hills, forest ]
+interests: [ relax, waterfalls, trekking ]
+fit: { family: 4, friends: 5, couple: 4, solo: 4, kids: 3, seniors: 3 }
+best: [ 9, 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 1, 2 ]
+    tag: clear-views
+    text: Agasthyarkoodam trek season (with a forest permit) from nearby Bonacaud
+closures:
+  - months: [ 6, 7, 8 ]
+    reason: Ghat road can close after landslides in heavy monsoon rain
+    hard: false
+days: [ 1, 1 ]
+budget: 1
+stayAltitudeM: 1100
+remote: 0
+airport: { code: TRV, name: Thiruvananthapuram, driveHours: 2 }
+railhead: { code: TVC, name: Thiruvananthapuram Central, driveHours: 1.75 }
+about: A misty hill station an easy day trip from Thiruvananthapuram, reached by 22 hairpin bends through forest, with tea gardens and river streams on the way.
+note: There is a forest checkpost on the ghat road with fixed entry times, and very few places to stay at the top.
+places:
+  - name: Ponmudi top
+    type: Viewpoint
+    desc: Grassy summit with cloud-level views over the Western Ghats.
+  - name: Golden Valley
+    type: Nature
+    desc: Riverside stretch of the Kallar with clear pools and rocks.
+  - name: Meenmutty Falls
+    type: Waterfall
+    desc: Waterfall reached by a forest walk near Kallar.
+  - name: Ponmudi tea estates
+    type: Nature
+    desc: Tea gardens along the upper ghat road.
+  - name: Peppara Wildlife Sanctuary
+    type: Wildlife
+    desc: Forest sanctuary and reservoir at the foot of the hills.
+source: https://en.wikipedia.org/wiki/Ponmudi
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d7/Morning_at_Ponmudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Morning_at_Ponmudi.jpg
+  author: Arunelectra
+  licence: CC BY-SA 3.0

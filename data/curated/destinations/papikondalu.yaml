@@ -1,0 +1,49 @@
+id: papikondalu
+name: Papikondalu (Godavari gorge)
+state: AP
+lat: 17.45
+lng: 81.50
+cat: [ hills, forest ]
+interests: [ relax, adventure, wildlife ]
+fit: { family: 4, friends: 5, couple: 4, solo: 4, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights: []
+closures:
+  - months: [ 7, 8, 9 ]
+    reason: Boat services suspended when the Godavari floods in the monsoon
+    hard: true
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 50
+remote: 0
+airport: { code: RJY, name: Rajamahendravaram, driveHours: 2 }
+railhead: { code: RJY, name: Rajahmundry, driveHours: 2 }
+about: A day-long boat cruise up the Godavari where the river squeezes between the forested Papi Hills, with riverside bamboo-hut camps and tribal villages.
+note: Use only licensed tourism boats (AP Tourism or registered operators) and wear life jackets; departure points change with the Polavaram project – check the current boarding point in Rajamahendravaram.
+places:
+  - name: Godavari gorge cruise
+    type: Experience
+    desc: Boat ride through the narrow gorge between steep forested hills.
+  - name: Perantalapalli
+    type: Culture
+    desc: Riverside village with an ashram and tribal bamboo crafts.
+  - name: Kolluru bamboo huts
+    type: Experience
+    desc: Overnight riverside camp in bamboo huts on the sandbank.
+  - name: Gandi Pochamma Temple
+    type: Temple
+    desc: Riverside goddess temple near the boarding point.
+  - name: Papikonda National Park
+    type: Wildlife
+    desc: Protected forest around the gorge with rich birdlife.
+  - name: Pattiseema Veerabhadra Temple
+    type: Temple
+    desc: Shiva temple on a hillock island in the Godavari.
+source: https://en.wikipedia.org/wiki/Papikonda_National_Park
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/3/30/Papikondalu_view_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Papikondalu_view_16.jpg
+  author: Pranayraj1985
+  licence: CC BY-SA 4.0

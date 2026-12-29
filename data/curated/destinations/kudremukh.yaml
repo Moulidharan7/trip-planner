@@ -1,0 +1,53 @@
+id: kudremukh
+name: Kudremukh
+state: KA
+lat: 13.20
+lng: 75.25
+cat: [ hills, forest ]
+interests: [ trekking, waterfalls, wildlife, pilgrimage ]
+fit: { family: 3, friends: 5, couple: 4, solo: 4, kids: 2, seniors: 2 }
+best: [ 10, 11, 12, 1, 2 ]
+peak: [ 11, 12 ]
+highlights:
+  - months: [ 10, 11 ]
+    tag: clear-views
+    text: Green grasslands and clear ridge views just after the monsoon
+closures:
+  - months: [ 6, 7, 8, 9 ]
+    reason: Kudremukh peak and forest treks closed by the Forest Department in the monsoon
+    hard: false
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 800
+remote: 0
+airport: { code: IXE, name: Mangaluru, driveHours: 3 }
+railhead: { code: MAQ, name: Mangaluru Central, driveHours: 3 }
+about: A national park of rolling shola grasslands in the Western Ghats, named after the horse-face-shaped Kudremukh peak (1,894 m) – one of Karnataka's classic treks.
+note: Peak treks need an online booking with the Karnataka Forest Department and a guide; daily slots are limited. Stay in Kalasa or Mullodi homestays.
+permits: Forest Department trek permit (book online in advance).
+places:
+  - name: Kudremukh Peak trek
+    type: Adventure
+    desc: Full-day trek through grassland and shola forest to the 1,894 m summit.
+  - name: Hanuman Gundi Falls
+    type: Waterfall
+    desc: Waterfall over rock steps, reached by a stairway from the road.
+  - name: Kadambi Falls
+    type: Waterfall
+    desc: Roadside waterfall on the Kudremukh–Kalasa road.
+  - name: Lakya Dam
+    type: Dam
+    desc: Reservoir built for the old iron-ore mine, with mountain views.
+  - name: Horanadu Annapoorneshwari Temple
+    type: Temple
+    desc: Hilltop temple to Annapoorna where every visitor is served a meal.
+  - name: Kalaseshwara Temple, Kalasa
+    type: Temple
+    desc: Old Shiva temple in Kalasa town on the Bhadra river.
+source: https://en.wikipedia.org/wiki/Kudremukh_National_Park
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kudremukh_national_park.jpg/1280px-Kudremukh_national_park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Kudremukh_national_park.jpg
+  author: Naveen
+  licence: Public domain
