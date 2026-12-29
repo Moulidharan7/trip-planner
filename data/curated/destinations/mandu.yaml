@@ -1,0 +1,52 @@
+id: mandu
+name: Mandu
+state: MP
+lat: 22.35
+lng: 75.40
+cat: [ hills, plains ]
+interests: [ heritage, relax ]
+fit: { family: 4, friends: 4, couple: 5, solo: 4, kids: 3, seniors: 3 }
+best: [ 7, 8, 9, 10, 11, 12, 1, 2, 3 ]
+peak: [ 8, 12 ]
+highlights:
+  - months: [ 7, 8, 9 ]
+    tag: monsoon
+    text: The plateau turns green and the lakes around the palaces fill up – Mandu's prettiest season
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 630
+remote: 0
+airport: { code: IDR, name: Indore (Devi Ahilyabai Holkar), driveHours: 2.5 }
+railhead: { code: INDB, name: Indore Junction, driveHours: 2.5 }
+about: A ruined Afghan-era fort city on a plateau above the Narmada valley, known for its floating palaces and the legend of Baz Bahadur and Rani Roopmati.
+note: Monuments are spread over a large plateau – hire a bike or auto for the day. Stay options are modest.
+places:
+  - name: Jahaz Mahal
+    type: Palace
+    desc: Long 'ship palace' between two lakes that seems to float during the monsoon.
+  - name: Hindola Mahal
+    type: Palace
+    desc: Audience hall with sloping walls that make it look like it is swinging.
+  - name: Hoshang Shah's Tomb
+    type: Heritage
+    desc: India's first marble tomb, said to have inspired the builders of the Taj Mahal.
+  - name: Jami Masjid
+    type: Heritage
+    desc: Grand 15th-century mosque modelled on the Great Mosque of Damascus.
+  - name: Rani Roopmati's Pavilion
+    type: Viewpoint
+    desc: Hilltop pavilion with sweeping views over the Narmada plains, best at sunset.
+  - name: Baz Bahadur's Palace
+    type: Palace
+    desc: Palace of the last Sultan of Malwa, below Roopmati's pavilion.
+  - name: Rewa Kund
+    type: Heritage
+    desc: Stone reservoir that once supplied water to Roopmati's pavilion.
+source: https://en.wikipedia.org/wiki/Mandu,_Madhya_Pradesh
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/JahazMahal.jpg/1280px-JahazMahal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:JahazMahal.jpg
+  author: Aamin
+  licence: CC BY-SA 4.0

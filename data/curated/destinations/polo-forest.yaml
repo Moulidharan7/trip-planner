@@ -1,0 +1,46 @@
+id: polo-forest
+name: Polo Forest
+state: GJ
+lat: 24.05
+lng: 73.27
+cat: [ forest ]
+interests: [ heritage, relax, trekking ]
+fit: { family: 4, friends: 5, couple: 4, solo: 4, kids: 3, seniors: 3 }
+best: [ 7, 8, 9, 10, 11, 12, 1, 2 ]
+peak: [ 8, 12 ]
+highlights:
+  - months: [ 7, 8, 9 ]
+    tag: monsoon
+    text: Dense green forest, mist and flowing streams – the busiest and best season
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 300
+remote: 0
+airport: { code: AMD, name: Ahmedabad, driveHours: 3 }
+railhead: { code: HMT, name: Himmatnagar, driveHours: 2 }
+about: A dry deciduous forest in the Aravalli foothills, dotted with ruined 10th–15th-century Hindu and Jain temples, rivers and a dam.
+note: Stay options are limited to a few resorts, homestays and forest campsites. Weekends in the monsoon get crowded with day-trippers from Ahmedabad.
+places:
+  - name: Sharneshwar Temple
+    type: Temple
+    desc: Two-storey 15th-century Shiva temple by the Harnav river.
+  - name: Lakhena temples
+    type: Heritage
+    desc: Cluster of ruined temples deep in the forest.
+  - name: Polo Jain temples
+    type: Temple
+    desc: Old Jain temples in the woods near Abhapur.
+  - name: Harnav Dam
+    type: Dam
+    desc: Small dam and reservoir surrounded by forest.
+  - name: Forest trails and birding
+    type: Nature
+    desc: Easy walks with birds, butterflies and riverside picnic spots.
+source: https://en.wikipedia.org/wiki/Polo_Forest
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Polo_Forest_Area.jpg/1280px-Polo_Forest_Area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Polo_Forest_Area.jpg
+  author: Naresh Darji
+  licence: CC BY-SA 4.0

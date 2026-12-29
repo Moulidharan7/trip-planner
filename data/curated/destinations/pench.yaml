@@ -1,0 +1,52 @@
+id: pench
+name: Pench National Park
+state: MP
+lat: 21.75
+lng: 79.30
+cat: [ forest ]
+interests: [ wildlife, relax ]
+fit: { family: 4, friends: 4, couple: 4, solo: 3, kids: 4, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3, 4, 5 ]
+peak: [ 12, 1, 4, 5 ]
+highlights:
+  - months: [ 3, 4, 5 ]
+    tag: wildlife
+    text: Dry season – tigers gather near waterholes and sightings peak (days are very hot)
+closures:
+  - months: [ 7, 8, 9 ]
+    reason: Core zones closed for the monsoon (about 1 July to 30 September); only limited buffer-zone safaris
+    hard: false
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 450
+remote: 0
+airport: { code: NAG, name: Nagpur (Dr. Babasaheb Ambedkar), driveHours: 2 }
+railhead: { code: NGP, name: Nagpur Junction, driveHours: 2 }
+about: Teak forest tiger reserve along the Pench river, the landscape behind Kipling's Jungle Book, with good tiger, leopard and wild dog sightings.
+note: Safari permits are released online by MP Forest and go fast. MP parks usually run no afternoon safari on Wednesdays and close on Holi and Diwali.
+places:
+  - name: Turia Zone
+    type: Wildlife
+    desc: The most popular core zone, near the main gate and resort cluster.
+  - name: Karmajhiri Zone
+    type: Wildlife
+    desc: Quieter core zone with open meadows and good tiger sightings.
+  - name: Jamtara Zone
+    type: Wildlife
+    desc: Core zone on the park's northern side, less crowded.
+  - name: Totladoh reservoir
+    type: Lake
+    desc: Dam lake on the Pench river, rich in birdlife and crocodiles.
+  - name: Pench river
+    type: Nature
+    desc: The river that splits the park in two, lined with teak and bamboo.
+  - name: Buffer zone night safari
+    type: Experience
+    desc: Guided evening drives in the buffer zone, also open in the monsoon.
+source: https://en.wikipedia.org/wiki/Pench_National_Park
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Pench_Safari.jpg/1280px-Pench_Safari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Pench_Safari.jpg
+  author: ChanchalJhanwar
+  licence: CC BY-SA 4.0

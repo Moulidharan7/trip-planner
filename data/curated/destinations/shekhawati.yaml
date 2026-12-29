@@ -1,0 +1,41 @@
+id: shekhawati
+name: Shekhawati (Mandawa & Nawalgarh)
+state: RJ
+lat: 28.06
+lng: 75.15
+cat: [ desert ]
+interests: [ heritage, relax ]
+fit: { family: 4, friends: 4, couple: 5, solo: 4, kids: 2, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights: []
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 320
+remote: 0
+airport: { code: JAI, name: Jaipur, driveHours: 3.5 }
+railhead: { code: JJN, name: Jhunjhunu, driveHours: 0.75 }
+about: The 'open-air art gallery' of Rajasthan – small desert towns full of merchant havelis painted with frescoes, from gods to trains and aeroplanes.
+note: Many havelis are private homes; some charge a small fee to look inside. A car is the easiest way to hop between towns. About 5–6 hours from Delhi.
+places:
+  - name: Mandawa Castle and havelis
+    type: Heritage
+    desc: Town of painted mansions around an 18th-century castle, now a heritage hotel.
+  - name: Poddar Haveli Museum, Nawalgarh
+    type: Museum
+    desc: Restored haveli with hundreds of frescoes and a small museum.
+  - name: Morarka Haveli, Nawalgarh
+    type: Heritage
+    desc: Well-preserved haveli with original fresco colours.
+  - name: Le Prince Haveli, Fatehpur
+    type: Culture
+    desc: Haveli restored by a French artist, now a cultural centre and gallery.
+  - name: Mahansar
+    type: Heritage
+    desc: Quiet village with the gilded Sone-Chandi ki Haveli.
+  - name: Rani Sati Temple, Jhunjhunu
+    type: Temple
+    desc: Large, much-visited temple with marble halls.
+source: https://en.wikipedia.org/wiki/Shekhawati
+verified: false

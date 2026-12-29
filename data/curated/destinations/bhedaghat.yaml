@@ -1,0 +1,55 @@
+id: bhedaghat
+name: Jabalpur & Bhedaghat
+state: MP
+lat: 23.13
+lng: 79.80
+cat: [ plains ]
+interests: [ waterfalls, relax, heritage ]
+fit: { family: 5, friends: 4, couple: 5, solo: 3, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 11, 12, 1 ]
+highlights:
+  - months: [ 8, 9 ]
+    tag: waterfalls
+    text: Dhuandhar Falls at full force after the monsoon (boat rides in the gorge are suspended)
+closures:
+  - months: [ 7, 8, 9 ]
+    reason: Boat rides through the Marble Rocks gorge stop during the monsoon
+    hard: false
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 400
+remote: 0
+airport: { code: JLR, name: Jabalpur (Dumna), driveHours: 1 }
+railhead: { code: JBP, name: Jabalpur Junction, driveHours: 0.75 }
+about: The Narmada flows through a gorge of gleaming white marble cliffs at Bhedaghat, near the mighty Dhuandhar waterfall.
+note: Moonlit boat rides on full-moon nights are popular. Good stop on the way to Kanha or Bandhavgarh.
+places:
+  - name: Marble Rocks boat ride
+    type: Experience
+    desc: Rowboat trip between 100-ft white marble cliffs on the Narmada.
+  - name: Dhuandhar Falls
+    type: Waterfall
+    desc: The Narmada plunges into a gorge, throwing up a 'smoke' of spray.
+  - name: Dhuandhar ropeway
+    type: Adventure
+    desc: Cable car across the gorge for views over the falls.
+  - name: Chausath Yogini Temple
+    type: Temple
+    desc: 10th-century circular temple with 64 yogini statues on a hilltop.
+  - name: Madan Mahal Fort
+    type: Fort
+    desc: Small Gond-era fort on a rocky ridge in Jabalpur city.
+  - name: Balancing Rock
+    type: Nature
+    desc: Boulder balanced on another rock near Madan Mahal.
+  - name: Bargi Dam
+    type: Dam
+    desc: Large reservoir on the Narmada with boating and a resort.
+source: https://en.wikipedia.org/wiki/Bhedaghat
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Bhedaghat_Jbp.jpg/1280px-Bhedaghat_Jbp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Bhedaghat_Jbp.jpg
+  author: Aksveer
+  licence: CC BY-SA 4.0

@@ -1,0 +1,52 @@
+id: kumbhalgarh
+name: Kumbhalgarh & Ranakpur
+state: RJ
+lat: 25.15
+lng: 73.59
+cat: [ hills, forest ]
+interests: [ heritage, wildlife, relax ]
+fit: { family: 4, friends: 4, couple: 5, solo: 4, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 12 ]
+    tag: festival
+    text: Kumbhalgarh Festival – Rajasthan Tourism's three-day festival of music and dance at the fort
+  - months: [ 7, 8, 9 ]
+    tag: monsoon
+    text: The Aravalli hills turn green around the fort walls
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 650
+remote: 0
+airport: { code: UDR, name: Udaipur (Maharana Pratap), driveHours: 2.5 }
+railhead: { code: UDZ, name: Udaipur City, driveHours: 2 }
+about: A UNESCO hill fort in the Aravallis with one of the world's longest walls, close to the marble Jain temple of Ranakpur.
+note: Ranakpur is about 1 hour away; non-Jain visitors are usually allowed in the afternoon only, and leather items are not permitted inside.
+places:
+  - name: Kumbhalgarh Fort
+    type: Fort
+    desc: 15th-century fort whose wall runs for about 36 km over the hills.
+  - name: Badal Mahal
+    type: Palace
+    desc: The 'Palace of Clouds' at the top of the fort with views far into the Thar.
+  - name: Fort wall walk
+    type: Experience
+    desc: Walk along the broad ramparts past dozens of old temples.
+  - name: Light and sound show
+    type: Culture
+    desc: Evening show on the fort's history and Maharana Pratap's birth here.
+  - name: Ranakpur Jain Temple
+    type: Temple
+    desc: 15th-century white-marble temple with 1,444 carved pillars, none alike.
+  - name: Kumbhalgarh Wildlife Sanctuary
+    type: Wildlife
+    desc: Dry forest with leopards, wolves and sloth bears; jeep safaris and walks.
+source: https://en.wikipedia.org/wiki/Kumbhalgarh
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kumbhalgarh_055.jpg/1280px-Kumbhalgarh_055.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Kumbhalgarh_055.jpg
+  author: Rajesh Kapoor
+  licence: CC BY-SA 4.0
