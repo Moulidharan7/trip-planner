@@ -1,13 +1,26 @@
 /**
  * Home-page finder: one-line natural-language box (parseQuery fills the form) + 3-tap form
  * (city → how long → who) with optional filters. Submits to /results?<short params>.
- * Prefills from the URL (so "Change" on results comes back here) and remembers the city in kc.city.
+ * Prefills from the URL (so "Change" on results comes back here) and remembers the origin in kc.city
+ * (+ kc.place for a town / GPS start point).
  */
 import { useEffect, useRef, useState } from "preact/hooks";
 import { defaultQuery, parseQuery } from "@kc/engine";
 import type { City, Query, TravelMode } from "@kc/schema";
 import { langHref, makeT, type Dict, type Lang } from "../../lib/format";
-import { GROUPS, INTERESTS, LANDSCAPES, MAX_DAYS, MODES, readQuery, rememberCity, rememberedCity, writeQuery } from "../../lib/query";
+import {
+  applyOrigin,
+  GROUPS,
+  INTERESTS,
+  LANDSCAPES,
+  MAX_DAYS,
+  MODES,
+  readQuery,
+  rememberOrigin,
+  withRememberedOrigin,
+  writeQuery,
+  type OriginPlace,
+} from "../../lib/query";
 import Chip from "../../components/ui/Chip";
 import CityPicker from "../../components/ui/CityPicker";
 
@@ -23,6 +36,7 @@ const toggle = <T,>(list: T[], v: T) => (list.includes(v) ? list.filter((x) => x
 export default function Finder({ lang, strings, cities }: FinderProps) {
   const t = makeT(strings);
   const [q, setQ] = useState<Query>(() => defaultQuery(""));
+  const [place, setPlace] = useState<OriginPlace | null>(null);
   const [custom, setCustom] = useState(false);
   const [nl, setNl] = useState("");
   const [nlMsg, setNlMsg] = useState("");
@@ -33,12 +47,9 @@ export default function Finder({ lang, strings, cities }: FinderProps) {
   // hydrate from URL / localStorage after mount (static HTML can't know either)
   useEffect(() => {
     const ids = cities.map((c) => c.id);
-    const { query, hasCity } = readQuery(location.search, ids);
-    if (!hasCity) {
-      const saved = rememberedCity();
-      if (saved && ids.includes(saved)) query.originId = saved;
-    }
+    const { query, place: start } = withRememberedOrigin(readQuery(location.search, ids), ids);
     setQ(query);
+    setPlace(start ?? null);
     setCustom(!(DAY_CHIPS as readonly number[]).includes(query.days));
     const filtersSet =
       query.landscapes.length || query.interests.length || query.budget || query.hiddenGems || !query.overnightOK ||
@@ -48,34 +59,39 @@ export default function Finder({ lang, strings, cities }: FinderProps) {
 
   const set = (patch: Partial<Query>) => setQ((prev) => ({ ...prev, ...patch }));
 
-  function setCity(id: string) {
-    set({ originId: id });
-    rememberCity(id);
+  function setCity(id: string, start: OriginPlace | null) {
+    setQ((prev) => applyOrigin(prev, id, start));
+    setPlace(start);
+    rememberOrigin(id, start);
     setCityError("");
   }
 
-  function go(query: Query) {
+  function go(query: Query, start: OriginPlace | null) {
     if (!query.originId) {
       setCityError(t("finder.needCity"));
       document.getElementById("finder-city")?.focus();
       return;
     }
-    rememberCity(query.originId);
-    location.href = `${langHref("/results", lang)}?${writeQuery(query)}`;
+    rememberOrigin(query.originId, start);
+    location.href = `${langHref("/results", lang)}?${writeQuery(query, undefined, start)}`;
   }
 
   function onNl(e: Event) {
     e.preventDefault();
     if (!nl.trim()) return;
     const parsed = parseQuery(nl, cities);
-    const next: Query = { ...q, ...parsed };
+    let next: Query = { ...q, ...parsed };
+    // a city named in the sentence replaces the picked town / GPS point
+    const start = parsed.originId && parsed.originId !== q.originId ? null : place;
+    if (!start) next = applyOrigin(next, next.originId, null);
+    setPlace(start);
     if (next.days) next.days = Math.min(MAX_DAYS, Math.max(1, Math.round(next.days)));
     setQ(next);
     setCustom(!(DAY_CHIPS as readonly number[]).includes(next.days));
     if (next.landscapes.length || next.interests.length) setMoreOpen(true);
     if (next.originId) {
       setNlMsg(t("finder.nl.understood"));
-      go(next);
+      go(next, start);
     } else {
       setNlMsg(t("finder.nl.noCity"));
       setCityError(t("finder.needCity"));
@@ -118,7 +134,7 @@ export default function Finder({ lang, strings, cities }: FinderProps) {
         class="space-y-4"
         onSubmit={(e) => {
           e.preventDefault();
-          go(q);
+          go(q, place);
         }}
       >
         <section class={section} aria-labelledby="finder-h-city">
@@ -131,6 +147,7 @@ export default function Finder({ lang, strings, cities }: FinderProps) {
             label={t("finder.step.city")}
             cities={cities}
             value={q.originId}
+            place={place}
             onChange={setCity}
             error={cityError}
           />

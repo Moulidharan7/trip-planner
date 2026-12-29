@@ -52,5 +52,6 @@
   "saved.empty": "अभी कुछ सहेजा नहीं गया। कोई जगह खोलिए और “ऑफ़लाइन सहेजें” दबाइए।",
   "saved.find": "यात्रा खोजें",
   "saved.remove": "हटाएँ",
-  "saved.savedOn": "{date} को सहेजा"
+  "saved.savedOn": "{date} को सहेजा",
+  "dest.near": "📍 {place} के पास"
 }

@@ -8,7 +8,10 @@ product scope, data sources, architecture, engine logic and roadmap.
 - **₹0 budget:** free and open-source data/infrastructure only (OpenStreetMap extracts, Wikidata, Wikipedia,
   Wikivoyage, Wikimedia pageviews, NASA POWER, MET Norway, OpenFreeMap/MapLibre, Cloudflare Pages/Workers/D1,
   GitHub Actions). **No paid APIs, no API keys that cost money.**
-- **Out of scope:** hotel prices, bookings, fares, sponsored rankings, user accounts at launch.
+- **Out of scope:** hotel prices, bookings, fares, sponsored rankings.
+- **Accounts are optional (decided 29 Dec 2026):** the app is fully usable signed out; sign-in (Google, email
+  magic link, passkey) only adds sync (saved trips, my polls, prefs). Never gate content behind login. Store
+  the minimum personal data; offer account deletion; privacy page required.
 - **Static-first:** pre-compute data in the pipeline; do not call public Overpass/OSRM servers from the browser.
 - Stack: Astro + TypeScript + Preact islands, MapLibre, Cloudflare Worker + D1, Vitest, Playwright.
 - **Platform:** mobile-first PWA (design for 360 px Android first, offline saved trips). Play Store later via

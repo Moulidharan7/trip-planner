@@ -147,6 +147,18 @@ export function querySummary(tr: Tr, q: Query, cityName: string): string {
     .join(" · ");
 }
 
+/** Start point for headings ("Trip ideas from …"): the town / near-label if any, else the curated city name. */
+export const originName = (cityName: string, place?: { label: string } | null) => place?.label || cityName;
+
+/**
+ * Start point for summary lines: "📍 Near Whitefield, Bengaluru" for a GPS origin, else originName().
+ * `nearKey` is a template with {place} (islands get different dicts: finder.city.near / dest.near).
+ */
+export function originText(tr: Tr, cityName: string, place?: { label: string; me: boolean } | null, nearKey = "finder.city.near"): string {
+  const name = originName(cityName, place);
+  return place?.me ? tr(nearKey, { place: name }) : name;
+}
+
 /** Clamp long Commons author strings for display. */
 export const shortAuthor = (s: string) => (s.length > 60 ? `${s.slice(0, 57).trim()}…` : s);
 
