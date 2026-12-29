@@ -7,7 +7,7 @@
  * For towns and GPS the picker reports the nearest curated city id (engine fallback + airport) plus the
  * point (`OriginPlace`); for a curated city `place` is null.
  */
-import { useMemo, useRef, useState } from "preact/hooks";
+import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { haversineKm } from "@kc/engine";
 import type { City } from "@kc/schema";
 import type { Tr } from "../../lib/format";
@@ -33,6 +33,8 @@ type Opt = { key: string; city: City; place?: undefined } | { key: string; place
 
 /** Max towns/suburbs listed under the matching cities. */
 const MAX_PLACES = 30;
+/** The town search (~17.7k names) waits for a short typing pause so cheap phones stay responsive. */
+const TOWN_SEARCH_DELAY_MS = 120;
 
 export default function CityPicker({ t, cities, value, place, onChange, id, label, error }: CityPickerProps) {
   const selected = cities.find((c) => c.id === value);
@@ -44,8 +46,12 @@ export default function CityPicker({ t, cities, value, place, onChange, id, labe
   const [placesState, setPlacesState] = useState<"idle" | "loading" | "error">("idle");
   const inputRef = useRef<HTMLInputElement>(null);
 
+  // curated cities sorted once, with their normalised names + aliases precomputed for matching
   const sortedCities = useMemo(
-    () => [...cities].sort((a, b) => Number(b.metro) - Number(a.metro) || a.name.localeCompare(b.name)),
+    () =>
+      [...cities]
+        .sort((a, b) => Number(b.metro) - Number(a.metro) || a.name.localeCompare(b.name))
+        .map((city) => ({ city, names: [city.name, ...city.aliases].map(normName) })),
     [cities],
   );
   // Town rows that duplicate a curated city are hidden: same name within 30 km ("Delhi" ≈ "Delhi NCR"),
@@ -59,28 +65,41 @@ export default function CityPicker({ t, cities, value, place, onChange, id, labe
   }, [cities]);
 
   const q = normName(text ?? "");
-  const opts = useMemo<Opt[]>(() => {
-    if (!q) return sortedCities.map((c) => ({ key: c.id, city: c }));
-    const score = (c: City) => {
-      const names = [c.name, ...c.aliases].map(normName);
-      if (names.some((n) => n.startsWith(q))) return 2;
-      if (names.some((n) => n.includes(q))) return 1;
-      return 0;
-    };
-    const out: Opt[] = sortedCities
-      .filter((c) => score(c) > 0)
-      .sort((a, b) => score(b) - score(a))
-      .map((c) => ({ key: c.id, city: c }));
-    if (places && q.length >= 2) {
-      const hits = searchPlaces(q, places, MAX_PLACES + 10).filter((p) => {
+  // debounced query for the town search; the (small) curated city list still filters on every keystroke
+  const [townQ, setTownQ] = useState("");
+  useEffect(() => {
+    if (q.length < 2 || q === townQ) return;
+    const timer = setTimeout(() => setTownQ(q), TOWN_SEARCH_DELAY_MS);
+    return () => clearTimeout(timer);
+  }, [q, townQ]);
+  const townHits = useMemo<Place[]>(() => {
+    if (!places || townQ.length < 2) return [];
+    return searchPlaces(townQ, places, MAX_PLACES + 10)
+      .filter((p) => {
         const dup = p.kind === "t" ? cityByKey.get(p.key) : undefined;
         return !(dup && haversineKm(dup.city, p) < dup.km);
-      });
-      hits.slice(0, MAX_PLACES).forEach((p, i) => out.push({ key: `p${i}`, place: p }));
+      })
+      .slice(0, MAX_PLACES);
+  }, [townQ, places, cityByKey]);
+
+  const opts = useMemo<Opt[]>(() => {
+    if (!q) return sortedCities.map(({ city }) => ({ key: city.id, city }));
+    const score = (names: string[]) => (names.some((n) => n.startsWith(q)) ? 2 : names.some((n) => n.includes(q)) ? 1 : 0);
+    const out: Opt[] = sortedCities
+      .map((c) => ({ city: c.city, s: score(c.names) }))
+      .filter((c) => c.s > 0)
+      .sort((a, b) => b.s - a.s)
+      .map(({ city }) => ({ key: city.id, city }));
+    if (q.length >= 2) {
+      // while the debounced search catches up, keep only the previous hits that still match
+      const hits = townQ === q ? townHits : townHits.filter((p) => p.key.includes(q));
+      hits.forEach((p, i) => out.push({ key: `p${i}`, place: p }));
     }
     return out;
-  }, [q, sortedCities, places, cityByKey]);
+  }, [q, sortedCities, townQ, townHits]);
   const firstPlace = opts.findIndex((o) => o.place);
+  /** Town search not yet run for the current text – don't flash "No match" in the meantime. */
+  const townPending = !!places && q.length >= 2 && townQ !== q;
 
   function ensurePlaces() {
     if (places || placesState === "loading") return;
@@ -223,7 +242,7 @@ export default function CityPicker({ t, cities, value, place, onChange, id, labe
             </li>
           )}
           {q.length >= 2 && placesState === "error" && <li class="px-4 py-3 text-sm text-muted">{t("finder.city.townsError")}</li>}
-          {opts.length === 0 && placesState !== "loading" && <li class="px-4 py-3 text-sm text-muted">{t("finder.city.noMatch")}</li>}
+          {opts.length === 0 && placesState !== "loading" && !townPending && <li class="px-4 py-3 text-sm text-muted">{t("finder.city.noMatch")}</li>}
         </ul>
       )}
       <div class="mt-2 flex flex-wrap items-center gap-2 text-sm">
