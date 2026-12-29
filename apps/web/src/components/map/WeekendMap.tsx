@@ -78,7 +78,7 @@ export default function WeekendMap(props: WeekendMapProps) {
               key={d.id}
               class={interactive ? "group cursor-pointer outline-none" : undefined}
               role={interactive ? "button" : "img"}
-              tabIndex={interactive ? 0 : undefined}
+              tabindex={interactive ? 0 : undefined}
               aria-label={label}
               onClick={interactive ? () => activate(d.id) : undefined}
               onKeyDown={
