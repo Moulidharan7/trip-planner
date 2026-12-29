@@ -1,0 +1,93 @@
+id: igatpuri
+name: Igatpuri & Bhandardara
+state: MH
+lat: 19.7
+lng: 73.55
+cat:
+  - hills
+interests:
+  - waterfalls
+  - trekking
+  - adventure
+  - relax
+fit:
+  family: 4
+  friends: 5
+  couple: 5
+  solo: 4
+  kids: 4
+  seniors: 3
+best:
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+peak:
+  - 7
+  - 8
+highlights:
+  - months:
+      - 6
+      - 7
+      - 8
+      - 9
+    tag: monsoon
+    text: Heavy monsoon turns the ghats green with waterfalls on every hillside
+  - months:
+      - 5
+      - 6
+    tag: fireflies
+    text: Fireflies light up the forests around Bhandardara just before the monsoon
+days:
+  - 1
+  - 2
+budget: 1
+stayAltitudeM: 600
+remote: 0
+airport:
+  code: ISK
+  name: Nashik
+  driveHours: 1.5
+railhead:
+  code: IGP
+  name: Igatpuri
+  driveHours: 0
+about: Misty Sahyadri country between Mumbai and Nashik – Maharashtra's highest peak, a century-old dam, waterfalls and fort treks.
+note: Mumbai (BOM) is about 3 hours by road if Nashik flights don't suit. Kalsubai and Ratangad are proper treks – start early and avoid them in heavy rain.
+places:
+  - name: Kalsubai Peak
+    type: Adventure
+    desc: Maharashtra's highest summit (about 1,646 m), a steep trek helped by iron ladders.
+  - name: Arthur Lake & Wilson Dam
+    type: Dam
+    desc: Bhandardara's reservoir on the Pravara river, held by a stone dam from the British era.
+  - name: Randha Falls
+    type: Waterfall
+    desc: The Pravara drops into a rocky gorge – most powerful in the monsoon.
+  - name: Umbrella Falls
+    type: Waterfall
+    desc: Monsoon cascade that spills over rocks below Wilson Dam.
+  - name: Ratangad Fort
+    type: Adventure
+    desc: Hill-fort trek known for its natural rock window, Nedhe.
+  - name: Amruteshwar Temple, Ratanwadi
+    type: Temple
+    desc: Old carved stone Shiva temple at the base of the Ratangad trek.
+  - name: Bhavali Dam
+    type: Dam
+    desc: Lake and monsoon streams close to Igatpuri town.
+  - name: Dhamma Giri
+    type: Culture
+    desc: Igatpuri's well-known Vipassana meditation centre, offering residential courses.
+source: https://en.wikipedia.org/wiki/Igatpuri
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Igatpuri_waterfall.jpg/1280px-Igatpuri_waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Igatpuri_waterfall.jpg
+  author: Mahi29
+  licence: CC BY-SA 4.0

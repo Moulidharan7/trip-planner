@@ -1,0 +1,110 @@
+id: north-goa
+name: North Goa
+state: GA
+lat: 15.55
+lng: 73.76
+cat:
+  - beach
+interests:
+  - beach
+  - nightlife
+  - food
+  - heritage
+  - adventure
+fit:
+  family: 4
+  friends: 5
+  couple: 5
+  solo: 5
+  kids: 4
+  seniors: 3
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 11
+  - 12
+  - 1
+highlights:
+  - months:
+      - 11
+      - 12
+      - 1
+      - 2
+      - 3
+    tag: beach-season
+    text: Shacks open, calm seas and water sports along the coast
+  - months:
+      - 12
+    tag: festival
+    text: Christmas and New Year celebrations in churches and along the beaches
+  - months:
+      - 2
+      - 3
+    tag: festival
+    text: Goa Carnival parades in Panaji before Lent
+  - months:
+      - 7
+      - 8
+    tag: monsoon
+    text: Green countryside, quiet beaches and off-season prices
+closures:
+  - months:
+      - 6
+      - 7
+      - 8
+      - 9
+    reason: Most beach shacks close and water sports are stopped in the monsoon; the sea is unsafe for swimming
+    hard: false
+days:
+  - 3
+  - 4
+budget: 2
+stayAltitudeM: 10
+remote: 0
+airport:
+  code: GOX
+  name: Goa (Mopa)
+  driveHours: 1
+railhead:
+  code: THVM
+  name: Thivim
+  driveHours: 0.75
+about: Goa's lively half – busy beaches, flea markets, cliff-top forts, Portuguese churches and late nights.
+note: Dabolim airport (GOI) is also about an hour from the Calangute–Baga belt. Late December is the most crowded and expensive time.
+places:
+  - name: Calangute & Baga Beaches
+    type: Beach
+    desc: Goa's busiest beaches, packed with shacks, water sports and nightlife.
+  - name: Anjuna Flea Market
+    type: Shopping
+    desc: Weekly Wednesday market of clothes, crafts and trinkets by the sea.
+  - name: Fort Aguada
+    type: Fort
+    desc: 17th-century Portuguese fort and lighthouse at the mouth of the Mandovi.
+  - name: Chapora Fort
+    type: Fort
+    desc: Hilltop fort ruins with sweeping views over Vagator beach.
+  - name: Basilica of Bom Jesus, Old Goa
+    type: Heritage
+    desc: UNESCO-listed baroque church holding the relics of St Francis Xavier.
+  - name: Fontainhas, Panaji
+    type: Culture
+    desc: Old Latin Quarter of colourful Portuguese-style houses and narrow lanes.
+  - name: Arambol Beach
+    type: Beach
+    desc: Laid-back northern beach known for sunset drum circles and paragliding.
+  - name: Mandovi River Cruise
+    type: Experience
+    desc: Evening boat cruises from Panaji with music and folk dances.
+source: https://en.wikipedia.org/wiki/North_Goa_district
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Sunset_at_Calangute.jpg/1280px-Sunset_at_Calangute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Sunset_at_Calangute.jpg
+  author: Aditya Mandke
+  licence: CC BY-SA 4.0

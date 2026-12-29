@@ -1,0 +1,86 @@
+id: srisailam
+name: Srisailam
+state: AP
+lat: 16.08
+lng: 78.87
+cat:
+  - forest
+  - hills
+interests:
+  - pilgrimage
+  - wildlife
+fit:
+  family: 4
+  friends: 3
+  couple: 3
+  solo: 3
+  kids: 3
+  seniors: 4
+best:
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+peak:
+  - 2
+  - 3
+  - 11
+highlights:
+  - months:
+      - 2
+      - 3
+    tag: festival
+    text: Maha Shivaratri celebrations at the Mallikarjuna temple
+  - months:
+      - 8
+      - 9
+    tag: monsoon
+    text: Srisailam Dam gates are often opened after heavy monsoon inflows
+days:
+  - 1
+  - 2
+budget: 1
+stayAltitudeM: 450
+remote: 0.5
+airport:
+  code: HYD
+  name: Hyderabad
+  driveHours: 5
+railhead:
+  code: MRK
+  name: Markapur Road
+  driveHours: 2
+about: Jyotirlinga temple town on a forested plateau above the Krishna gorge, inside the Nallamala hills of the Nagarjunasagar-Srisailam Tiger Reserve.
+note: The ghat road through the tiger reserve is closed to traffic at night, so plan to arrive before evening.
+places:
+  - name: Sri Bhramaramba Mallikarjuna Temple
+    type: Temple
+    desc: Ancient temple that is both a Jyotirlinga and a Shakti Peetha.
+  - name: Srisailam Dam
+    type: Dam
+    desc: Major dam across the Krishna, set in a deep gorge.
+  - name: Pathala Ganga
+    type: Experience
+    desc: Ropeway or steps down to the Krishna river for a holy dip.
+  - name: Akkamahadevi Caves
+    type: Cave
+    desc: Natural caves reached by a boat ride through the gorge.
+  - name: Sakshi Ganapati Temple
+    type: Temple
+    desc: Roadside Ganesha shrine where pilgrims traditionally stop on arrival.
+  - name: Shikharam
+    type: Viewpoint
+    desc: Highest point of the hill with views over the temple town.
+  - name: Nagarjunasagar-Srisailam Tiger Reserve
+    type: Wildlife
+    desc: One of India's largest tiger reserves, covering the Nallamala forest.
+source: https://en.wikipedia.org/wiki/Srisailam
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Srisailam.jpg/1280px-Srisailam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Srisailam.jpg
+  author: Saisumanth532
+  licence: CC BY-SA 4.0

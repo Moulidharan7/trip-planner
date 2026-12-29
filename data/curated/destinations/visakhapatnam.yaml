@@ -1,0 +1,87 @@
+id: visakhapatnam
+name: Visakhapatnam (Vizag)
+state: AP
+lat: 17.69
+lng: 83.29
+cat:
+  - beach
+  - hills
+interests:
+  - beach
+  - heritage
+  - food
+  - relax
+fit:
+  family: 5
+  friends: 5
+  couple: 5
+  solo: 4
+  kids: 5
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 10
+  - 12
+  - 1
+highlights:
+  - months:
+      - 11
+      - 12
+      - 1
+      - 2
+    tag: beach-season
+    text: Pleasant weather for the beaches and hill viewpoints
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 10
+remote: 0
+airport:
+  code: VTZ
+  name: Visakhapatnam
+  driveHours: 0.5
+railhead:
+  code: VSKP
+  name: Visakhapatnam
+  driveHours: 0.25
+about: Port city where green Eastern Ghats hills meet the Bay of Bengal – long beaches, a submarine museum and an easy base for Araku.
+note: The sea along the city beaches is rough; swim only where lifeguards allow.
+places:
+  - name: RK Beach
+    type: Beach
+    desc: The city's main promenade beach, lively in the evenings.
+  - name: INS Kursura Submarine Museum
+    type: Museum
+    desc: Decommissioned navy submarine you can walk through, right on the beach.
+  - name: TU-142 Aircraft Museum
+    type: Museum
+    desc: Retired naval patrol aircraft turned into a museum opposite the submarine.
+  - name: Kailasagiri
+    type: Viewpoint
+    desc: Hilltop park with a ropeway and wide views of the coast.
+  - name: Rushikonda Beach
+    type: Beach
+    desc: Golden beach north of the city, popular for swimming and water sports.
+  - name: Thotlakonda Buddhist Complex
+    type: Heritage
+    desc: Ruins of an ancient Buddhist monastery on a hill above the sea.
+  - name: Simhachalam Temple
+    type: Temple
+    desc: Hilltop temple to Varaha Lakshmi Narasimha on the city's edge.
+  - name: Borra Caves
+    type: Cave
+    desc: Large limestone caves in the Ananthagiri hills, on the way to Araku.
+source: https://en.wikipedia.org/wiki/Visakhapatnam
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Rushikonda_beach_view_001.jpg/1280px-Rushikonda_beach_view_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Rushikonda_beach_view_001.jpg
+  author: Amit Chattopadhyay
+  licence: CC BY 2.0

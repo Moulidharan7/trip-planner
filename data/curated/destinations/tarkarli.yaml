@@ -1,0 +1,97 @@
+id: tarkarli
+name: Tarkarli & Malvan
+state: MH
+lat: 16.06
+lng: 73.47
+cat:
+  - beach
+interests:
+  - beach
+  - adventure
+  - food
+  - heritage
+fit:
+  family: 5
+  friends: 5
+  couple: 5
+  solo: 3
+  kids: 4
+  seniors: 3
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+peak:
+  - 11
+  - 12
+  - 1
+  - 5
+highlights:
+  - months:
+      - 11
+      - 12
+      - 1
+      - 2
+      - 3
+    tag: beach-season
+    text: Calm, clear sea for snorkelling and scuba near Sindhudurg Fort
+closures:
+  - months:
+      - 6
+      - 7
+      - 8
+    reason: Boat rides, snorkelling and scuba are suspended in the monsoon
+    hard: false
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 5
+remote: 0.5
+airport:
+  code: GOX
+  name: Goa (Mopa)
+  driveHours: 2.5
+railhead:
+  code: KUDL
+  name: Kudal
+  driveHours: 1
+about: Konkan coast at its clearest – a Shivaji-era sea fort, snorkelling over rocky reefs, river-mouth sandbars and fiery Malvani seafood.
+note: Sindhudurg (Chipi) airport near Malvan has had only limited flights; check schedules before relying on it.
+places:
+  - name: Sindhudurg Fort
+    type: Fort
+    desc: Island sea fort built by Chhatrapati Shivaji in the 1660s, reached by boat from Malvan jetty.
+  - name: Tarkarli Beach
+    type: Beach
+    desc: Long casuarina-lined beach with unusually clear water for this coast.
+  - name: Devbag Sangam
+    type: Beach
+    desc: Narrow sand spit where the Karli river meets the Arabian Sea.
+  - name: Tsunami Island
+    type: Island
+    desc: Sandbar in the Karli estuary that is a hub for jet-skis and banana rides.
+  - name: Scuba diving and snorkelling
+    type: Adventure
+    desc: Beginner dives and snorkel trips over the rocks around Sindhudurg and Tarkarli.
+  - name: Karli backwaters
+    type: Experience
+    desc: Boat rides and houseboat stays on the calm river behind Tarkarli.
+  - name: Rock Garden, Malvan
+    type: Viewpoint
+    desc: Seaside garden on the rocks, a favourite local sunset spot.
+  - name: Malvani cuisine
+    type: Food
+    desc: Coconut-and-kokum seafood thalis, kombdi vade and sol kadhi.
+source: https://en.wikipedia.org/wiki/Tarkarli
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Tarkarli_Photo_by_Sandeep_Wairkar.jpg/1280px-Tarkarli_Photo_by_Sandeep_Wairkar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Tarkarli_Photo_by_Sandeep_Wairkar.jpg
+  author: Rohit Keluskar
+  licence: CC BY-SA 4.0

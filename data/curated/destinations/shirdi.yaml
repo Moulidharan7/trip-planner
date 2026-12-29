@@ -1,0 +1,89 @@
+id: shirdi
+name: Shirdi
+state: MH
+lat: 19.77
+lng: 74.48
+cat:
+  - plains
+interests:
+  - pilgrimage
+fit:
+  family: 5
+  friends: 3
+  couple: 3
+  solo: 3
+  kids: 4
+  seniors: 5
+best:
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 10
+  - 12
+  - 1
+highlights:
+  - months:
+      - 3
+      - 4
+    tag: festival
+    text: Ram Navami festival at the Sai Baba temple
+  - months:
+      - 7
+    tag: festival
+    text: Guru Purnima, one of Shirdi's biggest festivals
+  - months:
+      - 10
+    tag: festival
+    text: Vijayadashami, marking Sai Baba's Mahasamadhi
+days:
+  - 1
+  - 1
+budget: 1
+stayAltitudeM: 500
+remote: 0
+airport:
+  code: SAG
+  name: Shirdi
+  driveHours: 0.5
+railhead:
+  code: SNSI
+  name: Sainagar Shirdi
+  driveHours: 0.25
+about: Small Deccan town built around the shrine of Sai Baba, one of India's most visited pilgrimage centres.
+note: Darshan and aarti passes can be booked on the official Shri Saibaba Sansthan Trust website. Thursdays, weekends and festivals are the busiest; April–May afternoons are very hot.
+places:
+  - name: Shri Saibaba Samadhi Mandir
+    type: Temple
+    desc: Main shrine holding Sai Baba's tomb and marble idol, with four daily aartis.
+  - name: Dwarkamai
+    type: Temple
+    desc: Old mosque where Sai Baba lived, with the ever-burning sacred fire (dhuni).
+  - name: Chavadi
+    type: Heritage
+    desc: Small building where Sai Baba slept on alternate nights.
+  - name: Gurusthan
+    type: Temple
+    desc: Neem tree shrine where Sai Baba is said to have first appeared as a young man.
+  - name: Khandoba Temple
+    type: Temple
+    desc: Temple where the young saint was first greeted as "Sai".
+  - name: Lendi Baug
+    type: Garden
+    desc: Garden that Sai Baba tended himself, with a lamp kept burning in his memory.
+  - name: Shani Shingnapur
+    type: Temple
+    desc: Village shrine to Lord Shani, famous for homes without doors, about 1.5 hours away.
+source: https://en.wikipedia.org/wiki/Shirdi
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/e/e4/Sai_baba_samadhi_mandir_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Sai_baba_samadhi_mandir_.jpg
+  author: Sanskar RM Khatri
+  licence: CC BY-SA 4.0

@@ -1,0 +1,84 @@
+id: ganpatipule
+name: Ganpatipule
+state: MH
+lat: 17.14
+lng: 73.27
+cat:
+  - beach
+interests:
+  - pilgrimage
+  - beach
+  - relax
+fit:
+  family: 5
+  friends: 4
+  couple: 5
+  solo: 3
+  kids: 4
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 11
+  - 12
+  - 1
+  - 5
+highlights:
+  - months:
+      - 8
+      - 9
+    tag: festival
+    text: Ganesh Chaturthi brings large crowds to the seaside Ganpati temple
+days:
+  - 1
+  - 2
+budget: 1
+stayAltitudeM: 5
+remote: 0.5
+airport:
+  code: KLH
+  name: Kolhapur
+  driveHours: 4
+railhead:
+  code: RN
+  name: Ratnagiri
+  driveHours: 1
+about: Quiet Konkan temple town where a much-loved Ganpati shrine sits right on a long, clean beach.
+note: The sea here has strong currents – swim only in marked areas and never during the monsoon.
+places:
+  - name: Swayambhu Ganpati Temple
+    type: Temple
+    desc: Beachside temple to a self-manifested Ganesha; pilgrims walk around the hill behind it.
+  - name: Ganpatipule Beach
+    type: Beach
+    desc: Wide stretch of white sand in front of the temple, good for sunset walks.
+  - name: Aare Ware Beach
+    type: Beach
+    desc: Twin beaches seen from a winding coastal road with fine viewpoints.
+  - name: Prachin Konkan Museum
+    type: Museum
+    desc: Open-air museum recreating traditional Konkan village life.
+  - name: Jaigad Fort
+    type: Fort
+    desc: Old fort guarding the mouth of Jaigad creek, with a lighthouse nearby.
+  - name: Ratnadurg Fort, Ratnagiri
+    type: Fort
+    desc: Horseshoe-shaped fort on a headland with a lighthouse and sea views.
+  - name: Thibaw Palace, Ratnagiri
+    type: Palace
+    desc: Residence built for the last king of Burma during his exile.
+  - name: Lokmanya Tilak's birthplace, Ratnagiri
+    type: Museum
+    desc: Ancestral home of the freedom fighter, now a small museum.
+source: https://en.wikipedia.org/wiki/Ganpatipule
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/A_Beach_at_GanapatiPule.jpg/1280px-A_Beach_at_GanapatiPule.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:A_Beach_at_GanapatiPule.jpg
+  author: Dmpendse
+  licence: Public domain

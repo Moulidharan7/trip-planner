@@ -1,0 +1,77 @@
+id: ananthagiri-hills
+name: Ananthagiri Hills
+state: TG
+lat: 17.31
+lng: 77.86
+cat:
+  - hills
+  - forest
+interests:
+  - trekking
+  - relax
+  - pilgrimage
+fit:
+  family: 4
+  friends: 5
+  couple: 4
+  solo: 4
+  kids: 4
+  seniors: 3
+best:
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+peak:
+  - 7
+  - 8
+  - 9
+highlights:
+  - months:
+      - 7
+      - 8
+      - 9
+    tag: monsoon
+    text: Forest turns green with mist and seasonal streams
+days:
+  - 1
+  - 1
+budget: 1
+stayAltitudeM: 630
+remote: 0
+airport:
+  code: HYD
+  name: Hyderabad
+  driveHours: 2
+railhead:
+  code: VKB
+  name: Vikarabad
+  driveHours: 0.25
+about: Forested hills near Vikarabad where the Musi river begins – an easy green day trip or overnight camp from Hyderabad.
+places:
+  - name: Ananthapadmanabha Swamy Temple
+    type: Temple
+    desc: Old Vishnu temple set in the forest, the main draw for pilgrims.
+  - name: Forest trails
+    type: Nature
+    desc: Short walks and treks through teak-rich forest and rocky slopes.
+  - name: Musi river origin
+    type: Nature
+    desc: Springs in these hills feed the Musi, the river that flows through Hyderabad.
+  - name: Kotpally Reservoir
+    type: Lake
+    desc: Reservoir nearby with boating and kayaking.
+  - name: Nature camps
+    type: Experience
+    desc: Tented camps and resorts for an overnight stay among the hills.
+source: https://en.wikipedia.org/wiki/Ananthagiri_Hills,_Vikarabad_district
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ananthagiri_Hills.JPG/1280px-Ananthagiri_Hills.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Ananthagiri_Hills.JPG
+  author: Praveen120
+  licence: CC BY-SA 3.0

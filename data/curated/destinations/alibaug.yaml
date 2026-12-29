@@ -1,0 +1,90 @@
+id: alibaug
+name: Alibaug
+state: MH
+lat: 18.64
+lng: 72.87
+cat:
+  - beach
+interests:
+  - beach
+  - heritage
+  - food
+  - relax
+fit:
+  family: 5
+  friends: 5
+  couple: 5
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 11
+  - 12
+  - 1
+highlights:
+  - months:
+      - 11
+      - 12
+      - 1
+      - 2
+    tag: beach-season
+    text: Pleasant, dry weather for beach days and fort walks
+closures:
+  - months:
+      - 6
+      - 7
+      - 8
+    reason: Mumbai–Mandwa passenger ferries are suspended in the monsoon; go by road
+    hard: false
+days:
+  - 1
+  - 2
+budget: 2
+stayAltitudeM: 5
+remote: 0
+airport:
+  code: BOM
+  name: Mumbai
+  driveHours: 3
+railhead:
+  code: PEN
+  name: Pen
+  driveHours: 1
+about: Mumbai's closest beach escape – a ferry hop across the harbour to sea forts, coconut groves and Konkani seafood.
+note: Kolaba Fort can be reached on foot only at low tide – check tide timings before walking out.
+places:
+  - name: Kolaba Fort
+    type: Fort
+    desc: Maratha-era sea fort just off Alibaug beach, walkable across the sand at low tide.
+  - name: Alibaug Beach
+    type: Beach
+    desc: Town beach with dark sand, horse-cart rides and sunset views of Kolaba Fort.
+  - name: Nagaon Beach
+    type: Beach
+    desc: Long, clean beach lined with betel-nut and coconut palms and water-sports operators.
+  - name: Kashid Beach
+    type: Beach
+    desc: White-sand beach further south along the coastal road, good for a half-day trip.
+  - name: Murud-Janjira Fort
+    type: Fort
+    desc: Massive island fort of the Siddis, reached by sailboat from Rajapuri jetty.
+  - name: Korlai Fort
+    type: Fort
+    desc: Portuguese-built fort and lighthouse on a headland near Revdanda.
+  - name: Kanakeshwar Temple
+    type: Temple
+    desc: Hilltop Shiva temple reached by a long flight of stone steps through the forest.
+source: https://en.wikipedia.org/wiki/Alibag
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/1/1d/Alibag_Sea_beach_3%2C_Maharashtra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Alibag_Sea_beach_3,_Maharashtra.JPG
+  author: Vishaltomar ifm
+  licence: CC BY-SA 3.0

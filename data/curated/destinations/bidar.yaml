@@ -1,0 +1,68 @@
+id: bidar
+name: Bidar
+state: KA
+lat: 17.91
+lng: 77.52
+cat:
+  - plains
+interests:
+  - heritage
+  - pilgrimage
+fit:
+  family: 3
+  friends: 4
+  couple: 4
+  solo: 4
+  kids: 3
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+peak: []
+days:
+  - 1
+  - 2
+budget: 1
+stayAltitudeM: 670
+remote: 0
+airport:
+  code: HYD
+  name: Hyderabad
+  driveHours: 3
+railhead:
+  code: BIDR
+  name: Bidar
+  driveHours: 0.25
+about: Little-visited Deccan sultanate capital on a plateau near the Telangana border – a vast fort, domed tombs and the craft of Bidriware.
+places:
+  - name: Bidar Fort
+    type: Fort
+    desc: Huge 15th-century Bahmani fort with palaces such as the tiled Rangin Mahal.
+  - name: Mahmud Gawan Madrasa
+    type: Heritage
+    desc: 15th-century college with remnants of colourful tilework on its facade.
+  - name: Bahmani Tombs, Ashtur
+    type: Heritage
+    desc: Row of domed royal tombs, some with painted interiors.
+  - name: Barid Shahi Tombs
+    type: Heritage
+    desc: Garden tombs of the later Barid Shahi rulers.
+  - name: Gurudwara Nanak Jhira Sahib
+    type: Temple
+    desc: Sikh shrine at a spring associated with Guru Nanak.
+  - name: Narasimha Jhira Cave Temple
+    type: Cave
+    desc: Shrine reached by wading through a water-filled tunnel.
+  - name: Bidriware workshops
+    type: Shopping
+    desc: Local craft of silver inlay on blackened metal, made in the old town.
+source: https://en.wikipedia.org/wiki/Bidar
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Guru_Nanak_Jhira_Sahib_gurdwara_in_Bidar%2C_Jul_2017.jpg/1280px-Guru_Nanak_Jhira_Sahib_gurdwara_in_Bidar%2C_Jul_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Guru_Nanak_Jhira_Sahib_gurdwara_in_Bidar,_Jul_2017.jpg
+  author: Sunnya343
+  licence: CC BY-SA 4.0

@@ -1,0 +1,92 @@
+id: matheran
+name: Matheran
+state: MH
+lat: 18.99
+lng: 73.27
+cat:
+  - hills
+  - forest
+interests:
+  - relax
+  - trekking
+fit:
+  family: 5
+  friends: 5
+  couple: 5
+  solo: 4
+  kids: 4
+  seniors: 3
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+peak:
+  - 4
+  - 5
+  - 10
+  - 12
+highlights:
+  - months:
+      - 7
+      - 8
+      - 9
+    tag: monsoon
+    text: Clouds roll over the plateau and seasonal waterfalls appear on the cliffs
+closures:
+  - months:
+      - 6
+      - 7
+      - 8
+      - 9
+    reason: The Neral–Matheran toy train is usually suspended in the monsoon
+    hard: false
+days:
+  - 1
+  - 2
+budget: 2
+stayAltitudeM: 800
+remote: 0
+airport:
+  code: BOM
+  name: Mumbai
+  driveHours: 2.5
+railhead:
+  code: NRL
+  name: Neral
+  driveHours: 0.5
+about: A car-free hill station – red-earth forest trails, cliff-edge viewpoints and a heritage toy train, close to Mumbai and Pune.
+note: Motor vehicles stop at Dasturi Naka; from there you walk, ride a horse or hire a hand-pulled rickshaw. Paths are red laterite and turn slippery in the rains.
+places:
+  - name: Panorama Point
+    type: Viewpoint
+    desc: Northern tip of the plateau with wide views, best at sunrise.
+  - name: Louisa Point
+    type: Viewpoint
+    desc: Cliff viewpoint facing Prabalgad fort and monsoon waterfalls.
+  - name: Charlotte Lake
+    type: Lake
+    desc: The town's main water source, a calm picnic spot ringed by forest.
+  - name: Echo Point
+    type: Viewpoint
+    desc: Valley edge where calls bounce back off the cliffs.
+  - name: Porcupine Point (Sunset Point)
+    type: Viewpoint
+    desc: Popular spot to watch the sun go down over the Sahyadri ridges.
+  - name: Matheran Hill Railway
+    type: Experience
+    desc: Narrow-gauge toy train from Neral, opened in the early 1900s, winding up through the forest.
+  - name: Alexander Point
+    type: Viewpoint
+    desc: Quieter viewpoint over the valley on the forest loop.
+source: https://en.wikipedia.org/wiki/Matheran
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Matheran_In_Clouds.jpg/1280px-Matheran_In_Clouds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Matheran_In_Clouds.jpg
+  author: Le Priyavrat
+  licence: CC BY-SA 4.0
