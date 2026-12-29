@@ -1,0 +1,117 @@
+---
+/**
+ * Long weekends + leave hacks (EN/HI/TA). Growth wedge for January searches.
+ * Everything below is computed at build time (central holidays, Sat+Sun off, 0 and up to 2 leaves) so search
+ * engines see the full list; the planner island then lets users switch state, weekly off, leaves and
+ * optional holidays.
+ */
+import Base from "../../layouts/Base.astro";
+import LongWeekendPlanner from "../../islands/longweekends/LongWeekendPlanner";
+import { holidayName, fmtDate, fmtRangeShort } from "../../islands/longweekends/util";
+import { findLongWeekends } from "@kc/engine";
+import { langFromParam, langPaths, t } from "../../i18n";
+import { bundle, cities } from "../../lib/data";
+
+export const getStaticPaths = langPaths;
+const lang = langFromParam(Astro.params.lang);
+
+// Latest year we have holiday data for (2027 today).
+const year = Math.max(...bundle.holidays.map((h) => Number(h.date.slice(0, 4))));
+const holidays = bundle.holidays.filter((h) => h.date.startsWith(`${year}-`));
+const base = { from: `${year}-01-01`, to: `${year}-12-31`, weeklyOff: "sat-sun" as const };
+const natural = findLongWeekends(holidays, { ...base, maxLeaves: 0 });
+const upTo2 = findLongWeekends(holidays, { ...base, maxLeaves: 2 });
+const hacks = upTo2.filter((w) => w.leavesNeeded > 0);
+const maxDays = Math.max(4, ...hacks.map((w) => w.days));
+
+const gazetted = holidays.filter((h) => h.kind === "gazetted" && h.scope === "IN");
+const restricted = holidays.filter((h) => h.kind === "restricted" && h.scope === "IN");
+const isWeekend = (d: string) => [0, 6].includes(new Date(`${d}T00:00:00Z`).getUTCDay());
+const onWeekend = gazetted.filter((h) => isWeekend(h.date)).length;
+
+const cityOptions = cities
+  .map((c) => ({ id: c.id, name: c.name, state: c.state }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+const site = (Astro.site ?? new URL("https://kahaan-chalein.pages.dev")).origin;
+
+const title = t(lang, "lw.seoTitle", { year });
+const description = t(lang, "lw.seoDesc", { year, natural: natural.length, hacks: hacks.length });
+const faqs = [1, 2, 3, 4].map((i) => ({
+  q: t(lang, `lw.faq.q${i}`, { year }),
+  a: t(lang, `lw.faq.a${i}`, { year, onWeekend }),
+}));
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+const source = "https://www.staffnews.in/2026/07/list-of-holidays-2027-to-be-observed-in-central-government-offices.html";
+---
+<Base lang={lang} path="/long-weekends" title={title} description={description}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
+
+  <header class="mb-5">
+    <p class="text-sm font-semibold text-brand-dark">🗓️ {t(lang, "lw.kicker", { year })}</p>
+    <h1 class="mt-1 text-2xl font-extrabold leading-tight sm:text-3xl">{title}</h1>
+    <p class="mt-2 text-base text-stone-700">
+      {t(lang, "lw.intro", { natural: natural.length, hacks: hacks.length, maxDays })}
+    </p>
+    <p class="mt-3 text-xs font-semibold uppercase tracking-wide text-muted" id="quick-h">{t(lang, "lw.quickTitle")}</p>
+    <ul class="mt-1 flex flex-wrap gap-2 text-sm" aria-labelledby="quick-h">
+      {natural.map((w) => (
+        <li class="rounded-full bg-green-100 px-3 py-1 font-medium text-green-900">
+          {fmtRangeShort(lang, w.start, w.end)} · {holidayName(lang, w.holidays[0]?.name ?? "")}
+        </li>
+      ))}
+    </ul>
+  </header>
+
+  <LongWeekendPlanner client:idle lang={lang} year={year} holidays={holidays} cities={cityOptions} site={site} />
+
+  <section class="mt-8" aria-labelledby="hol-h">
+    <h2 id="hol-h" class="text-xl font-bold">{t(lang, "lw.allTitle", { year })}</h2>
+    <p class="mt-1 text-sm text-muted">{t(lang, "lw.allSub", { n: gazetted.length, onWeekend })}</p>
+    <table class="mt-3 w-full overflow-hidden rounded-2xl border border-stone-200 bg-white text-sm">
+      <thead class="bg-stone-50 text-left">
+        <tr>
+          <th scope="col" class="px-3 py-2 font-semibold">{t(lang, "lw.col.date")}</th>
+          <th scope="col" class="px-3 py-2 font-semibold">{t(lang, "lw.col.holiday")}</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-stone-200">
+        {gazetted.map((h) => (
+          <tr class={isWeekend(h.date) ? "text-muted" : ""}>
+            <td class="whitespace-nowrap px-3 py-2">{fmtDate(lang, h.date, { weekday: "short", day: "numeric", month: "short" })}</td>
+            <td class="px-3 py-2">
+              {holidayName(lang, h.name)}
+              {isWeekend(h.date) && <span class="ml-1 text-xs">({t(lang, "lw.onWeekend")})</span>}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <details class="mt-3 rounded-2xl border border-stone-200 bg-white p-3">
+      <summary class="min-h-11 cursor-pointer py-2 text-sm font-semibold">{t(lang, "lw.optionalTitle", { n: restricted.length })}</summary>
+      <ul class="mt-1 space-y-1 text-sm">
+        {restricted.map((h) => (
+          <li><span class="inline-block min-w-28 text-muted">{fmtDate(lang, h.date, { weekday: "short", day: "numeric", month: "short" })}</span> {holidayName(lang, h.name)}</li>
+        ))}
+      </ul>
+    </details>
+    <p class="mt-3 text-xs text-muted">
+      {t(lang, "lw.dataNote")} <a class="underline" href={source} rel="noopener">{t(lang, "lw.source")}</a>
+    </p>
+  </section>
+
+  <section class="mt-8 mb-4" aria-labelledby="faq-h">
+    <h2 id="faq-h" class="text-xl font-bold">{t(lang, "lw.faqTitle")}</h2>
+    <div class="mt-3 space-y-2">
+      {faqs.map((f) => (
+        <details class="rounded-2xl border border-stone-200 bg-white p-3">
+          <summary class="min-h-11 cursor-pointer py-2 font-semibold">{f.q}</summary>
+          <p class="mt-1 text-sm text-stone-700">{f.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+</Base>

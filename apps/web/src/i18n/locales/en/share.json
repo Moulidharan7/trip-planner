@@ -1,0 +1,13 @@
+{
+  "share.label": "Share",
+  "share.whatsapp": "WhatsApp",
+  "share.share": "Share",
+  "share.shareImage": "Share with image",
+  "share.copyLink": "Copy link",
+  "share.copyText": "Copy text",
+  "share.copiedLink": "Link copied!",
+  "share.copiedText": "Text copied – paste it anywhere.",
+  "share.copyFailed": "Couldn't copy. Long-press the address bar to copy the link.",
+  "share.shareFailed": "Couldn't open the share menu.",
+  "share.cardTagline": "Free, honest India trip finder"
+}
