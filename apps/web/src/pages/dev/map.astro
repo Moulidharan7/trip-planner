@@ -1,0 +1,37 @@
+---
+// Dev-only demo of the map components (noindex). Checks: India outline in Kashmir/Ladakh and Arunachal,
+// no OSM country borders, Weekend Map + share image.
+import Base from "../../layouts/Base.astro";
+import DestinationMap from "../../components/map/DestinationMap";
+import WeekendMapDemo from "../../components/map/dev/WeekendMapDemo";
+import { cities, destinations } from "../../lib/data";
+
+const pick = <T extends { id: string; name: string; lat: number; lng: number }>(x: T) => ({ id: x.id, name: x.name, lat: x.lat, lng: x.lng });
+const borderChecks = [
+  { title: "Kashmir & Ladakh – zoom 4", name: "Leh", lat: 34.16, lng: 77.58, zoom: 4 },
+  { title: "Kashmir & Ladakh (PoK, Gilgit-Baltistan, Aksai Chin) – zoom 5", name: "Leh", lat: 34.8, lng: 76.8, zoom: 5 },
+  { title: "Aksai Chin – zoom 6", name: "Leh", lat: 34.9, lng: 78.8, zoom: 6 },
+  { title: "Arunachal Pradesh – zoom 5", name: "Tawang", lat: 27.59, lng: 91.86, zoom: 5 },
+  { title: "Arunachal Pradesh – zoom 6", name: "Anini", lat: 28.4, lng: 94.5, zoom: 6 },
+];
+const first = destinations[0]!;
+---
+<Base lang="en" title="Map demo (dev)" path="/dev/map">
+  <meta slot="head" name="robots" content="noindex, nofollow" />
+  <h1 class="text-xl font-bold">Map components – dev demo</h1>
+
+  <h2 class="mt-6 text-lg font-semibold">WeekendMap</h2>
+  <WeekendMapDemo client:idle lang="en" cities={cities.map(pick)} destinations={destinations.map(pick)} />
+
+  <h2 class="mt-8 text-lg font-semibold">DestinationMap – {first.name} (default zoom 9)</h2>
+  <DestinationMap client:visible name={first.name} lat={first.lat} lng={first.lng} />
+
+  <h2 class="mt-8 text-lg font-semibold">Border checks</h2>
+  <p class="text-sm text-muted">Only the official India outline may appear as India's border – no OSM country, disputed or claim lines.</p>
+  {borderChecks.map((b) => (
+    <section class="mt-4" data-check={b.title}>
+      <h3 class="mb-1 text-sm font-semibold">{b.title}</h3>
+      <DestinationMap client:visible name={b.name} lat={b.lat} lng={b.lng} zoom={b.zoom} />
+    </section>
+  ))}
+</Base>
