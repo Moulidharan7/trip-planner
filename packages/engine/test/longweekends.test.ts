@@ -99,7 +99,7 @@ describe("findLongWeekends – 2027 central holidays, Sat+Sun off", () => {
     for (const w of upTo3) {
       expect(w.leavesNeeded).toBeLessThanOrEqual(3);
       expect(w.leaveDates).toHaveLength(w.leavesNeeded);
-      if (w.leavesNeeded > 0) expect(w.days).toBeGreaterThanOrEqual(4);
+      if (w.leavesNeeded > 0) expect(w.days).toBeGreaterThanOrEqual(Math.max(4, 2 * w.leavesNeeded));
       else expect(w.days).toBeGreaterThanOrEqual(3);
       for (const d of w.leaveDates) {
         expect(d >= w.start && d <= w.end).toBe(true);
@@ -154,6 +154,13 @@ describe("findLongWeekends – weekly-off patterns", () => {
     const sun2 = findLongWeekends(holidays, { weeklyOff: "sun", maxLeaves: 2 });
     const bp = find("2027-05-20", sun2)!; // Buddha Purnima Thu → Fri + Sat leave → Sun
     expect(bp).toMatchObject({ end: "2027-05-23", days: 4, leavesNeeded: 2, leaveDates: ["2027-05-21", "2027-05-22"] });
+  });
+
+  it("bridges must be worth it: at least 2 days off per leave", () => {
+    // 2nd-4th-sat: Muharram Wed 16 Jun → Thu, Fri + 3rd Saturday as leave → Sun 20 = 3 leaves for 5 days → dropped
+    const alt = findLongWeekends(holidays, { weeklyOff: "2nd-4th-sat", maxLeaves: 3 });
+    expect(alt.some((w) => w.start === "2027-06-16" && w.end === "2027-06-20")).toBe(false);
+    expect(alt.every((w) => w.days >= 2 * w.leavesNeeded)).toBe(true);
   });
 
   it("2nd & 4th Saturday: Good Friday weekend works (27 Mar is the 4th Saturday)", () => {

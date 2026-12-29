@@ -25,7 +25,7 @@ export interface LongWeekendOptions {
 }
 
 const DAY_MS = 86_400_000;
-/** Bridged windows (≥1 leave) must give at least this many days in total. */
+/** Bridged windows (≥1 leave) must give at least this many days in total – and at least 2 days per leave. */
 const MIN_BRIDGE_DAYS = 4;
 /** Two windows "overlap heavily" when shared days / union days exceed this. */
 const HEAVY_OVERLAP = 0.5;
@@ -126,7 +126,7 @@ export function findLongWeekends(holidays: Holiday[], opts: LongWeekendOptions):
         if (leaves.length > maxLeaves) break;
       }
       const days = run.end - first.start + 1;
-      const minTotal = leaves.length === 0 ? minDays : Math.max(MIN_BRIDGE_DAYS, minDays);
+      const minTotal = leaves.length === 0 ? minDays : Math.max(MIN_BRIDGE_DAYS, minDays, 2 * leaves.length);
       if (days >= minTotal) candidates.push({ start: first.start, end: run.end, days, leaves: [...leaves] });
     }
   }
