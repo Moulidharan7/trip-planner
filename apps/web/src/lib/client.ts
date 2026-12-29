@@ -11,6 +11,7 @@ export function loadBundle(): Promise<DataBundle> {
     if (!r.ok) throw new Error(`bundle ${r.status}`);
     return r.json() as Promise<DataBundle>;
   });
+  cache.catch(() => (cache = undefined)); // allow retry after a failed fetch
   return cache;
 }
 

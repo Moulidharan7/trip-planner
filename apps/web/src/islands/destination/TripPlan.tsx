@@ -10,7 +10,7 @@ import {
   langHref,
   makeT,
   MODE_EMOJI,
-  msgText,
+  itemText, msgText,
   optionLine,
   PLACE_EMOJI,
   querySummary,
@@ -85,7 +85,7 @@ function PlanView({ t, lang, strings, plan }: { t: Tr; lang: Lang; strings: Dict
     "",
     ...days.flatMap((d) => [
       `*${msgText(strings, lang, d.title)}*`,
-      ...d.items.map((i) => `• ${i.placeType ? PLACE_EMOJI[i.placeType] + " " : ""}${i.text}`),
+      ...d.items.map((i) => `• ${i.placeType ? PLACE_EMOJI[i.placeType] + " " : ""}${itemText(strings, lang, i)}`),
       "",
     ]),
   ].join("\n");
@@ -162,7 +162,7 @@ function PlanView({ t, lang, strings, plan }: { t: Tr; lang: Lang; strings: Dict
                   <span aria-hidden="true">
                     {i.kind === "travel" ? MODE_EMOJI[result.travel.mode] : i.kind === "leisure" ? "☕" : i.placeType ? PLACE_EMOJI[i.placeType] : "📍"}
                   </span>
-                  <span>{i.text}</span>
+                  <span>{itemText(strings, lang, i)}</span>
                 </li>
               ))}
             </ul>

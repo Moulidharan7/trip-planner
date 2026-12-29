@@ -4,10 +4,11 @@
  * Slots: default (main content).
  */
 import "../styles/global.css";
-import { t, href, LANGS, LANG_NAMES, type Lang } from "../i18n";
-import { REPO_URL } from "../lib/data";
+import { t, href, LANGS, type Lang } from "../i18n";
+import { REPO_URL } from "../lib/client";
 
 interface Props { lang: Lang; title?: string; description?: string; image?: string; path?: string; }
+const SHORT_LANG: Record<Lang, string> = { en: "EN", hi: "हिंदी", ta: "தமிழ்" };
 const { lang, title, description, image, path = "/" } = Astro.props;
 const fullTitle = title ? `${title} · ${t(lang, "app.name")}` : `${t(lang, "app.name")} – ${t(lang, "app.tagline")}`;
 const desc = description ?? t(lang, "app.tagline");
@@ -36,12 +37,12 @@ const og = image ?? new URL("/og-default.png", Astro.site).toString();
   </head>
   <body class="min-h-dvh flex flex-col">
     <header class="sticky top-0 z-20 bg-paper/95 backdrop-blur border-b border-stone-200">
-      <nav class="mx-auto max-w-3xl flex items-center gap-3 px-4 h-14">
-        <a href={href("/", lang)} class="font-bold text-lg text-brand">{t(lang, "app.name")}</a>
-        <a href={href("/long-weekends", lang)} class="ml-auto text-sm">{t(lang, "nav.longWeekends")}</a>
-        <a href={href("/saved", lang)} class="text-sm">{t(lang, "nav.saved")}</a>
-        <select aria-label="Language" class="text-sm bg-transparent" onchange="location.href=this.value">
-          {LANGS.map((l) => <option value={href(path, l)} selected={l === lang}>{LANG_NAMES[l]}</option>)}
+      <nav class="mx-auto max-w-3xl flex items-center gap-2 sm:gap-3 px-3 sm:px-4 h-14 whitespace-nowrap">
+        <a href={href("/", lang)} class="font-bold text-base sm:text-lg text-brand truncate">{t(lang, "app.name")}</a>
+        <a href={href("/long-weekends", lang)} class="ml-auto text-sm">📅<span class="hidden min-[400px]:inline"> {t(lang, "nav.longWeekends")}</span></a>
+        <a href={href("/saved", lang)} class="text-sm" aria-label={t(lang, "nav.saved")} title={t(lang, "nav.saved")}>🔖<span class="hidden sm:inline"> {t(lang, "nav.saved")}</span></a>
+        <select aria-label="Language" class="text-sm bg-transparent" onchange="location.href=this.value+location.search+location.hash">
+          {LANGS.map((l) => <option value={href(path, l)} selected={l === lang}>{SHORT_LANG[l]}</option>)}
         </select>
       </nav>
     </header>

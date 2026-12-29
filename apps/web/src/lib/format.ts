@@ -39,6 +39,9 @@ function localiseParams(tr: Tr, dict: Dict, params?: Params): Params | undefined
     }
     out[k] = s;
   }
+  // engine sends month: "Jan" (English) + monthNum: 1 – templates use {month}, so localise it
+  const mn = params.monthNum;
+  if (typeof mn === "number" && mn >= 1 && mn <= 12) out.month = tr(`month.${mn}`);
   return out;
 }
 
@@ -52,6 +55,11 @@ export function msgText(dict: Dict, lang: Lang, msg: Msg): string {
   const words = msg.code.split(".").slice(1).join(" ").replace(/([a-z])([A-Z])/g, "$1 $2").toLowerCase();
   const extra = params ? Object.values(params).join(", ") : "";
   return extra ? `${words}: ${extra}` : words;
+}
+
+/** Itinerary item: place items carry the place name; travel/leisure items carry a message code. */
+export function itemText(dict: Dict, lang: Lang, item: { kind: string; text: string }): string {
+  return item.kind === "place" ? item.text : msgText(dict, lang, { code: item.text });
 }
 
 /** "~5 h", "~1.5 h", "~13 h" */

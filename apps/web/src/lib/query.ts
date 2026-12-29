@@ -5,7 +5,7 @@
  *   o=0 (no overnight travel)  h=1 (hidden gems)  lw=1 (long weekend)  p=packed
  * Only non-default values are written, so links stay short.
  */
-import type { DataBundle, Group, Interest, Landscape, Month, Query, TravelMode } from "@kc/schema";
+import type { Group, Interest, Landscape, Month, Query, TravelMode } from "@kc/schema";
 import { defaultQuery } from "@kc/engine";
 
 /*
@@ -114,16 +114,4 @@ export function rememberCity(id: string): void {
   }
 }
 
-/**
- * Runtime bundle loader for islands. Same as lib/data.ts loadBundle(), but without that module's static
- * JSON import (which would inline the whole bundle into the island JS).
- */
-let bundleCache: Promise<DataBundle> | undefined;
-export function loadBundle(): Promise<DataBundle> {
-  bundleCache ??= fetch("/data/bundle.json").then((r) => {
-    if (!r.ok) throw new Error(`bundle ${r.status}`);
-    return r.json() as Promise<DataBundle>;
-  });
-  bundleCache.catch(() => (bundleCache = undefined)); // allow retry
-  return bundleCache;
-}
+export { loadBundle } from "./client";
