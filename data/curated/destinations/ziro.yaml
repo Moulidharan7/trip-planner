@@ -1,0 +1,83 @@
+id: ziro
+name: Ziro Valley
+state: AR
+lat: 27.54
+lng: 93.82
+cat:
+  - hills
+interests:
+  - heritage
+  - relax
+  - trekking
+fit:
+  family: 3
+  friends: 5
+  couple: 4
+  solo: 5
+  kids: 3
+  seniors: 2
+best:
+  - 3
+  - 4
+  - 5
+  - 9
+  - 10
+  - 11
+peak:
+  - 9
+highlights:
+  - months:
+      - 9
+    tag: festival
+    text: Ziro Festival of Music – outdoor indie music festival in the paddy fields
+  - months:
+      - 3
+    tag: festival
+    text: Myoko – the Apatani community's spring festival
+closures: []
+days:
+  - 3
+  - 4
+budget: 2
+stayAltitudeM: 1600
+remote: 1.5
+airport:
+  code: HGI
+  name: Itanagar (Donyi Polo)
+  driveHours: 4.5
+railhead:
+  code: NHLG
+  name: Naharlagun
+  driveHours: 4
+about: Pine-ringed plateau of paddy fields and Apatani villages, famous for its rice-fish farming and a music festival.
+note: Roads are slow and can be hit by landslides in the monsoon (June–August).
+permits: Inner Line Permit (ILP) required for Indian nationals – apply online (eILP); foreign nationals need a Protected Area Permit.
+places:
+  - name: Hong village
+    type: Culture
+    desc: One of the largest Apatani villages, with bamboo houses and prayer poles.
+  - name: Hari and Hija villages
+    type: Culture
+    desc: Traditional Apatani settlements surrounded by terraced paddy.
+  - name: Talley Valley Wildlife Sanctuary
+    type: Wildlife
+    desc: Remote forest sanctuary with trekking routes (needs forest permission and a guide).
+  - name: Kile Pakho
+    type: Viewpoint
+    desc: Ridge walk with views over the whole valley.
+  - name: Siddheshwar Nath Temple
+    type: Temple
+    desc: Shrine built around a large natural stone linga in the forest.
+  - name: Midey pine grove
+    type: Nature
+    desc: Quiet pine and bamboo forest for walks.
+  - name: Paddy-cum-fish fields
+    type: Experience
+    desc: See how Apatani farmers raise fish in their flooded rice fields.
+source: https://en.wikipedia.org/wiki/Ziro
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/A_cross_section_of_luch_green_valley_of_Ziro.jpg/1280px-A_cross_section_of_luch_green_valley_of_Ziro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:A_cross_section_of_luch_green_valley_of_Ziro.jpg
+  author: Arunachal2007
+  licence: CC BY-SA 4.0

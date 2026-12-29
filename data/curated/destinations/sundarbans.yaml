@@ -1,0 +1,81 @@
+id: sundarbans
+name: Sundarbans
+state: WB
+lat: 22.12
+lng: 88.83
+cat:
+  - forest
+  - backwaters
+interests:
+  - wildlife
+  - relax
+fit:
+  family: 3
+  friends: 4
+  couple: 4
+  solo: 3
+  kids: 3
+  seniors: 3
+best:
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 12
+  - 1
+highlights:
+  - months:
+      - 12
+      - 1
+      - 2
+    tag: wildlife
+    text: Crocodiles basking on mudbanks and winter birds along the creeks
+closures: []
+days:
+  - 2
+  - 2
+budget: 2
+stayAltitudeM: 3
+remote: 0.5
+airport:
+  code: CCU
+  name: Kolkata
+  driveHours: 3
+railhead:
+  code: CG
+  name: Canning
+  driveHours: 1
+about: The world's largest mangrove delta – slow boat cruises through tidal creeks, watchtowers and a rare chance of a swimming tiger.
+note: Tiger sightings are rare; you stay on the boat except at fenced watchtowers. Summer is humid and cyclones can hit in May and October–November.
+permits: Entry permit for the tiger reserve is needed for every boat; tour operators usually arrange it at Sajnekhali or Canning (carry photo ID).
+places:
+  - name: Sajnekhali Watchtower
+    type: Wildlife
+    desc: Main entry point with a watchtower, mangrove interpretation centre and bird sanctuary.
+  - name: Sudhanyakhali Watchtower
+    type: Wildlife
+    desc: Watchtower over a freshwater pond, one of the better spots for tiger and deer sightings.
+  - name: Dobanki Canopy Walk
+    type: Wildlife
+    desc: Fenced, raised walkway about half a kilometre long through the mangrove canopy.
+  - name: Netidhopani
+    type: Heritage
+    desc: Ruins of an old temple linked to local legend, deep inside the reserve.
+  - name: Mangrove creek cruise
+    type: Experience
+    desc: Day-long boat ride through narrow channels watching kingfishers, monitor lizards and crocodiles.
+  - name: Gosaba village
+    type: Culture
+    desc: Island village with the Hamilton bungalow and a glimpse of delta life.
+  - name: Bhagabatpur Crocodile Project
+    type: Wildlife
+    desc: Saltwater crocodile breeding centre on the western edge of the delta.
+source: https://en.wikipedia.org/wiki/Sundarbans_National_Park
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Sundarban_Tiger.jpg/1280px-Sundarban_Tiger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Sundarban_Tiger.jpg
+  author: Soumyajit Nandy
+  licence: CC BY-SA 4.0

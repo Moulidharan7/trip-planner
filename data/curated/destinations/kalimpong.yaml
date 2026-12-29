@@ -1,0 +1,85 @@
+id: kalimpong
+name: Kalimpong
+state: WB
+lat: 27.06
+lng: 88.47
+cat:
+  - hills
+interests:
+  - relax
+  - heritage
+  - adventure
+fit:
+  family: 4
+  friends: 4
+  couple: 4
+  solo: 4
+  kids: 4
+  seniors: 4
+best:
+  - 3
+  - 4
+  - 5
+  - 10
+  - 11
+  - 12
+peak:
+  - 4
+  - 5
+  - 10
+highlights:
+  - months:
+      - 10
+      - 11
+      - 12
+    tag: clear-views
+    text: Crisp days with views of the Kanchenjunga range
+closures: []
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 1250
+remote: 0.5
+airport:
+  code: IXB
+  name: Bagdogra
+  driveHours: 3
+railhead:
+  code: NJP
+  name: New Jalpaiguri
+  driveHours: 3
+about: Relaxed hill town above the Teesta valley – monasteries, flower nurseries and colonial bungalows, quieter than Darjeeling.
+note: Landslides can disrupt the Teesta valley road (NH10) in the monsoon (June–September).
+places:
+  - name: Deolo Hill
+    type: Viewpoint
+    desc: Highest point of town with a park and views over the Teesta and Relli valleys.
+  - name: Zang Dhok Palri Phodang (Durpin Monastery)
+    type: Culture
+    desc: Monastery on Durpin hill with rare scriptures and murals.
+  - name: Dr. Graham's Homes
+    type: Heritage
+    desc: Hillside school campus founded in 1900 with old stone buildings and a chapel.
+  - name: Mangal Dham
+    type: Temple
+    desc: Modern Krishna temple with detailed interior panels.
+  - name: Pine View Nursery
+    type: Garden
+    desc: Nursery known for its large cactus and succulent collection.
+  - name: Morgan House
+    type: Heritage
+    desc: Colonial-era bungalow on Durpin hill, now a tourist lodge.
+  - name: Teesta river rafting
+    type: Adventure
+    desc: Seasonal rafting on the Teesta below the town, outside the monsoon.
+  - name: Lava and Lolegaon
+    type: Nature
+    desc: Forest villages for day trips, with monasteries and canopy views.
+source: https://en.wikipedia.org/wiki/Kalimpong
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/View_of_Kalimpong%2C_India.jpg/1280px-View_of_Kalimpong%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:View_of_Kalimpong,_India.jpg
+  author: Bernard Gagnon
+  licence: CC BY-SA 4.0

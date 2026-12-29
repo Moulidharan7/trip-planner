@@ -1,0 +1,84 @@
+id: shantiniketan
+name: Shantiniketan
+state: WB
+lat: 23.68
+lng: 87.68
+cat:
+  - plains
+interests:
+  - heritage
+  - relax
+fit:
+  family: 4
+  friends: 4
+  couple: 4
+  solo: 4
+  kids: 3
+  seniors: 4
+best:
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 12
+  - 3
+highlights:
+  - months:
+      - 12
+    tag: festival
+    text: Poush Mela – late-December fair with Baul singers, folk music and crafts
+  - months:
+      - 3
+    tag: festival
+    text: Basanta Utsav – Tagore's spring festival of colours around Holi
+closures: []
+days:
+  - 1
+  - 2
+budget: 1
+stayAltitudeM: 60
+remote: 0
+airport:
+  code: CCU
+  name: Kolkata
+  driveHours: 4
+railhead:
+  code: BHP
+  name: Bolpur Shantiniketan
+  driveHours: 0.2
+about: Rabindranath Tagore's open-air university town – a UNESCO World Heritage Site of red-earth paths, art and Baul music.
+note: Visva-Bharati's weekly holiday is Wednesday, when the museum and campus visits are closed. Summers (April–June) are very hot.
+places:
+  - name: Visva-Bharati campus
+    type: Heritage
+    desc: Tagore's university, where classes were once held under trees.
+  - name: Rabindra Bhavana and Uttarayan
+    type: Museum
+    desc: Tagore museum beside his group of homes, each built in a different style.
+  - name: Kala Bhavana
+    type: Culture
+    desc: Famous art school with open-air sculptures and murals by Ramkinkar Baij and others.
+  - name: Chhatimtala
+    type: Heritage
+    desc: Meditation spot of Debendranath Tagore where the ashram began.
+  - name: Sonajhuri Haat
+    type: Shopping
+    desc: Saturday craft market in a sonajhuri forest with Baul singers and handloom stalls.
+  - name: Amar Kutir
+    type: Shopping
+    desc: Crafts cooperative on the Kopai river selling leather, batik and kantha work.
+  - name: Ballavpur Wildlife Sanctuary
+    type: Wildlife
+    desc: Small deer park with spotted deer and wetland birds.
+  - name: Kankalitala Temple
+    type: Temple
+    desc: Revered Shakti Peetha on the banks of the Kopai river.
+source: https://en.wikipedia.org/wiki/Santiniketan
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Shantiniketan_Bari_of_Rabindranath_Tagore.jpg/1280px-Shantiniketan_Bari_of_Rabindranath_Tagore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Shantiniketan_Bari_of_Rabindranath_Tagore.jpg
+  author: Billjones94
+  licence: CC BY-SA 4.0

@@ -1,0 +1,94 @@
+id: puri
+name: Puri & Konark
+state: OR
+lat: 19.81
+lng: 85.83
+cat:
+  - beach
+interests:
+  - pilgrimage
+  - beach
+  - heritage
+  - food
+fit:
+  family: 5
+  friends: 4
+  couple: 4
+  solo: 4
+  kids: 4
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 10
+  - 11
+  - 12
+  - 1
+highlights:
+  - months:
+      - 6
+      - 7
+    tag: festival
+    text: Rath Yatra – Lord Jagannath's chariot festival, with huge crowds
+  - months:
+      - 12
+    tag: festival
+    text: Konark Dance Festival – classical dance against the Sun Temple (early December)
+  - months:
+      - 11
+      - 12
+      - 1
+      - 2
+    tag: beach-season
+    text: Pleasant weather for the beach and sightseeing
+closures: []
+days:
+  - 2
+  - 3
+budget: 1
+stayAltitudeM: 5
+remote: 0
+airport:
+  code: BBI
+  name: Bhubaneswar
+  driveHours: 1.5
+railhead:
+  code: PURI
+  name: Puri
+  driveHours: 0.2
+about: One of the four Char Dham pilgrim towns, with a long sandy beach and the UNESCO-listed Konark Sun Temple an hour away.
+note: Only Hindus may enter the Jagannath Temple. Currents are strong – swim only where lifeguards are on duty.
+places:
+  - name: Shree Jagannath Temple
+    type: Temple
+    desc: 12th-century temple of Lord Jagannath, famous for its mahaprasad kitchen.
+  - name: Golden Beach
+    type: Beach
+    desc: Main Puri beach with Blue Flag certification, camel rides and sand art.
+  - name: Konark Sun Temple
+    type: Heritage
+    desc: 13th-century temple built as a giant stone chariot with carved wheels (UNESCO).
+  - name: Chandrabhaga Beach
+    type: Beach
+    desc: Clean beach near Konark, popular for sunrise.
+  - name: Raghurajpur
+    type: Culture
+    desc: Heritage village where every home paints pattachitra scrolls.
+  - name: Gundicha Temple
+    type: Temple
+    desc: Destination temple of the Rath Yatra, set in a walled garden.
+  - name: Pipili
+    type: Shopping
+    desc: Village known for colourful appliqué lanterns and wall hangings.
+source: https://en.wikipedia.org/wiki/Puri
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Shri_Jagannath_temple.jpg/1280px-Shri_Jagannath_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Shri_Jagannath_temple.jpg
+  author: Prachites
+  licence: CC BY-SA 3.0

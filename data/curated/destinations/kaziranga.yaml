@@ -1,0 +1,94 @@
+id: kaziranga
+name: Kaziranga
+state: AS
+lat: 26.58
+lng: 93.4
+cat:
+  - forest
+interests:
+  - wildlife
+fit:
+  family: 5
+  friends: 4
+  couple: 4
+  solo: 4
+  kids: 5
+  seniors: 4
+best:
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+peak:
+  - 12
+  - 1
+highlights:
+  - months:
+      - 2
+      - 3
+      - 4
+    tag: wildlife
+    text: Shorter grass after controlled burning makes rhinos and wild buffalo easy to spot
+  - months:
+      - 11
+      - 12
+      - 1
+      - 2
+    tag: wildlife
+    text: Winter migratory birds on the park's wetlands
+closures:
+  - months:
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+    reason: National park closed to tourists in the monsoon (floods); ranges reopen in stages from October
+    hard: true
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 70
+remote: 0.5
+airport:
+  code: GAU
+  name: Guwahati
+  driveHours: 5
+railhead:
+  code: FKG
+  name: Furkating Junction
+  driveHours: 1.5
+about: UNESCO-listed floodplain park that is home to most of the world's one-horned rhinos, plus elephants, wild buffalo and tigers.
+note: Jorhat airport is closer (about 2 hours) but has fewer flights. Book early-morning jeep safaris in advance; slow down on the highway through animal corridors.
+places:
+  - name: Central (Kohora) Range
+    type: Wildlife
+    desc: Most popular safari zone, with open grasslands and many rhinos.
+  - name: Western (Bagori) Range
+    type: Wildlife
+    desc: Short safari route known for dense rhino and wild buffalo sightings.
+  - name: Eastern (Agaratoli) Range
+    type: Wildlife
+    desc: Wetland zone good for pelicans, storks and other water birds.
+  - name: Burapahar Range
+    type: Wildlife
+    desc: Quieter hilly forest zone on the western edge of the park.
+  - name: Kaziranga Orchid and Biodiversity Park
+    type: Garden
+    desc: Large orchid collection with cultural shows near Kohora.
+  - name: Hoollongapar Gibbon Sanctuary
+    type: Wildlife
+    desc: Forest patch near Jorhat known for hoolock gibbons, India's only ape.
+  - name: Tea garden walk
+    type: Experience
+    desc: Visit one of the tea estates that ring the park.
+source: https://en.wikipedia.org/wiki/Kaziranga_National_Park
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Beauty_of_Kaziranga_National_Park.jpg/1280px-Beauty_of_Kaziranga_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Beauty_of_Kaziranga_National_Park.jpg
+  author: Diganta Talukdar
+  licence: CC BY-SA 4.0

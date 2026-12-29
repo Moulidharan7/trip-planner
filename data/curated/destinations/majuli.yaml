@@ -1,0 +1,95 @@
+id: majuli
+name: Majuli
+state: AS
+lat: 27
+lng: 94.22
+cat:
+  - plains
+interests:
+  - heritage
+  - pilgrimage
+  - relax
+fit:
+  family: 3
+  friends: 4
+  couple: 4
+  solo: 5
+  kids: 3
+  seniors: 3
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 11
+highlights:
+  - months:
+      - 10
+      - 11
+    tag: festival
+    text: Raas Mahotsav – satras stage Krishna plays and dance for several nights
+  - months:
+      - 12
+      - 1
+      - 2
+    tag: wildlife
+    text: Migratory birds on the island's wetlands
+closures:
+  - months:
+      - 6
+      - 7
+      - 8
+      - 9
+    reason: Brahmaputra floods can disrupt ferries and roads on the island
+    hard: false
+days:
+  - 2
+  - 3
+budget: 1
+stayAltitudeM: 85
+remote: 1
+airport:
+  code: JRH
+  name: Jorhat
+  driveHours: 2.5
+railhead:
+  code: JTTN
+  name: Jorhat Town
+  driveHours: 2.5
+about: A huge river island in the Brahmaputra and the heart of Assam's Vaishnavite satra culture, mask-making and Mishing villages.
+note: Reached by ferry from Nimati Ghat near Jorhat; ferries run only in daylight, so check the last crossing.
+places:
+  - name: Auniati Satra
+    type: Culture
+    desc: Old monastery with a museum of royal and religious artefacts.
+  - name: Kamalabari Satra
+    type: Culture
+    desc: Satra known for Sattriya dance and devotional music.
+  - name: Samaguri Satra
+    type: Culture
+    desc: Centre of traditional mask-making used in religious plays.
+  - name: Dakhinpat Satra
+    type: Temple
+    desc: Historic satra famous for its Raas celebrations.
+  - name: Garamur Satra
+    type: Temple
+    desc: Satra near the main town with old weapons and relics.
+  - name: Salmora
+    type: Culture
+    desc: Village known for hand-made pottery and boat building.
+  - name: Mishing village visit
+    type: Culture
+    desc: Stilt houses, handloom weaving and local food in a Mishing village.
+  - name: Brahmaputra sunset
+    type: Nature
+    desc: Evening views over the wide river and sandbanks.
+source: https://en.wikipedia.org/wiki/Majuli
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Doriya_River_of_Majuli.jpg/1280px-Doriya_River_of_Majuli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Doriya_River_of_Majuli.jpg
+  author: Dhrubazaan Photography
+  licence: CC BY-SA 4.0

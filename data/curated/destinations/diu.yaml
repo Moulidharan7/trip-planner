@@ -1,0 +1,88 @@
+id: diu
+name: Diu
+state: DD
+lat: 20.71
+lng: 70.98
+cat:
+  - beach
+interests:
+  - beach
+  - heritage
+  - relax
+  - food
+fit:
+  family: 4
+  friends: 5
+  couple: 5
+  solo: 4
+  kids: 4
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 10
+  - 11
+  - 12
+  - 1
+highlights:
+  - months:
+      - 11
+      - 12
+      - 1
+      - 2
+    tag: beach-season
+    text: Calm seas and mild weather for the beaches
+closures: []
+days:
+  - 2
+  - 2
+budget: 2
+stayAltitudeM: 5
+remote: 0.5
+airport:
+  code: DIU
+  name: Diu
+  driveHours: 0.3
+railhead:
+  code: VRL
+  name: Veraval
+  driveHours: 2
+about: Laid-back former Portuguese island off Saurashtra, with a sea fort, whitewashed churches and quiet beaches.
+note: Unlike neighbouring Gujarat, alcohol is legally sold in Diu. The sea is rough in the monsoon.
+places:
+  - name: Diu Fort
+    type: Fort
+    desc: 16th-century Portuguese fort with cannons and a lighthouse on the sea.
+  - name: Panikota Fort
+    type: Fort
+    desc: Small stone fort in the sea at the harbour mouth.
+  - name: Naida Caves
+    type: Cave
+    desc: Maze of sandstone caves with light filtering through gaps in the rock.
+  - name: Nagoa Beach
+    type: Beach
+    desc: Horseshoe-shaped beach lined with palms and water-sports stalls.
+  - name: Ghoghla Beach
+    type: Beach
+    desc: Long, Blue Flag-certified beach on the mainland side.
+  - name: St. Paul's Church
+    type: Heritage
+    desc: Baroque Portuguese church with a carved wooden altar.
+  - name: INS Khukri Memorial
+    type: Heritage
+    desc: Seaside memorial to the crew of the warship lost in 1971.
+  - name: Gangeshwar Temple
+    type: Temple
+    desc: Shiva lingas in the rocks that are washed by the waves.
+source: https://en.wikipedia.org/wiki/Diu,_India
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Monuments_of_Diu_%28City%29.jpg/1280px-Monuments_of_Diu_%28City%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Monuments_of_Diu_(City).jpg
+  author: Zocdoclesson
+  licence: CC BY-SA 4.0
