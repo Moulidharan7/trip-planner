@@ -100,13 +100,27 @@ expect 204 "delete with admin token"
 req GET "/api/polls/$ID2"
 expect 404 "deleted poll is gone"
 
+echo "· voter cap (30 per poll)"
+req POST /api/polls '{"title":"Big group","creatorName":"Asha","options":["coorg","ooty"]}'
+expect 201 "create poll 3"
+ID3=$(jq -r .id <<<"$BODY")
+for i in $(seq 1 30); do
+  req POST "/api/polls/$ID3/votes" "{\"voterName\":\"Friend $i\",\"votes\":{\"coorg\":1}}"
+  [[ "$STATUS" == 200 ]] || die "voter $i should be accepted, got $STATUS"
+done
+ok "30 voters accepted"
+req POST "/api/polls/$ID3/votes" '{"voterName":"Friend 31","votes":{"coorg":1}}'
+expect 409 "31st voter refused"
+req POST "/api/polls/$ID3/votes" '{"voterName":"friend 7","votes":{"ooty":-1}}'
+expect 200 "existing voter can still change their vote"
+
 echo "· rate limit (10 polls/hour per IP)"
-# 2 polls created above; 8 more are allowed, the 11th is refused.
-for i in $(seq 3 10); do
+# 3 polls created above; 7 more are allowed, the 11th is refused.
+for i in $(seq 4 10); do
   req POST /api/polls '{"title":"Rate","creatorName":"Bot","options":["coorg","ooty"]}'
   [[ "$STATUS" == 201 ]] || die "poll $i should be allowed, got $STATUS"
 done
-ok "polls 3–10 allowed"
+ok "polls 4–10 allowed"
 req POST /api/polls '{"title":"Rate","creatorName":"Bot","options":["coorg","ooty"]}'
 expect 429 "poll 11 rate-limited"
 
