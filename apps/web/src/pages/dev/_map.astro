@@ -1,6 +1,8 @@
 ---
-// Dev-only demo of the map components (noindex). Checks: India outline in Kashmir/Ladakh and Arunachal,
-// no OSM country borders, Weekend Map + share image.
+// Dev-only demo of the map components at /dev/map (noindex). Checks: India outline in Kashmir/Ladakh and
+// Arunachal, no OSM country borders, Weekend Map + share image.
+// Never built for production: the leading "_" hides it from the router; astro.config.mjs injects the
+// /dev/map route only for `astro dev`, so neither the page nor its island JS ends up in dist/.
 import Base from "../../layouts/Base.astro";
 import DestinationMap from "../../components/map/DestinationMap";
 import WeekendMapDemo from "../../components/map/dev/WeekendMapDemo";

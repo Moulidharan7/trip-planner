@@ -7,11 +7,23 @@ import AstroPWA from "@vite-pwa/astro";
 
 const SITE = process.env.SITE_URL ?? "https://trippick.kc-api.workers.dev";
 
+/** Dev-only pages (map demo at /dev/map): injected for `astro dev` only, so they never ship. */
+const devPages = {
+  name: "trippick-dev-pages",
+  hooks: {
+    /** @param {{ command: string, injectRoute: (r: { pattern: string, entrypoint: string }) => void }} opts */
+    "astro:config:setup": ({ command, injectRoute }) => {
+      if (command === "dev") injectRoute({ pattern: "/dev/map", entrypoint: "./src/pages/dev/_map.astro" });
+    },
+  },
+};
+
 export default defineConfig({
   site: SITE,
   output: "static",
   trailingSlash: "ignore",
   integrations: [
+    devPages,
     preact(),
     sitemap({ filter: (page) => !page.includes("/dev/") }),
     AstroPWA({
