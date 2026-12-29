@@ -3,22 +3,48 @@ name: Chilika Lake
 state: OR
 lat: 19.72
 lng: 85.32
-cat: [backwaters]
-interests: [wildlife, relax]
-fit: { family: 4, friends: 4, couple: 4, solo: 4, kids: 4, seniors: 3 }
-best: [11, 12, 1, 2]
-peak: [12, 1]
+cat:
+  - backwaters
+interests:
+  - wildlife
+  - relax
+fit:
+  family: 4
+  friends: 4
+  couple: 4
+  solo: 4
+  kids: 4
+  seniors: 3
+best:
+  - 11
+  - 12
+  - 1
+  - 2
+peak:
+  - 12
+  - 1
 highlights:
-  - months: [12, 1, 2]
+  - months:
+      - 12
+      - 1
+      - 2
     tag: wildlife
     text: Peak season for migratory birds at Nalabana and Mangalajodi
 closures: []
-days: [1, 2]
+days:
+  - 1
+  - 2
 budget: 1
 stayAltitudeM: 2
 remote: 0
-airport: { code: BBI, name: Bhubaneswar, driveHours: 2.5 }
-railhead: { code: BALU, name: Balugaon, driveHours: 0.5 }
+airport:
+  code: BBI
+  name: Bhubaneswar
+  driveHours: 2.5
+railhead:
+  code: BALU
+  name: Balugaon
+  driveHours: 0.5
 about: Asia's largest brackish-water lagoon – boat trips to see Irrawaddy dolphins, island temples and huge winter flocks of birds.
 note: Chilika is spread out – Satapada (dolphins) is reached via Puri, while Barkul, Rambha and Mangalajodi lie off the Bhubaneswar–Berhampur highway.
 places:
@@ -45,3 +71,8 @@ places:
     desc: Lakeside boating base with views across the open water.
 source: https://en.wikipedia.org/wiki/Chilika_Lake
 verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/9/94/Birds_eyeview_of_Chilika_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Birds_eyeview_of_Chilika_Lake.jpg
+  author: Government of Odisha
+  licence: CC BY 4.0

@@ -3,25 +3,58 @@ name: Dooars
 state: WB
 lat: 26.7
 lng: 88.78
-cat: [forest]
-interests: [wildlife, relax]
-fit: { family: 5, friends: 4, couple: 4, solo: 3, kids: 5, seniors: 4 }
-best: [11, 12, 1, 2, 3, 4]
-peak: [10, 12, 1]
+cat:
+  - forest
+interests:
+  - wildlife
+  - relax
+fit:
+  family: 5
+  friends: 4
+  couple: 4
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+peak:
+  - 10
+  - 12
+  - 1
 highlights:
-  - months: [2, 3, 4]
+  - months:
+      - 2
+      - 3
+      - 4
     tag: wildlife
     text: Drier forests make rhinos, gaur and elephants easier to see at waterholes
 closures:
-  - months: [6, 7, 8, 9]
+  - months:
+      - 6
+      - 7
+      - 8
+      - 9
     reason: Gorumara, Chapramari and Jaldapara national parks are closed to visitors from mid-June to mid-September
     hard: false
-days: [2, 3]
+days:
+  - 2
+  - 3
 budget: 2
 stayAltitudeM: 100
 remote: 0.5
-airport: { code: IXB, name: Bagdogra, driveHours: 2.5 }
-railhead: { code: NMZ, name: New Mal Junction, driveHours: 0.5 }
+airport:
+  code: IXB
+  name: Bagdogra
+  driveHours: 2.5
+railhead:
+  code: NMZ
+  name: New Mal Junction
+  driveHours: 0.5
 about: Tea gardens, rivers and forests at the foot of the Himalaya – jeep safaris for one-horned rhino, gaur and elephants.
 note: Safari and watchtower slots are limited; book through the West Bengal forest department in advance. Jaldapara is about 2.5 hours from Gorumara.
 places:
@@ -51,3 +84,8 @@ places:
     desc: Walk through a working tea garden and see leaves being processed.
 source: https://en.wikipedia.org/wiki/Dooars
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tea_garden_in_dooars.jpg/1280px-Tea_garden_in_dooars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Tea_garden_in_dooars.jpg
+  author: Rajibnandi
+  licence: CC BY-SA 3.0

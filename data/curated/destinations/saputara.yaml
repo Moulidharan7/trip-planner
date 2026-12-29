@@ -3,25 +3,58 @@ name: Saputara
 state: GJ
 lat: 20.58
 lng: 73.75
-cat: [hills]
-interests: [relax, waterfalls]
-fit: { family: 5, friends: 4, couple: 4, solo: 3, kids: 5, seniors: 4 }
-best: [7, 8, 9, 10, 11, 12, 1, 2]
-peak: [8, 10, 11, 5]
+cat:
+  - hills
+interests:
+  - relax
+  - waterfalls
+fit:
+  family: 5
+  friends: 4
+  couple: 4
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+peak:
+  - 8
+  - 10
+  - 11
+  - 5
 highlights:
-  - months: [7, 8, 9]
+  - months:
+      - 7
+      - 8
+      - 9
     tag: waterfalls
     text: Gira Falls and hillside streams in full flow
-  - months: [8]
+  - months:
+      - 8
     tag: monsoon
     text: Saputara Monsoon Festival with cultural events around the lake
 closures: []
-days: [1, 2]
+days:
+  - 1
+  - 2
 budget: 1
 stayAltitudeM: 870
 remote: 0
-airport: { code: STV, name: Surat, driveHours: 4 }
-railhead: { code: NK, name: Nashik Road, driveHours: 2 }
+airport:
+  code: STV
+  name: Surat
+  driveHours: 4
+railhead:
+  code: NK
+  name: Nashik Road
+  driveHours: 2
 about: Gujarat's only real hill station in the Sahyadri forests of the Dangs – a lake, sunset points and tribal craft villages.
 places:
   - name: Saputara Lake
@@ -47,3 +80,8 @@ places:
     desc: Dense deciduous forest park on the way from Surat.
 source: https://en.wikipedia.org/wiki/Saputara
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Lake_Saputara.jpg/1280px-Lake_Saputara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Lake_Saputara.jpg
+  author: Sumeet photography
+  licence: CC BY-SA 3.0

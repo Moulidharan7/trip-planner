@@ -3,22 +3,50 @@ name: Statue of Unity (Ekta Nagar)
 state: GJ
 lat: 21.84
 lng: 73.72
-cat: [plains]
-interests: [heritage, relax]
-fit: { family: 5, friends: 4, couple: 4, solo: 3, kids: 5, seniors: 4 }
-best: [10, 11, 12, 1, 2, 3]
-peak: [10, 11, 12]
+cat:
+  - plains
+interests:
+  - heritage
+  - relax
+fit:
+  family: 5
+  friends: 4
+  couple: 4
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 10
+  - 11
+  - 12
 highlights:
-  - months: [8, 9]
+  - months:
+      - 8
+      - 9
     tag: monsoon
     text: Green Narmada valley; the Sardar Sarovar dam often overflows after heavy rain
 closures: []
-days: [1, 2]
+days:
+  - 1
+  - 2
 budget: 2
 stayAltitudeM: 50
 remote: 0
-airport: { code: BDQ, name: Vadodara, driveHours: 2 }
-railhead: { code: BRC, name: Vadodara Junction, driveHours: 2 }
+airport:
+  code: BDQ
+  name: Vadodara
+  driveHours: 2
+railhead:
+  code: BRC
+  name: Vadodara Junction
+  driveHours: 2
 about: The world's tallest statue, of Sardar Vallabhbhai Patel, set beside the Sardar Sarovar dam with parks and a safari for families.
 note: The Statue of Unity is closed on Mondays; book viewing-gallery tickets online. Ekta Nagar also has its own railway station.
 places:
@@ -45,3 +73,8 @@ places:
     desc: Evening projection show on the statue telling Patel's story.
 source: https://en.wikipedia.org/wiki/Statue_of_Unity
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Statue_of_Unity.jpg/1280px-Statue_of_Unity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Statue_of_Unity.jpg
+  author: Snehrashmi
+  licence: CC BY-SA 4.0

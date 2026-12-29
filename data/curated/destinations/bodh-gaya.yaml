@@ -3,25 +3,54 @@ name: Bodh Gaya
 state: BR
 lat: 24.7
 lng: 84.99
-cat: [plains]
-interests: [pilgrimage, heritage]
-fit: { family: 4, friends: 3, couple: 3, solo: 5, kids: 3, seniors: 4 }
-best: [10, 11, 12, 1, 2, 3]
-peak: [12, 1]
+cat:
+  - plains
+interests:
+  - pilgrimage
+  - heritage
+fit:
+  family: 4
+  friends: 3
+  couple: 3
+  solo: 5
+  kids: 3
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 12
+  - 1
 highlights:
-  - months: [4, 5]
+  - months:
+      - 4
+      - 5
     tag: festival
     text: Buddha Purnima celebrations at the Mahabodhi Temple
-  - months: [12, 1]
+  - months:
+      - 12
+      - 1
     tag: festival
     text: Winter prayer gatherings draw monks and pilgrims from across Asia
 closures: []
-days: [1, 2]
+days:
+  - 1
+  - 2
 budget: 1
 stayAltitudeM: 115
 remote: 0
-airport: { code: GAY, name: Gaya, driveHours: 0.5 }
-railhead: { code: GAYA, name: Gaya Junction, driveHours: 0.5 }
+airport:
+  code: GAY
+  name: Gaya
+  driveHours: 0.5
+railhead:
+  code: GAYA
+  name: Gaya Junction
+  driveHours: 0.5
 about: Where the Buddha attained enlightenment – the UNESCO-listed Mahabodhi Temple surrounded by monasteries built by many Buddhist nations.
 note: Summers (April–June) are very hot, often above 40°C. Nalanda and Rajgir make a good extra day.
 places:
@@ -51,3 +80,8 @@ places:
     desc: Ruins of the ancient Nalanda university (UNESCO) and the hills of Rajgir, a day trip away.
 source: https://en.wikipedia.org/wiki/Bodh_Gaya
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mahabodhi_temple_at_Bodhgaya_in_Bihar_21.jpg/1280px-Mahabodhi_temple_at_Bodhgaya_in_Bihar_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Mahabodhi_temple_at_Bodhgaya_in_Bihar_21.jpg
+  author: Amitabha Gupta
+  licence: CC BY 4.0

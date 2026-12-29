@@ -3,22 +3,53 @@ name: Digha & Mandarmani
 state: WB
 lat: 21.64
 lng: 87.51
-cat: [beach]
-interests: [beach, relax, food]
-fit: { family: 4, friends: 4, couple: 4, solo: 3, kids: 4, seniors: 4 }
-best: [10, 11, 12, 1, 2, 3]
-peak: [10, 12, 1]
+cat:
+  - beach
+interests:
+  - beach
+  - relax
+  - food
+fit:
+  family: 4
+  friends: 4
+  couple: 4
+  solo: 3
+  kids: 4
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 10
+  - 12
+  - 1
 highlights:
-  - months: [11, 12, 1, 2]
+  - months:
+      - 11
+      - 12
+      - 1
+      - 2
     tag: beach-season
     text: Cool, dry days for long walks on the flat beaches
 closures: []
-days: [1, 2]
+days:
+  - 1
+  - 2
 budget: 1
 stayAltitudeM: 5
 remote: 0
-airport: { code: CCU, name: Kolkata, driveHours: 4.5 }
-railhead: { code: DGHA, name: Digha, driveHours: 0.2 }
+airport:
+  code: CCU
+  name: Kolkata
+  driveHours: 4.5
+railhead:
+  code: DGHA
+  name: Digha
+  driveHours: 0.2
 about: Kolkata's classic seaside escape – wide, shallow beaches, fresh seafood and quieter resort stretches at Mandarmani.
 note: The sea gets rough in the monsoon (June–September); bathe only where lifeguards are posted.
 places:
@@ -48,3 +79,8 @@ places:
     desc: Large new temple modelled on the Jagannath temple at Puri.
 source: https://en.wikipedia.org/wiki/Digha
 verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Mandarmani_Sea_Beach.jpg/1280px-Mandarmani_Sea_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Mandarmani_Sea_Beach.jpg
+  author: Joydeep
+  licence: CC BY-SA 3.0

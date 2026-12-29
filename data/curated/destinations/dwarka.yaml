@@ -3,22 +3,52 @@ name: Dwarka & Somnath
 state: GJ
 lat: 22.25
 lng: 68.97
-cat: [beach]
-interests: [pilgrimage, heritage, beach]
-fit: { family: 5, friends: 3, couple: 4, solo: 4, kids: 4, seniors: 5 }
-best: [10, 11, 12, 1, 2, 3]
-peak: [8, 10, 11, 12]
+cat:
+  - beach
+interests:
+  - pilgrimage
+  - heritage
+  - beach
+fit:
+  family: 5
+  friends: 3
+  couple: 4
+  solo: 4
+  kids: 4
+  seniors: 5
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 8
+  - 10
+  - 11
+  - 12
 highlights:
-  - months: [8, 9]
+  - months:
+      - 8
+      - 9
     tag: festival
     text: Janmashtami – Krishna's birthday celebrated at the Dwarkadhish Temple
 closures: []
-days: [2, 3]
+days:
+  - 2
+  - 3
 budget: 1
 stayAltitudeM: 10
 remote: 0.5
-airport: { code: JGA, name: Jamnagar, driveHours: 2.5 }
-railhead: { code: DWK, name: Dwarka, driveHours: 0.2 }
+airport:
+  code: JGA
+  name: Jamnagar
+  driveHours: 2.5
+railhead:
+  code: DWK
+  name: Dwarka
+  driveHours: 0.2
 about: Krishna's ancient city on the Saurashtra coast, a Char Dham pilgrimage that pairs well with the Somnath Jyotirlinga.
 note: Somnath is roughly 230 km (about 5 hours) down the coast – plan a night in each town.
 places:
@@ -48,3 +78,8 @@ places:
     desc: Mahatma Gandhi's birthplace, on the coastal road between Dwarka and Somnath.
 source: https://en.wikipedia.org/wiki/Dwarka
 verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/0/0c/Dwarakadheesh_Temple%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Dwarakadheesh_Temple,_2014.jpg
+  author: Vishnupranay.k
+  licence: CC BY-SA 4.0

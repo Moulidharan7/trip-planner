@@ -3,25 +3,55 @@ name: Gir National Park
 state: GJ
 lat: 21.17
 lng: 70.6
-cat: [forest]
-interests: [wildlife]
-fit: { family: 5, friends: 4, couple: 4, solo: 4, kids: 5, seniors: 4 }
-best: [12, 1, 2, 3]
-peak: [10, 11, 12, 1]
+cat:
+  - forest
+interests:
+  - wildlife
+fit:
+  family: 5
+  friends: 4
+  couple: 4
+  solo: 4
+  kids: 5
+  seniors: 4
+best:
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 10
+  - 11
+  - 12
+  - 1
 highlights:
-  - months: [3, 4, 5]
+  - months:
+      - 3
+      - 4
+      - 5
     tag: wildlife
     text: Hot, dry weeks when lions stay near waterholes – the best sighting odds
 closures:
-  - months: [7, 8, 9]
+  - months:
+      - 7
+      - 8
+      - 9
     reason: Gir jungle safaris are closed from 16 June to 15 October for the monsoon
     hard: true
-days: [1, 2]
+days:
+  - 1
+  - 2
 budget: 2
 stayAltitudeM: 150
 remote: 0.5
-airport: { code: RAJ, name: Rajkot, driveHours: 4 }
-railhead: { code: JND, name: Junagadh, driveHours: 1.5 }
+airport:
+  code: RAJ
+  name: Rajkot
+  driveHours: 4
+railhead:
+  code: JND
+  name: Junagadh
+  driveHours: 1.5
 about: The only wild home of the Asiatic lion – dry teak forest with open-jeep safaris from Sasan Gir.
 note: April and May are very hot (above 40°C) but give good sightings. Diu airport is about 2.5 hours away.
 permits: Safari permits must be booked online in advance on the official Gir booking site; weekend and holiday slots sell out fast.
@@ -49,3 +79,8 @@ places:
     desc: Ancient fort and a holy mountain with thousands of steps, about 1.5 hours away.
 source: https://en.wikipedia.org/wiki/Gir_National_Park
 verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/9/90/Gir_lion-Gir_forest%2Cjunagadh%2Cgujarat%2Cindia.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Gir_lion-Gir_forest,junagadh,gujarat,india.jpeg
+  author: Mayankvagadiya
+  licence: CC BY-SA 3.0
