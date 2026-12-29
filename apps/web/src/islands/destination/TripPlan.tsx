@@ -34,6 +34,9 @@ import {
   writeQuery,
   type OriginPlace,
 } from "../../lib/query";
+import { loadChecked, packingList, packingText, packKey, PACK_CATS, saveChecked, type PackItem } from "../../lib/packing";
+import { whatsappHref } from "../../components/share/format";
+import packingEn from "../../i18n/locales/en/packing.json";
 import Chip from "../../components/ui/Chip";
 import CityPicker from "../../components/ui/CityPicker";
 import ShareBar from "../../components/share/ShareBar";
@@ -48,7 +51,8 @@ export interface TripPlanProps {
 type Plan = { dest: Destination; query: Query; place?: OriginPlace; city: City; result: Result; days: ItineraryDay[] };
 
 export default function TripPlan({ lang, strings, destId, cities }: TripPlanProps) {
-  const t = makeT(strings);
+  // packing strings are English-only for now: merged here so the page needs no change (page strings win)
+  const t = makeT({ ...(packingEn as Dict), ...strings });
   const [mode, setMode] = useState<"init" | "form" | "loading" | "plan" | "error">("init");
   const [plan, setPlan] = useState<Plan | null>(null);
   const [query, setQuery] = useState<Query | null>(null);
@@ -90,6 +94,117 @@ export default function TripPlan({ lang, strings, destId, cities }: TripPlanProp
   if (mode === "error" || (mode === "form" && query)) return <PlanForm t={t} cities={cities} initial={query!} initialPlace={place} />;
   if (!plan) return null;
   return <PlanView t={t} lang={lang} strings={strings} plan={plan} />;
+}
+
+const PACK_PREVIEW = 8;
+
+/** Rule-based packing checklist (lib/packing) with ticks saved per trip and a WhatsApp share. */
+function Packing({ t, plan }: { t: Tr; plan: Plan }) {
+  const { dest, query, result } = plan;
+  const items = packingList({
+    dest,
+    month: query.month,
+    days: query.days,
+    group: query.group,
+    kids: query.kids,
+    seniors: query.seniors,
+    travel: result.travel,
+  });
+  const key = packKey(dest.id, query.month);
+  const [checked, setChecked] = useState<Set<string>>(new Set());
+  const [all, setAll] = useState(false);
+  useEffect(() => setChecked(new Set(loadChecked(key))), [key]);
+
+  const valid = new Set(items.map((i) => i.id));
+  const done = [...checked].filter((id) => valid.has(id)).length;
+  const label = (i: PackItem) => t(`packing.item.${i.id}`, i.params);
+  const toggle = (id: string) => {
+    const next = new Set(checked);
+    if (!next.delete(id)) next.add(id);
+    setChecked(next);
+    saveChecked(key, [...next]);
+  };
+  const month = t(`month.${query.month}`);
+  const text = packingText(
+    t("packing.shareTitle", { name: dest.name, month }),
+    items,
+    checked,
+    label,
+    (c) => t(`packing.cat.${c}`),
+  );
+  const visible = all ? items : items.slice(0, PACK_PREVIEW);
+  const pct = items.length ? Math.round((done / items.length) * 100) : 0;
+
+  return (
+    <section class="mt-5 border-t border-line pt-4" aria-labelledby="pack-h">
+      <div class="flex items-baseline justify-between gap-2">
+        <h3 id="pack-h" class="font-semibold">
+          🎒 {t("packing.title")}
+        </h3>
+        <span class="text-xs font-semibold text-muted" aria-live="polite">
+          {t("packing.progress", { done, total: items.length })}
+        </span>
+      </div>
+      <p class="mt-1 text-sm text-muted">{t("packing.intro", { name: dest.name, month })}</p>
+      <div class="mt-2 h-1.5 overflow-hidden rounded-full bg-stone-200" aria-hidden="true">
+        <div class="h-full rounded-full bg-leaf transition-[width]" style={{ width: `${pct}%` }} />
+      </div>
+      {PACK_CATS.map((cat) => {
+        const list = visible.filter((i) => i.cat === cat);
+        if (!list.length) return null;
+        return (
+          <div class="mt-3" key={cat}>
+            <h4 class="eyebrow">{t(`packing.cat.${cat}`)}</h4>
+            <ul class="mt-1 divide-y divide-stone-100">
+              {list.map((i) => (
+                <li key={i.id}>
+                  <label class="flex min-h-11 cursor-pointer items-start gap-3 py-2 text-sm">
+                    <input
+                      type="checkbox"
+                      class="mt-0.5 size-5 shrink-0"
+                      checked={checked.has(i.id)}
+                      onChange={() => toggle(i.id)}
+                    />
+                    <span>
+                      <span class={checked.has(i.id) ? "text-muted line-through" : ""}>{label(i)}</span>
+                      {i.why && <span class="block text-xs text-muted">{t(`packing.why.${i.why}`)}</span>}
+                    </span>
+                  </label>
+                </li>
+              ))}
+            </ul>
+          </div>
+        );
+      })}
+      {items.length > PACK_PREVIEW && (
+        <button type="button" class="btn btn-ghost mt-2 w-full text-sm" aria-expanded={all} onClick={() => setAll(!all)}>
+          {all ? t("packing.hide") : t("packing.show", { n: items.length })}
+        </button>
+      )}
+      <div class="mt-3 flex flex-wrap items-center gap-2">
+        <a
+          href={whatsappHref(text)}
+          target="_blank"
+          rel="noopener"
+          class="btn bg-[#25D366] text-sm text-ink hover:bg-[#1ebe5b]"
+        >
+          {t("packing.share")}
+        </a>
+        {done > 0 && (
+          <button
+            type="button"
+            class="btn btn-ghost text-sm"
+            onClick={() => {
+              setChecked(new Set());
+              saveChecked(key, []);
+            }}
+          >
+            {t("packing.reset")}
+          </button>
+        )}
+      </div>
+    </section>
+  );
 }
 
 function PlanView({ t, lang, strings, plan }: { t: Tr; lang: Lang; strings: Dict; plan: Plan }) {
@@ -203,6 +318,8 @@ function PlanView({ t, lang, strings, plan }: { t: Tr; lang: Lang; strings: Dict
           }}
         />
       </div>
+
+      <Packing t={t} plan={plan} />
     </section>
   );
 }
