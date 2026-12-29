@@ -35,6 +35,10 @@ const cityNames = Object.fromEntries(cities.map((c) => [c.id, c.name]));
 const goodFor = GROUPS.filter((g) => d.fit[g] >= 4);
 const monthList = (ms: number[]) => ms.map((m) => MONTHS[lang][m - 1]).join(", ");
 const url = new URL(href(path, lang), Astro.site).toString();
+/** "2026-12-29" → "29 Dec 2026" (month in the page language). */
+const checkedDate = d.checkedOn
+  ? (([y, m, day]) => `${Number(day)} ${MONTHS[lang][Number(m) - 1]} ${y}`)(d.checkedOn.split("-"))
+  : "";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -75,9 +79,13 @@ const jsonLd = {
           </figcaption>
         )}
       </figure>
-      {!d.verified && (
+      {d.verified ? (
+        <p class="mt-4 inline-flex items-center gap-1 rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-900" title={t(lang, "dest.checkedInfo")}>
+          <span aria-hidden="true">✓</span> {checkedDate ? t(lang, "dest.checked", { date: checkedDate }) : t(lang, "dest.checkedNoDate")}
+        </p>
+      ) : (
         <p class="mt-4 inline-flex items-center gap-1 rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-900" title={t(lang, "dest.draftInfo")}>
-          📝 {t(lang, "common.draft")}
+          <span aria-hidden="true">📝</span> {t(lang, "dest.draft")}
         </p>
       )}
       <ul class="mt-4 flex flex-wrap gap-2">
