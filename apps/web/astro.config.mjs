@@ -5,7 +5,7 @@ import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 import AstroPWA from "@vite-pwa/astro";
 
-const SITE = process.env.SITE_URL ?? "https://kahaan-chalein.pages.dev";
+const SITE = process.env.SITE_URL ?? "https://kahaan-chalein.kc-api.workers.dev";
 
 export default defineConfig({
   site: SITE,
