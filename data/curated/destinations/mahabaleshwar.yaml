@@ -45,9 +45,8 @@ closures:
       - 8
     reason: Very heavy monsoon rain; many viewpoints shut
     hard: false
-days:
-  - 2
-  - 2
+# engine-tuning: classic 1-night weekend from Pune/Mumbai
+days: [ 1, 2 ]
 budget: 2
 stayAltitudeM: 1350
 remote: 0

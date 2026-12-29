@@ -47,9 +47,8 @@ highlights:
     tag: beach-season
     text: Pleasant weather for the beach and sightseeing
 closures: []
-days:
-  - 2
-  - 3
+# engine-tuning: the classic Kolkata weekend by night train (beach + Jagannath temple in a day)
+days: [ 1, 3 ]
 budget: 1
 stayAltitudeM: 5
 remote: 0

@@ -38,17 +38,17 @@ describe("golden queries", () => {
     expect(countIn(ids, ["darjeeling", "gangtok"])).toBeGreaterThanOrEqual(1);
   });
 
-  it("Chennai · 2 days · family · Jan → a nearby TN hill, not the Himalaya", () => {
+  it("Chennai · 2 days · family · Jan → a nearby hill, not the Himalaya", () => {
+    // Yelagiri (≈5 h), not Yercaud (≈7 h overnight): weekend top 5 must be ≤ 6 h away (product target, Dec 2026)
     const ids = top(q("chennai", { days: 2, group: "family", month: 1 }), 5);
-    expect(countIn(ids, ["yercaud", "kodaikanal", "ooty"])).toBeGreaterThanOrEqual(1);
+    expect(countIn(ids, ["yelagiri", "horsley-hills", "yercaud"])).toBeGreaterThanOrEqual(1);
     expect(countIn(ids, ["manali", "ladakh", "spiti", "tawang", "kashmir"])).toBe(0);
   });
 
   it("Delhi · 10 days · friends · Jul → Ladakh or Spiti open and ranked", () => {
     // Top 15, not 8: with real road data Spiti is a 2-day drive (≈790 km via Manali, ≈18 h) instead of the old
     // straight-line guess of one 12.5 h night, so it no longer outranks the closer Himachal towns.
-    // TODO(engine-tuning): back to top 15 once long-trip ranking is re-tuned (175 destinations + road table).
-    const ids = top(q("delhi", { days: 10, group: "friends", month: 7 }), 20);
+    const ids = top(q("delhi", { days: 10, group: "friends", month: 7 }), 15);
     expect(countIn(ids, ["ladakh", "spiti"])).toBeGreaterThanOrEqual(1);
     const all = rank(q("delhi", { days: 10, group: "friends", month: 7 }), data).map((r) => r.id);
     expect(all).toContain("ladakh");

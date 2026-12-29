@@ -13,7 +13,7 @@ highlights:
     tag: monsoon
     text: Mist-covered ghats and streams in full flow (expect leeches and slippery roads)
 closures: []
-days: [ 2, 2 ]
+days: [ 1, 2 ]  # engine-tuning: popular 1-night weekend stay from Bengaluru
 budget: 2
 stayAltitudeM: 930
 remote: 0.5

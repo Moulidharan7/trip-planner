@@ -13,7 +13,7 @@ highlights:
     tag: beach-season
     text: Pleasant, dry weather after the north-east monsoon
 closures: []
-days: [ 2, 2 ]
+days: [ 1, 2 ]  # engine-tuning: classic 1-night weekend from Chennai/Bengaluru (French Quarter + Auroville)
 budget: 2
 stayAltitudeM: 5
 remote: 0

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
-import type { DataBundle, Destination, Msg, Query } from "@kc/schema";
+import type { DataBundle, Destination, Msg, Query, TravelEstimate } from "@kc/schema";
 import { buildItinerary, ENGINE_MESSAGES_EN, explain, formatMsg, rank } from "../src/index.ts";
+import { comfortHours, travelEfficiency } from "../src/rank.ts";
 import { dest, loadBundle, q } from "./helpers.ts";
 
 const real = loadBundle();
@@ -177,6 +178,80 @@ describe("scoring", () => {
     for (const r of rank(q("bengaluru", { interests: ["relax", "waterfalls", "food"] }), real)) {
       expect(r.reasons.length).toBeLessThanOrEqual(5);
     }
+  });
+});
+
+describe("travel tuning knobs", () => {
+  const leg = (over: Partial<TravelEstimate>): TravelEstimate => ({ mode: "road", hours: 4, km: 250, overnight: false, dayCost: 0.5, ...over });
+  const fam = { group: "family", kids: false, seniors: false } as const;
+  const eff = (days: number, t: TravelEstimate, who: Pick<Query, "group" | "kids" | "seniors"> = fam) => travelEfficiency({ days, ...who }, t);
+
+  it("longer journeys always cost more, and much more beyond the comfort budget", () => {
+    for (const days of [2, 3, 5, 10]) {
+      const hrs = [2, 4, 6, 8, 10];
+      const effs = hrs.map((hours) => eff(days, leg({ hours, dayCost: 0.5 })));
+      for (let i = 1; i < effs.length; i++) expect(effs[i]!).toBeLessThan(effs[i - 1]!);
+    }
+    expect(comfortHours(2)).toBe(5);
+    expect(comfortHours(3)).toBe(7);
+    // 8 h vs 6 h costs more on a weekend than on a 10-day trip
+    const drop = (days: number) => eff(days, leg({ hours: 6 })) - eff(days, leg({ hours: 8 }));
+    expect(drop(2)).toBeGreaterThan(2 * drop(10));
+  });
+
+  it("a night train beats a night bus of the same hours; families feel it more than friends", () => {
+    const train = leg({ mode: "train", hours: 9, overnight: true, dayCost: 0.25 });
+    const bus = leg({ mode: "road", hours: 9, overnight: true, dayCost: 0.25 });
+    expect(eff(3, train)).toBeGreaterThan(eff(3, bus));
+    expect(eff(3, train, { group: "friends", kids: false, seniors: false })).toBeGreaterThan(eff(3, train));
+  });
+
+  it("only one night's worth of train hours is discounted", () => {
+    const t10 = eff(10, leg({ mode: "train", hours: 10, overnight: true, dayCost: 0.25 }));
+    const t14 = eff(10, leg({ mode: "train", hours: 14, overnight: true, dayCost: 0.25 }));
+    const r10 = eff(10, leg({ hours: 10, dayCost: 1 }));
+    const r14 = eff(10, leg({ hours: 14, dayCost: 1 }));
+    expect(t10 - t14).toBeCloseTo(r10 - r14, 5); // the 4 extra hours count in full
+  });
+
+  it("a night on board and a flight hurt a weekend far more than a long trip", () => {
+    const night = leg({ mode: "train", hours: 8, overnight: true, dayCost: 0.25 });
+    const flight = leg({ mode: "flight", hours: 5, dayCost: 0.5 });
+    const drive = leg({ hours: 4, dayCost: 0.5 });
+    expect(eff(2, night)).toBeLessThan(eff(2, drive));
+    expect(eff(2, flight)).toBeLessThan(eff(2, night));
+    expect(eff(10, flight)).toBeGreaterThan(eff(4, flight));
+    expect(eff(2, flight)).toBeGreaterThanOrEqual(-2);
+  });
+
+  it("the least tiring option for this trip is the best option", () => {
+    // ~9 h by road or a night train to Thrissur-like distance: the berth wins on a 3-day family trip
+    const far = dest({ id: "far", lat: 10.3, lng: 76.3, railhead: { code: "X", name: "X Jn", driveHours: 1 } });
+    const r = explain(q("bengaluru", { days: 3, group: "family" }), bundle(far), "far")!;
+    expect(r.travel).toEqual(r.options[0]);
+    for (const o of r.options) expect(travelEfficiency(q("bengaluru", { days: 3 }), r.travel)).toBeGreaterThanOrEqual(travelEfficiency(q("bengaluru", { days: 3 }), o));
+  });
+
+  it("a journey beyond the comfort budget warns even when it runs overnight", () => {
+    const far = dest({ id: "far", lat: 10.3, lng: 76.3 }); // road only, ~9 h overnight
+    const weekend = explain(q("bengaluru", { days: 2, modes: ["road"] }), bundle(far), "far")!;
+    const week = explain(q("bengaluru", { days: 7, modes: ["road"] }), bundle(far), "far")!;
+    expect(codes(weekend.warnings)).toContain("warn.longTravel");
+    expect(codes(week.warnings)).not.toContain("warn.longTravel");
+  });
+
+  it("peak crowds are a moderate penalty, not a knockout (≤ 5 points)", () => {
+    const peak = explain(q("bengaluru", { month: 1 }), bundle(dest({ id: "p", peak: [1] })), "p")!;
+    const quiet = explain(q("bengaluru", { month: 1 }), bundle(dest({ id: "p", peak: [] })), "p")!;
+    expect(quiet.score - peak.score).toBeGreaterThan(0);
+    expect(quiet.score - peak.score).toBeLessThanOrEqual(5);
+  });
+
+  it("on a week-long trip a place that fills the week beats a one-day stop next door", () => {
+    const stop = dest({ id: "stop", days: [1, 1], lat: 13.37, lng: 77.68 }); // Nandi Hills-like, ~1.5 h
+    const big = dest({ id: "big", days: [4, 6], lat: 11.6, lng: 76.0 }); // ~5 h away
+    expect(rank(q("bengaluru", { days: 7 }), bundle(stop, big))[0]!.id).toBe("big");
+    expect(rank(q("bengaluru", { days: 2 }), bundle(stop, big))[0]!.id).toBe("stop");
   });
 });
 

@@ -1,18 +1,22 @@
 /**
  * Ranking: hard filters → excluded Msg, then a weighted 0–100 score with reasons and warnings.
  */
-import type { DataBundle, Destination, Festival, HighlightTag, Interest, Month, Msg, Query, Result } from "@kc/schema";
+import type { DataBundle, Destination, Festival, HighlightTag, Interest, Month, Msg, Query, Result, TravelEstimate } from "@kc/schema";
 import { MONTHS_EN } from "./messages.ts";
 import { estimateTravel, travelOptions, withRoads, type Origin } from "./travel.ts";
 
-/** Score weights (sum 100; hidden-gems mode doubles crowd, then the score is normalised). */
+/**
+ * Score weights (sum 100). Per query, some are scaled and the score is normalised again:
+ * crowd ×2 in hidden-gems mode, travel ×1.5 → ×1 from 2 to 4 days (`shortTripFactor`),
+ * utilisation ×1 → ×2 from 4 to 7 days (`longTripFactor`).
+ */
 export const WEIGHTS = {
-  group: 20,
-  season: 18,
-  travel: 22,
-  daysFit: 10,
-  utilisation: 8,
-  crowd: 10,
+  group: 17,
+  season: 15,
+  travel: 26,
+  daysFit: 8,
+  utilisation: 14,
+  crowd: 8,
   interest: 10,
   multiLandscape: 2,
 } as const;
@@ -27,19 +31,60 @@ const SEASONAL_INTERESTS: Partial<Record<Interest, HighlightTag[]>> = {
 
 /** Hours from a launch metro within which long-weekend crowds are expected. */
 const LW_CROWD_HOURS = 8;
-/** Flights cost more and add airport hassle – a small travel-efficiency penalty keeps nearby drives ahead. */
-const FLIGHT_PENALTY = 0.2;
-/**
- * Hours on the road/rail still tire people even when an overnight leg saves daytime.
- * Penalty per one-way hour, scaled up for short trips (a 12 h overnight bus is fine for a week,
- * not for a weekend): 2-day trip → 12 h costs ~0.48, 2 h costs ~0.08; 7-day trip → 12 h ≈ 0.18.
+/*
+ * ---- Tuning knobs (Dec 2026 re-tune; targets are encoded in test/targets.test.ts) ----
+ * Travel efficiency of the chosen leg (1 = effortless, may go down to −2) is
+ *   1 − 2 × dayCost / days − hours burden − flight hassle − night-on-board penalty,
+ * where the hours burden uses "felt" hours (night-train hours count only partly):
+ *   HOUR_BURDEN × felt × min(1.5, 3 / days)  +  EXCESS_BURDEN × hours beyond comfortHours(days).
+ * Everything that is a fixed cost per journey (flight fares and airport hassle, a night on board) is spread over
+ * the trip length, so it hurts a weekend most and a 10-day trip least.
  */
-const HOUR_BURDEN = 0.027;
-/** A journey longer than this is more than one night on board. */
-const ONE_NIGHT_HOURS = 12;
+/** Per felt one-way hour (2 days: 0.06/h, 3 days: 0.04/h, 7 days: 0.017/h). */
+const HOUR_BURDEN = 0.04;
+/** Extra per felt hour beyond the comfort budget – a soft cap that keeps weekend/3-day lists close to home. */
+const EXCESS_BURDEN = 0.08;
+/** One-way hours that feel proportionate: 2 days → 5 h, 3 → 7 h, 4 → 9 h, 5 → 11 h, 7 → 15 h, 10 → 21 h. */
+export const comfortHours = (days: number) => 2 * Math.max(1, days) + 1;
+/** Flight fares and hassle, spread over the trip: 2 days → 1.2, 3 → 0.83, 4 → 0.65, 5 → 0.54, 7 → 0.41, 10 → 0.32. */
+const flightPenalty = (days: number) => 0.1 + 2.2 / Math.max(2, days);
+/** A night on a bus or train is no hotel night – you arrive tired: 2 days → 0.5, 3 → 0.33, 5 → 0.2, 10 → 0.1. */
+const nightPenalty = (days: number) => 1 / Math.max(2, days);
+/** Hours of a night journey that one night's sleep covers; hours beyond it are daytime travel. */
+const NIGHT_HOURS = 10;
 /** Share of a night train's hours that still feels like travel: families with kids/seniors sleep worse on trains. */
-const nightTrainFactor = (q: Pick<Query, "group" | "kids" | "seniors">) => (q.kids || q.seniors || q.group === "family" ? 0.7 : 0.5);
-const hoursBurden = (hours: number, days: number) => HOUR_BURDEN * hours * Math.min(1.5, 3 / Math.max(2, days));
+const nightTrainFactor = (q: Pick<Query, "group" | "kids" | "seniors">) => (q.kids || q.seniors || q.group === "family" ? 0.7 : 0.6);
+const hoursBurden = (hours: number, days: number) =>
+  HOUR_BURDEN * hours * Math.min(1.5, 3 / Math.max(2, days)) + EXCESS_BURDEN * Math.max(0, hours - comfortHours(days));
+/** Hours of a leg that still feel like travel (night-train hours count only partly). */
+function feltHours(q: Pick<Query, "days" | "group" | "kids" | "seniors">, t: TravelEstimate): number {
+  // sleeping in a berth is far less tiring than the same hours on a bus – but only for one night's worth of hours
+  if (!(t.overnight && t.mode === "train")) return t.hours;
+  return Math.min(t.hours, NIGHT_HOURS) * nightTrainFactor(q) + Math.max(0, t.hours - NIGHT_HOURS);
+}
+
+/**
+ * Travel efficiency of one leg for this trip, 1 = effortless. It may go below 0 (down to −2) so a far-too-long
+ * journey keeps counting against a place instead of tying with every other far place at 0.
+ */
+export function travelEfficiency(q: Pick<Query, "days" | "group" | "kids" | "seniors">, t: TravelEstimate): number {
+  const eff =
+    1 -
+    (2 * t.dayCost) / Math.max(1, q.days) -
+    hoursBurden(feltHours(q, t), q.days) -
+    (t.mode === "flight" ? flightPenalty(q.days) : 0) -
+    (t.overnight ? nightPenalty(q.days) : 0);
+  return Math.max(-2, Math.min(1, eff));
+}
+
+/** On short trips the journey matters most: travel weight ×1.5 for 2 days, ×1.25 for 3, ×1 from 4 days. */
+const shortTripFactor = (days: number) => Math.min(1.5, Math.max(1, 1 + (4 - days) / 4));
+/** On long trips a place that can fill the days matters more: utilisation weight ×1 up to 4 days, ×2 from 7 days. */
+const longTripFactor = (days: number) => Math.min(2, Math.max(1, 1 + (days - 4) / 3));
+/** Crowd score in a peak month (1 = quiet): crowds are a warning and a moderate penalty, not a knockout. */
+const PEAK_CROWD = 0.6;
+/** Days-fit score with only the minimum days there ("tight", but the trip is still worth it); ideal days → 1. */
+const TIGHT_DAYS_FIT = 0.8;
 const MAX_REASONS = 5;
 /** Season bonus when a festival at the destination falls in the travel month (≤ the smallest highlight bonus). */
 export const FESTIVAL_BONUS = 0.1;
@@ -123,7 +168,13 @@ export function scoreDestination(q: Query, d: Destination, ctx: Ctx): Result {
   const failures: Msg[] = [];
 
   /* ---- travel ---- */
-  const options = travelOptions(ctx.origin, d, q.modes.length ? q.modes : ["road", "train", "flight"], q.overnightOK);
+  const [minDays, idealDays] = d.days;
+  // best option first: one that leaves the minimum days there, then the least tiring for this trip
+  const fitsDays = (t: TravelEstimate) => q.days - 2 * t.dayCost >= minDays;
+  const options = travelOptions(ctx.origin, d, q.modes.length ? q.modes : ["road", "train", "flight"], q.overnightOK)
+    .map((t) => ({ t, eff: travelEfficiency(q, t) }))
+    .sort((a, b) => Number(fitsDays(b.t)) - Number(fitsDays(a.t)) || b.eff - a.eff)
+    .map((x) => x.t);
   // No allowed mode: still show the road estimate in "Why not X?" so the card has numbers.
   const travel = options[0] ?? estimateTravel(ctx.origin, d, "road", { overnightOK: q.overnightOK }) ?? {
     mode: "flight" as const,
@@ -133,7 +184,6 @@ export function scoreDestination(q: Query, d: Destination, ctx: Ctx): Result {
     dayCost: 0,
   };
   const daysThere = Math.max(0, q.days - 2 * travel.dayCost);
-  const [minDays, idealDays] = d.days;
 
   /* ---- hard filters ---- */
   if (q.landscapes.length && !q.landscapes.some((l) => d.cat.includes(l))) failures.push({ code: "excl.landscape" });
@@ -165,27 +215,21 @@ export function scoreDestination(q: Query, d: Destination, ctx: Ctx): Result {
   season = clamp01(season);
 
   /* ---- travel efficiency, days fit, utilisation ---- */
-  const travelEff = clamp01(
-    1 -
-      (2 * travel.dayCost) / Math.max(1, q.days) -
-      // sleeping on a night train is far less tiring than the same hours on a bus
-      // (on short trips only when the whole journey fits in about one night)
-      hoursBurden(
-        travel.overnight && travel.mode === "train" && (q.days > 3 || travel.hours <= ONE_NIGHT_HOURS)
-          ? travel.hours * nightTrainFactor(q)
-          : travel.hours,
-        q.days,
-      ) -
-      (travel.mode === "flight" ? FLIGHT_PENALTY : 0),
-  );
+  const travelEff = travelEfficiency(q, travel);
+  const tooFar = feltHours(q, travel) > comfortHours(q.days);
   const daysFit =
-    daysThere < minDays ? 0 : daysThere >= idealDays || idealDays === minDays ? 1 : 0.5 + (0.5 * (daysThere - minDays)) / (idealDays - minDays);
-  const utilisation = daysThere <= idealDays + 1 ? 1 : clamp01((idealDays + 1) / daysThere);
+    daysThere < minDays
+      ? 0
+      : daysThere >= idealDays || idealDays === minDays
+        ? 1
+        : TIGHT_DAYS_FIT + ((1 - TIGHT_DAYS_FIT) * (daysThere - minDays)) / (idealDays - minDays);
+  // share of the days there the place can fill, squared: idle days hurt more the bigger their share of the trip
+  const utilisation = daysThere <= idealDays + 1 ? 1 : clamp01((idealDays + 1) / daysThere) ** 2;
 
   /* ---- crowd ---- */
   const isPeak = d.peak.includes(m);
   const lwCrowd = !!q.longWeekend && ctx.nearMetro.has(d.id);
-  let crowd = (isPeak ? 0.5 : 1) - (lwCrowd ? 0.3 : 0);
+  let crowd = (isPeak ? PEAK_CROWD : 1) - (lwCrowd ? 0.3 : 0);
   if (q.hiddenGems) crowd = 0.5 * crowd + 0.5 * (1 - Math.min(1, d.peak.length / 6));
   crowd = clamp01(crowd);
 
@@ -213,7 +257,12 @@ export function scoreDestination(q: Query, d: Destination, ctx: Ctx): Result {
   const multi = clamp01((d.cat.length - 1) / 2);
 
   /* ---- score ---- */
-  const w = { ...WEIGHTS, crowd: q.hiddenGems ? WEIGHTS.crowd * 2 : WEIGHTS.crowd };
+  const w = {
+    ...WEIGHTS,
+    crowd: q.hiddenGems ? WEIGHTS.crowd * 2 : WEIGHTS.crowd,
+    travel: WEIGHTS.travel * shortTripFactor(q.days),
+    utilisation: WEIGHTS.utilisation * longTripFactor(q.days),
+  };
   const total =
     w.group * group +
     w.season * season +
@@ -224,7 +273,7 @@ export function scoreDestination(q: Query, d: Destination, ctx: Ctx): Result {
     w.interest * interest +
     w.multiLandscape * multi;
   const wsum = Object.values(w).reduce((a, b) => a + b, 0);
-  const score = Math.round((100 * total) / wsum);
+  const score = Math.max(0, Math.round((100 * total) / wsum));
 
   /* ---- reasons (most persuasive first) ---- */
   if (inBest) reasons.push({ code: "reason.season.best", params: mp });
@@ -255,7 +304,7 @@ export function scoreDestination(q: Query, d: Destination, ctx: Ctx): Result {
   if (!inBest && !highlights.length) warnings.push(shoulder ? { code: "warn.season.shoulder" } : { code: "warn.offSeason", params: mp });
   if (isPeak) warnings.push({ code: "warn.peak", params: mp });
   if (lwCrowd) warnings.push({ code: "warn.longWeekendCrowd" });
-  if (options.length && !travel.overnight && travel.dayCost >= 1) warnings.push({ code: "warn.longTravel", params: { hours: travel.hours } });
+  if (options.length && ((!travel.overnight && travel.dayCost >= 1) || tooFar)) warnings.push({ code: "warn.longTravel", params: { hours: travel.hours } });
   if (daysThere >= minDays && daysThere < idealDays) warnings.push({ code: "warn.tight", params: { have: daysThere, ideal: idealDays } });
   if (utilisation < 0.6) warnings.push({ code: "warn.tooLong", params: { ideal: idealDays } });
   if (d.fit[q.group] <= 2) warnings.push({ code: `warn.group.${q.group}` });
