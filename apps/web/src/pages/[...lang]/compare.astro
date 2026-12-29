@@ -1,0 +1,19 @@
+---
+// /compare?ids=a,b&<query> – side-by-side comparison of 2–3 places (island ranks client-side; static shell).
+import Base from "../../layouts/Base.astro";
+import OgMeta from "../../components/seo/OgMeta.astro";
+import Compare from "../../islands/compare/Compare";
+import { langFromParam, langPaths, t } from "../../i18n";
+import { pickStrings } from "../../components/ui/strings";
+import { cities } from "../../lib/data";
+export const getStaticPaths = langPaths;
+const lang = langFromParam(Astro.params.lang);
+const strings = pickStrings(lang, ["compare", "results", "finder", "engine", "common", "destination"]);
+---
+<Base lang={lang} path="/compare" title={t(lang, "compare.title")} description={t(lang, "compare.metaDescription")}>
+  <meta slot="head" name="robots" content="noindex, follow" />
+  <OgMeta slot="head" lang={lang} path="/compare" queryPage />
+  <h1 class="text-2xl font-bold">{t(lang, "compare.title")}</h1>
+  <Compare client:load lang={lang} strings={strings} cities={cities} />
+  <noscript><p class="mt-4">{t(lang, "compare.noscript")}</p></noscript>
+</Base>
