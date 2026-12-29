@@ -23,3 +23,6 @@ data/generated/
 # large raw downloads
 data/raw/
 *.osm.pbf
+
+# Claude Code local state & worker worktrees
+.claude/
