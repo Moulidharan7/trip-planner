@@ -1,0 +1,48 @@
+---
+/**
+ * 12-month strip for a destination: best months (green), crowded months (👥), highlight months (✨),
+ * hard closures (grey, struck through). Purely static.
+ */
+import type { Closure, Highlight } from "@kc/schema";
+import { MONTHS, t, type Lang } from "../../i18n";
+interface Props { lang: Lang; best: number[]; peak: number[]; highlights: Highlight[]; closures: Closure[]; }
+const { lang, best, peak, highlights, closures } = Astro.props;
+const months = Array.from({ length: 12 }, (_, i) => {
+  const m = i + 1;
+  const closed = closures.some((c) => c.hard && c.months.includes(m));
+  return {
+    m,
+    name: MONTHS[lang][i],
+    best: best.includes(m) && !closed,
+    peak: peak.includes(m),
+    hl: highlights.some((h) => h.months.includes(m)),
+    closed,
+  };
+});
+const label = (x: (typeof months)[number]) =>
+  [x.name, x.best && t(lang, "dest.legend.best"), x.peak && t(lang, "dest.legend.peak"), x.hl && t(lang, "dest.legend.highlight"), x.closed && t(lang, "dest.legend.closed")]
+    .filter(Boolean)
+    .join(", ");
+---
+<div>
+  <ol class="grid grid-cols-6 gap-1 sm:grid-cols-12" aria-label={t(lang, "dest.months")}>
+    {months.map((x) => (
+      <li
+        aria-label={label(x)}
+        class:list={[
+          "flex flex-col items-center justify-center rounded-lg py-1.5 text-xs font-medium min-h-14",
+          x.closed ? "bg-stone-200 text-stone-500 line-through" : x.best ? "bg-leaf text-white" : "bg-stone-100 text-ink",
+        ]}
+      >
+        <span>{x.name}</span>
+        <span aria-hidden="true" class="text-[0.7rem] leading-none h-3">{x.peak ? "👥" : ""}{x.hl ? "✨" : ""}</span>
+      </li>
+    ))}
+  </ol>
+  <p class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted">
+    <span><span class="inline-block size-3 rounded-sm bg-leaf align-middle"></span> {t(lang, "dest.legend.best")}</span>
+    <span>👥 {t(lang, "dest.legend.peak")}</span>
+    <span>✨ {t(lang, "dest.legend.highlight")}</span>
+    <span><span class="inline-block size-3 rounded-sm bg-stone-200 align-middle"></span> {t(lang, "dest.legend.closed")}</span>
+  </p>
+</div>
