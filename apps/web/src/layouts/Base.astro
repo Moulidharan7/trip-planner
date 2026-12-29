@@ -79,6 +79,7 @@ const og = image ?? new URL("/og-default.png", Astro.site).toString();
         <p class="flex flex-wrap gap-x-4 gap-y-1">
           <a class="inline-flex min-h-11 items-center font-medium text-brand underline" href={href("/feedback", lang)}>{t(lang, "footer.report")}</a>
           <a class="inline-flex min-h-11 items-center font-medium text-brand underline" href={href("/privacy", lang)}>Privacy</a>
+          <a class="inline-flex min-h-11 items-center font-medium text-brand underline" href={href("/terms", lang)}>Terms</a>
           <a class="inline-flex min-h-11 items-center font-medium text-brand underline" href={href("/festivals", lang)}>{t(lang, "fest.nav")}</a>
           <label class="inline-flex min-h-11 items-center gap-2">
             <span>Language</span>
