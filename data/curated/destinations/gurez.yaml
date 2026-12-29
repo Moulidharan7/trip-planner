@@ -1,0 +1,49 @@
+id: gurez
+name: Gurez Valley
+state: JK
+lat: 34.63
+lng: 74.83
+cat: [ hills ]
+interests: [ relax, trekking, adventure ]
+fit: { family: 3, friends: 5, couple: 4, solo: 4, kids: 2, seniors: 2 }
+best: [ 5, 6, 7, 8, 9, 10 ]
+peak: [ 6, 7 ]
+highlights:
+  - { months: [ 9, 10 ], tag: clear-views, text: "Golden autumn fields under Habba Khatoon peak" }
+closures:
+  - { months: [ 12, 1, 2, 3, 4 ], reason: "Razdan Pass is snowbound and the valley is cut off by road", hard: true }
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 2400
+remote: 1
+airport: { code: SXR, name: Srinagar, driveHours: 6 }
+railhead: { code: SINA, name: Srinagar, driveHours: 6 }
+about: A remote Dard-Shin valley on the Kishanganga river near the Line of Control, with log-house villages under the pyramid of Habba Khatoon peak.
+note: Basic homestays and limited mobile network. Road via Bandipora and the 3,300 m Razdan Pass.
+permits: Carry photo ID and register at army checkpoints near the Line of Control; foreign nationals are generally not allowed.
+places:
+  - name: Habba Khatoon Peak
+    type: Viewpoint
+    desc: Pyramid-shaped peak named after the 16th-century Kashmiri poet-queen.
+  - name: Kishanganga river
+    type: Nature
+    desc: Clear river running through the valley, good for walks and trout.
+  - name: Dawar
+    type: Culture
+    desc: Main village with traditional log houses of the Dard-Shin people.
+  - name: Tulail Valley
+    type: Nature
+    desc: Upper valley of villages and meadows further east.
+  - name: Razdan Pass
+    type: Viewpoint
+    desc: High pass on the way in with views back over the Kashmir valley.
+  - name: Wular Lake
+    type: Lake
+    desc: One of Asia's largest freshwater lakes, passed near Bandipora on the drive.
+source: https://en.wikipedia.org/wiki/Gurez
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Habba_Khatoon.jpg/1280px-Habba_Khatoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Habba_Khatoon.jpg
+  author: Zahid samoon
+  licence: CC BY 3.0

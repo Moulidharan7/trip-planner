@@ -1,0 +1,52 @@
+id: somnath
+name: Somnath
+state: GJ
+lat: 20.89
+lng: 70.40
+cat: [ beach, plains ]
+interests: [ pilgrimage, heritage ]
+fit: { family: 5, friends: 3, couple: 3, solo: 4, kids: 3, seniors: 5 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 8, 11, 2 ]
+highlights:
+  - months: [ 11 ]
+    tag: festival
+    text: Kartik Purnima fair – a five-day fair near the temple draws big crowds
+  - months: [ 2, 3 ]
+    tag: festival
+    text: Maha Shivratri – special night-long rituals at the first Jyotirlinga
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 5
+remote: 0
+airport: { code: DIU, name: Diu, driveHours: 2 }
+railhead: { code: VRL, name: Veraval, driveHours: 0.25 }
+about: The first of the twelve Jyotirlingas, a rebuilt seaside temple on the Saurashtra coast with a nightly light-and-sound show.
+note: Phones, cameras and bags are not allowed inside the temple – use the free lockers. The sea here is rough and not for swimming. Pairs well with Gir and Diu.
+places:
+  - name: Somnath Temple
+    type: Temple
+    desc: Chalukya-style temple on the shore, rebuilt in 1951 after many destructions.
+  - name: Light and sound show
+    type: Culture
+    desc: Evening show on the temple's history, with the sea as the backdrop.
+  - name: Somnath sea promenade
+    type: Viewpoint
+    desc: Walkway along the shore beside the temple, lovely at sunset.
+  - name: Bhalka Tirth
+    type: Temple
+    desc: Shrine where Krishna is said to have been struck by a hunter's arrow.
+  - name: Triveni Sangam
+    type: Temple
+    desc: Holy confluence of three rivers with the sea, with ghats and temples.
+  - name: Prabhas Patan Museum
+    type: Museum
+    desc: Small museum with carved fragments of the older Somnath temples.
+source: https://en.wikipedia.org/wiki/Somnath_Temple
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Somanath_mandir_%28cropped%29.jpg/1280px-Somanath_mandir_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Somanath_mandir_(cropped).jpg
+  author: B. SurajPatro1997
+  licence: CC BY-SA 4.0

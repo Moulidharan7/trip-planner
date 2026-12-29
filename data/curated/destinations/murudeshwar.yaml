@@ -1,0 +1,52 @@
+id: murudeshwar
+name: Murudeshwar
+state: KA
+lat: 14.09
+lng: 74.48
+cat: [ beach ]
+interests: [ pilgrimage, beach, adventure ]
+fit: { family: 5, friends: 4, couple: 4, solo: 3, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1, 5 ]
+highlights:
+  - months: [ 11, 12, 1, 2, 3, 4 ]
+    tag: beach-season
+    text: Calm seas and clear water for scuba dives at Netrani Island
+closures:
+  - months: [ 6, 7, 8, 9 ]
+    reason: Monsoon – rough sea, no swimming, Netrani dives and boat trips stop
+    hard: false
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 10
+remote: 0
+airport: { code: IXE, name: Mangaluru, driveHours: 3.5 }
+railhead: { code: MRDW, name: Murdeshwar (Konkan Railway), driveHours: 0.2 }
+about: A seaside temple town on the Uttara Kannada coast, crowned by a giant Shiva statue and a towering gopura on a hill jutting into the Arabian Sea.
+note: Easy to combine with Gokarna (about 2 hours north). Dress modestly inside the temple complex.
+places:
+  - name: Murudeshwar Shiva statue
+    type: Temple
+    desc: One of the world's tallest Shiva statues, on Kanduka hill facing the sea.
+  - name: Raja Gopura
+    type: Viewpoint
+    desc: Twenty-storey temple tower with a lift to the top for coastal views.
+  - name: Murudeshwar Temple
+    type: Temple
+    desc: Shiva temple linked to the Atmalinga legend, right beside the beach.
+  - name: Murudeshwar Beach
+    type: Beach
+    desc: Long sandy beach on both sides of the temple promontory.
+  - name: Netrani Island
+    type: Island
+    desc: Heart-shaped island offshore and one of India's better scuba dive sites.
+  - name: Idagunji Ganapati Temple
+    type: Temple
+    desc: Popular Ganesha temple about 25 km north, near Honnavar.
+source: https://en.wikipedia.org/wiki/Murdeshwar
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/d/dc/Shiva_Statue_Murdeshwara_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Shiva_Statue_Murdeshwara_Temple.jpg
+  author: Nkodikal
+  licence: CC BY 3.0

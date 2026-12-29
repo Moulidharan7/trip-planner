@@ -1,0 +1,55 @@
+id: dapoli
+name: Dapoli
+state: MH
+lat: 17.76
+lng: 73.19
+cat: [ beach ]
+interests: [ beach, relax, food, heritage ]
+fit: { family: 5, friends: 4, couple: 4, solo: 3, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 5 ]
+highlights:
+  - months: [ 2, 3, 4 ]
+    tag: wildlife
+    text: Olive Ridley turtle hatchlings released at Anjarle beach
+closures:
+  - months: [ 6, 7, 8, 9 ]
+    reason: Monsoon – rough sea, swimming unsafe
+    hard: false
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 150
+remote: 0
+airport: { code: PNQ, name: Pune, driveHours: 5 }
+railhead: { code: KHED, name: Khed (Konkan Railway), driveHours: 1 }
+about: A cool coastal plateau in Ratnagiri district, often called Mini Mahabaleshwar, with a string of quiet Konkan beaches, sea forts and home-style Konkani food.
+note: About 5–6 hours by road from Mumbai or Pune; stays are mostly simple homestays near the beaches.
+places:
+  - name: Murud Beach
+    type: Beach
+    desc: Long clean beach with water sports, near Dapoli town.
+  - name: Karde Beach
+    type: Beach
+    desc: Quiet beach popular for dolphin-spotting boat trips in winter.
+  - name: Harnai port and Suvarnadurg
+    type: Fort
+    desc: Busy evening fish auction and a boat trip to Shivaji's island sea fort.
+  - name: Ladghar Beach
+    type: Beach
+    desc: Reddish-sand beach with the Tamas Tirth rocks.
+  - name: Kadyavarcha Ganpati, Anjarle
+    type: Temple
+    desc: Hilltop Ganesha temple above Anjarle beach.
+  - name: Keshavraj Temple, Asud
+    type: Temple
+    desc: Temple reached by a forest path and a small bridge over a stream.
+  - name: Unhavare hot springs
+    type: Nature
+    desc: Natural hot water springs in a village near Dapoli.
+source: https://en.wikipedia.org/wiki/Dapoli
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Dapoli_Village_Top_View.jpg/1280px-Dapoli_Village_Top_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Dapoli_Village_Top_View.jpg
+  author: Clickmepick
+  licence: CC BY-SA 4.0

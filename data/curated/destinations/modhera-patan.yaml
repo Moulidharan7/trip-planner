@@ -1,0 +1,49 @@
+id: modhera-patan
+name: Modhera & Patan
+state: GJ
+lat: 23.85
+lng: 72.12
+cat: [ plains ]
+interests: [ heritage ]
+fit: { family: 4, friends: 4, couple: 4, solo: 4, kids: 3, seniors: 4 }
+best: [ 10, 11, 12, 1, 2 ]
+peak: [ 1 ]
+highlights:
+  - months: [ 1 ]
+    tag: festival
+    text: Modhera Dance Festival – classical dance on the Sun Temple's steps, held after Uttarayan in January
+closures: []
+days: [ 1, 1 ]
+budget: 1
+stayAltitudeM: 80
+remote: 0
+airport: { code: AMD, name: Ahmedabad, driveHours: 2.5 }
+railhead: { code: MSH, name: Mehsana Junction, driveHours: 1 }
+about: Two jewels of Solanki-era Gujarat – the UNESCO-listed Rani ki Vav stepwell in Patan and the carved Sun Temple at Modhera, about 35 km apart.
+note: Easily done as a long day trip from Ahmedabad. Patan is also known for its handwoven double-ikat Patola silk.
+places:
+  - name: Rani ki Vav
+    type: Heritage
+    desc: 11th-century seven-level stepwell with hundreds of sculptures; UNESCO World Heritage Site.
+  - name: Modhera Sun Temple
+    type: Temple
+    desc: 1026 CE temple aligned so the equinox sun lights the sanctum.
+  - name: Surya Kund
+    type: Heritage
+    desc: Stepped tank in front of the Sun Temple with 100-plus small shrines.
+  - name: Sahastralinga Talav
+    type: Heritage
+    desc: Excavated medieval water tank next to Rani ki Vav.
+  - name: Patola weaving house
+    type: Shopping
+    desc: Watch Salvi families weave double-ikat Patola saris by hand.
+  - name: Modhera solar village
+    type: Experience
+    desc: India's first village to run on round-the-clock solar power.
+source: https://en.wikipedia.org/wiki/Rani_ki_Vav
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Rani_ki_vav_02.jpg/1280px-Rani_ki_vav_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Rani_ki_vav_02.jpg
+  author: Bernard Gagnon
+  licence: CC BY-SA 3.0

@@ -1,0 +1,52 @@
+id: champaner
+name: Champaner–Pavagadh
+state: GJ
+lat: 22.49
+lng: 73.53
+cat: [ plains, hills ]
+interests: [ heritage, pilgrimage, trekking ]
+fit: { family: 4, friends: 4, couple: 4, solo: 4, kids: 3, seniors: 2 }
+best: [ 7, 8, 9, 10, 11, 12, 1, 2 ]
+peak: [ 10 ]
+highlights:
+  - months: [ 7, 8, 9 ]
+    tag: monsoon
+    text: Pavagadh hill turns green and misty, with seasonal streams on the slopes
+  - months: [ 10 ]
+    tag: festival
+    text: Navratri – huge pilgrim crowds climb to the Kalika Mata temple
+closures: []
+days: [ 1, 1 ]
+budget: 1
+stayAltitudeM: 120
+remote: 0
+airport: { code: BDQ, name: Vadodara, driveHours: 1.25 }
+railhead: { code: BRC, name: Vadodara Junction, driveHours: 1.25 }
+about: Gujarat's UNESCO-listed ghost capital – Sultanate mosques and stepwells at the foot of Pavagadh hill, crowned by the Kalika Mata temple.
+note: A ropeway covers most of the climb to Kalika Mata; the last stretch is steps. Avoid Navratri and weekends if you want the monuments quiet. Easy day trip from Vadodara.
+places:
+  - name: Jami Masjid, Champaner
+    type: Heritage
+    desc: 16th-century mosque with 172 pillars and finely carved stone windows.
+  - name: Kalika Mata Temple
+    type: Temple
+    desc: Shakti Peetha on the summit of Pavagadh hill, about 800 m up.
+  - name: Pavagadh ropeway
+    type: Experience
+    desc: Cable car up the hill with wide views over the plains.
+  - name: Kevda Masjid
+    type: Heritage
+    desc: Elegant mosque and cenotaph in the archaeological park.
+  - name: Helical Stepwell
+    type: Heritage
+    desc: Rare stepwell with steps spiralling down around the shaft.
+  - name: Pavagadh Jain temples
+    type: Temple
+    desc: Group of old Jain temples on the hill's upper slopes.
+source: https://en.wikipedia.org/wiki/Champaner-Pavagadh_Archaeological_Park
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/8/86/Jain_Temple%2C_Pavagadh_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Jain_Temple,_Pavagadh_(cropped).jpg
+  author: Priyank Singhvi
+  licence: CC BY-SA 4.0

@@ -1,0 +1,44 @@
+id: gopalpur
+name: Gopalpur-on-Sea
+state: OR
+lat: 19.26
+lng: 84.91
+cat: [ beach ]
+interests: [ beach, relax, heritage ]
+fit: { family: 4, friends: 3, couple: 5, solo: 3, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - { months: [ 2, 3 ], tag: wildlife, text: "Olive ridley turtles mass-nest at the Rushikulya river mouth nearby" }
+  - { months: [ 11, 12, 1, 2 ], tag: beach-season, text: "Calm, pleasant weather for long beach walks" }
+closures:
+  - { months: [ 6, 7, 8 ], reason: "Rough monsoon sea; Odisha's coast also sees cyclones in May and October–November", hard: false }
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 5
+remote: 0
+airport: { code: BBI, name: Bhubaneswar, driveHours: 3.5 }
+railhead: { code: BAM, name: Brahmapur, driveHours: 0.5 }
+about: A quiet former colonial port town with a wide golden beach, a lighthouse and old sea-facing buildings – a calm alternative to Puri.
+note: The sea has strong currents; swim only where locals say it is safe. Combine with Chilika (Rambha/Barkul) an hour north.
+places:
+  - name: Gopalpur Beach
+    type: Beach
+    desc: Long, clean beach with fishing boats and sunrise over the Bay of Bengal.
+  - name: Gopalpur Lighthouse
+    type: Viewpoint
+    desc: Old lighthouse with a view over the town and coast.
+  - name: Old port ruins
+    type: Heritage
+    desc: Remains of the colonial-era port warehouses near the shore.
+  - name: Tampara Lake
+    type: Lake
+    desc: Freshwater lake about 25 km away with boating.
+  - name: Taratarini Temple
+    type: Temple
+    desc: Hilltop Shakti shrine on the Rushikulya river, reached by ropeway.
+  - name: Rushikulya turtle nesting beach
+    type: Wildlife
+    desc: Beach where thousands of olive ridley turtles nest in late winter.
+source: https://en.wikipedia.org/wiki/Gopalpur,_Odisha
+verified: false

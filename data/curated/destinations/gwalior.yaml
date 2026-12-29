@@ -1,0 +1,52 @@
+id: gwalior
+name: Gwalior
+state: MP
+lat: 26.22
+lng: 78.18
+cat: [ plains ]
+interests: [ heritage, food ]
+fit: { family: 4, friends: 4, couple: 4, solo: 4, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 12 ]
+    tag: festival
+    text: Tansen Samaroh – classical music festival held near Tansen's tomb every December
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 210
+remote: 0
+airport: { code: GWL, name: Gwalior (Rajmata Vijaya Raje Scindia), driveHours: 0.5 }
+railhead: { code: GWL, name: Gwalior Junction, driveHours: 0.25 }
+about: A hilltop fort city of painted palaces, rock-cut Jain statues and old temples, and the home of the Tansen music tradition.
+note: Summers (April–June) are extremely hot. The fort is large – take a cab up and allow half a day. Pairs well with Orchha and Agra.
+places:
+  - name: Gwalior Fort
+    type: Fort
+    desc: Massive sandstone fort on a plateau above the city, with a light-and-sound show in the evening.
+  - name: Man Singh Palace
+    type: Palace
+    desc: 15th-century palace inside the fort, famous for its blue and yellow tile work.
+  - name: Teli ka Mandir
+    type: Temple
+    desc: Tall 8th–9th-century temple inside the fort with a rare barrel-vaulted roof.
+  - name: Sas-Bahu Temples
+    type: Temple
+    desc: Pair of finely carved 11th-century Vishnu temples on the fort.
+  - name: Gopachal Parvat rock-cut Jain statues
+    type: Heritage
+    desc: Dozens of large Tirthankara figures carved into the cliff face below the fort.
+  - name: Jai Vilas Palace and Scindia Museum
+    type: Palace
+    desc: Royal palace with giant chandeliers and a silver toy train that once served dinner.
+  - name: Tomb of Tansen and Mohammad Ghaus
+    type: Heritage
+    desc: Mughal-era tomb complex honouring the great musician of Akbar's court.
+source: https://en.wikipedia.org/wiki/Gwalior
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Gwalior_Fort_front.jpg/1280px-Gwalior_Fort_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Gwalior_Fort_front.jpg
+  author: Anuppyr007
+  licence: CC BY-SA 4.0

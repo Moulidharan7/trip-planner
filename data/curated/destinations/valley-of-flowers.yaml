@@ -1,0 +1,50 @@
+id: valley-of-flowers
+name: Valley of Flowers & Hemkund Sahib
+state: UK
+lat: 30.73
+lng: 79.60
+cat: [ hills ]
+interests: [ trekking, adventure, pilgrimage ]
+fit: { family: 3, friends: 5, couple: 4, solo: 4, kids: 2, seniors: 1 }
+best: [ 7, 8, 9 ]
+peak: [ 6, 7 ]
+highlights:
+  - { months: [ 7, 8 ], tag: blooms, text: "Peak bloom – hundreds of alpine flower species carpet the valley" }
+  - { months: [ 9 ], tag: clear-views, text: "Fewer clouds and autumn colours as the rains end" }
+closures:
+  - { months: [ 11, 12, 1, 2, 3, 4, 5 ], reason: "Valley is snowbound – the park opens only from 1 June to 31 October", hard: true }
+days: [ 3, 4 ]
+budget: 1
+stayAltitudeM: 3050
+remote: 1
+airport: { code: DED, name: Dehradun (Jolly Grant), driveHours: 10 }
+railhead: { code: YNRK, name: Yog Nagari Rishikesh, driveHours: 9 }
+about: A UNESCO-listed alpine valley of wildflowers in the Garhwal Himalaya, trekked from Ghangaria alongside the Sikh shrine of Hemkund Sahib.
+note: Drive to Govindghat, then a steep 10–13 km trek (or mule/helicopter) to Ghangaria, where you stay. The Badrinath highway is landslide-prone in the monsoon – keep a spare day.
+permits: Forest entry ticket at the Ghangaria checkpost; the valley is day-visit only, with no overnight stay inside.
+places:
+  - name: Valley of Flowers National Park
+    type: Nature
+    desc: Glacial valley along the Pushpawati river covered in alpine flowers in the monsoon.
+  - name: Hemkund Sahib
+    type: Temple
+    desc: High-altitude gurdwara beside a glacial lake at about 4,600 m, a steep day hike from Ghangaria.
+  - name: Ghangaria
+    type: Experience
+    desc: Small base village of lodges and tents that opens only in the trekking season.
+  - name: Pushpawati river
+    type: Nature
+    desc: Glacier-fed stream that flows through the valley floor.
+  - name: Badrinath Temple
+    type: Temple
+    desc: One of the Char Dham shrines, about an hour's drive from Govindghat.
+  - name: Mana village
+    type: Culture
+    desc: Village near the Tibet border with Vyas Gufa and Bhim Pul.
+source: https://en.wikipedia.org/wiki/Valley_of_Flowers_National_Park
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Valley_of_flowers_national_park%2C_Uttarakhand%2C_India_03_%28edit%29.jpg/1280px-Valley_of_flowers_national_park%2C_Uttarakhand%2C_India_03_%28edit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Valley_of_flowers_national_park,_Uttarakhand,_India_03_(edit).jpg
+  author: "Original: Rohit Sharma Derivative work: UnpetitproleX"
+  licence: CC BY-SA 4.0

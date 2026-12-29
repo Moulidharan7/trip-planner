@@ -1,0 +1,55 @@
+id: nagarjuna-sagar
+name: Nagarjuna Sagar
+state: TG
+lat: 16.57
+lng: 79.31
+cat: [ plains ]
+interests: [ heritage, waterfalls, relax ]
+fit: { family: 4, friends: 4, couple: 3, solo: 3, kids: 3, seniors: 4 }
+best: [ 8, 9, 10, 11, 12, 1, 2 ]
+peak: [ 8, 9 ]
+highlights:
+  - months: [ 8, 9, 10 ]
+    tag: monsoon
+    text: Dam crest gates opened when the Krishna floods – a huge spectacle
+  - months: [ 8, 9, 10, 11 ]
+    tag: waterfalls
+    text: Ethipothala Falls in full flow after the rains
+closures:
+  - months: [ 4, 5, 6 ]
+    reason: Launch to Nagarjunakonda island may stop when the reservoir level is low
+    hard: false
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 180
+remote: 0
+airport: { code: HYD, name: Hyderabad, driveHours: 3.5 }
+railhead: { code: MCLA, name: Macherla, driveHours: 0.75 }
+about: One of the world's largest masonry dams on the Krishna, with a lake island museum of 2,000-year-old Buddhist ruins and the Buddhavanam heritage park.
+note: The dam sits on the Telangana–Andhra Pradesh border; listed under Telangana because most visitors stay at Nagarjuna Sagar (Hill Colony) in Nalgonda district, where the island launch and Buddhavanam are. Ethipothala Falls is on the Andhra side.
+places:
+  - name: Nagarjuna Sagar Dam
+    type: Dam
+    desc: Massive stone dam and reservoir; spectacular when the crest gates open.
+  - name: Nagarjunakonda Island Museum
+    type: Museum
+    desc: Island reached by launch, with relocated Ikshvaku-era Buddhist monuments and relics.
+  - name: Buddhavanam
+    type: Heritage
+    desc: Large Buddhist heritage park with a stupa replica and sculpture gardens.
+  - name: Ethipothala Falls
+    type: Waterfall
+    desc: Waterfall on the Chandravanka stream, about 11 km from the dam.
+  - name: Anupu
+    type: Heritage
+    desc: Reconstructed amphitheatre and monastery remains from the old university site.
+  - name: Reservoir launch ride
+    type: Experience
+    desc: Boat across the vast lake to the island.
+source: https://en.wikipedia.org/wiki/Nagarjuna_Sagar_Dam
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/NagarjunaSagarDam.JPG/1280px-NagarjunaSagarDam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:NagarjunaSagarDam.JPG
+  author: Sumanthk at English Wikipedia
+  licence: Public domain

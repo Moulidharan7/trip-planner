@@ -1,0 +1,46 @@
+id: horsley-hills
+name: Horsley Hills
+state: AP
+lat: 13.66
+lng: 78.40
+cat: [ hills ]
+interests: [ relax, adventure ]
+fit: { family: 5, friends: 4, couple: 4, solo: 3, kids: 4, seniors: 4 }
+best: [ 9, 10, 11, 12, 1, 2, 3, 4 ]
+peak: [ 12, 1 ]
+highlights: []
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 1260
+remote: 0
+airport: { code: BLR, name: Bengaluru, driveHours: 3.5 }
+railhead: { code: TPTY, name: Tirupati, driveHours: 3 }
+about: Andhra Pradesh's best-known small hill station (about 1,265 m), a breezy, rocky plateau with eucalyptus groves and wide views over the Rayalaseema plains.
+note: A small place with a few stays (APTDC resort and private lodges) – book ahead for weekends. Nearest town is Madanapalle.
+places:
+  - name: Horsley Hills viewpoint
+    type: Viewpoint
+    desc: Rocky edge with sweeping views, best at sunrise and sunset.
+  - name: Gali Bandalu
+    type: Viewpoint
+    desc: Windy boulder outcrop on the hilltop.
+  - name: Gangotri Lake
+    type: Lake
+    desc: Small lake near the summit with a walking path.
+  - name: Horsley Hills Environment Park
+    type: Wildlife
+    desc: Small zoo and park with deer and birds.
+  - name: Kalyani eucalyptus tree
+    type: Nature
+    desc: Giant eucalyptus said to be among the oldest in India.
+  - name: Adventure activities
+    type: Adventure
+    desc: Zorbing, rappelling and zip-lining run by the tourism resort.
+source: https://en.wikipedia.org/wiki/Horsley_Hills
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Horsley_hills_HDR.jpg/1280px-Horsley_hills_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Horsley_hills_HDR.jpg
+  author: Shyamal
+  licence: CC BY-SA 3.0

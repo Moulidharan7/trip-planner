@@ -1,0 +1,48 @@
+id: agartala
+name: Agartala & Unakoti
+state: TR
+lat: 23.83
+lng: 91.28
+cat: [ plains ]
+interests: [ heritage, pilgrimage, relax ]
+fit: { family: 4, friends: 4, couple: 4, solo: 4, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 10, 12 ]
+highlights:
+  - { months: [ 3, 4 ], tag: festival, text: "Ashokastami fair at the Unakoti rock carvings" }
+  - { months: [ 10 ], tag: festival, text: "Durga Puja in Agartala, celebrated on a grand scale" }
+closures: []
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 15
+remote: 0.5
+airport: { code: IXA, name: Agartala, driveHours: 0.5 }
+railhead: { code: AGTL, name: Agartala, driveHours: 0.25 }
+about: Tripura's capital, with a white royal palace, a water palace on a lake and the giant 8th–9th century rock-cut Shiva faces of Unakoti in the north.
+note: Unakoti is about 170 km north (4–5 h); visit it from Kailashahar or Kumarghat, or as a long day trip. No permit needed for Tripura.
+places:
+  - name: Ujjayanta Palace
+    type: Palace
+    desc: White Indo-Saracenic royal palace, now the Tripura State Museum.
+  - name: Neermahal
+    type: Palace
+    desc: Red-and-white water palace in Rudrasagar Lake at Melaghar, reached by boat.
+  - name: Unakoti rock carvings
+    type: Heritage
+    desc: Huge rock reliefs of Shiva and other gods carved into a forested hillside.
+  - name: Tripura Sundari Temple, Udaipur
+    type: Temple
+    desc: Ancient Shakti Peetha on a hillock, about 55 km south of Agartala.
+  - name: Sepahijala Wildlife Sanctuary
+    type: Wildlife
+    desc: Forest sanctuary known for spectacled langurs, a clouded leopard park and boating.
+  - name: Heritage Park
+    type: Garden
+    desc: Landscaped park in Agartala with miniature models of Tripura's landmarks.
+source: https://en.wikipedia.org/wiki/Agartala
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ujjayanta_palace_Tripura_State_Museum_Agartala_India.jpg/1280px-Ujjayanta_palace_Tripura_State_Museum_Agartala_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Ujjayanta_palace_Tripura_State_Museum_Agartala_India.jpg
+  author: Sharada Prasad CS
+  licence: CC BY 2.0

@@ -1,0 +1,58 @@
+id: chitrakote
+name: Chitrakote Falls & Bastar
+state: CG
+lat: 19.21
+lng: 81.70
+cat: [ forest ]
+interests: [ waterfalls, heritage, relax ]
+fit: { family: 4, friends: 5, couple: 4, solo: 4, kids: 3, seniors: 3 }
+best: [ 8, 9, 10, 11, 12, 1, 2 ]
+peak: [ 10 ]
+highlights:
+  - months: [ 7, 8, 9, 10 ]
+    tag: waterfalls
+    text: Chitrakote at its widest and muddiest – the 'Niagara of India' in full flow
+  - months: [ 10 ]
+    tag: festival
+    text: Bastar Dussehra – a tribal festival lasting about 75 days, climaxing around Dussehra in Jagdalpur
+closures:
+  - months: [ 7, 8, 9 ]
+    reason: Kanger Valley National Park and Kotumsar Cave close for the monsoon
+    hard: false
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 540
+remote: 0.5
+airport: { code: JGB, name: Jagdalpur (Maa Danteshwari), driveHours: 1 }
+railhead: { code: JDB, name: Jagdalpur, driveHours: 1 }
+about: India's widest waterfall on the Indravati river, surrounded by Bastar's forests, caves and tribal markets.
+note: Flights to Jagdalpur are few; Raipur airport is about 6–7 hours by road. Parts of Bastar are affected by Maoist activity – stick to the main tourist sites, travel by day and check local advice.
+places:
+  - name: Chitrakote Falls
+    type: Waterfall
+    desc: Horseshoe-shaped falls about 300 m wide; boats go close to the base in the dry season.
+  - name: Tirathgarh Falls
+    type: Waterfall
+    desc: Tiered falls in Kanger Valley, popular for picnics.
+  - name: Kanger Valley National Park
+    type: Nature
+    desc: Forested valley with limestone caves, birds and trails.
+  - name: Kotumsar Cave
+    type: Cave
+    desc: Long limestone cave with stalactites and blind fish.
+  - name: Danteshwari Temple, Dantewada
+    type: Temple
+    desc: Revered Shakti temple at the confluence of the Dankini and Shankini rivers.
+  - name: Weekly tribal haat
+    type: Culture
+    desc: Village markets selling forest produce, dhokra metalwork and local food.
+  - name: Anthropological Museum, Jagdalpur
+    type: Museum
+    desc: Collection on the life, crafts and rituals of Bastar's tribes.
+source: https://en.wikipedia.org/wiki/Chitrakote_Falls
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Chitrakot_waterfalls.JPG/1280px-Chitrakot_waterfalls.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Chitrakot_waterfalls.JPG
+  author: Iamg at English Wikipedia
+  licence: CC BY-SA 3.0

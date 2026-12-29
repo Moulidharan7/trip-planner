@@ -1,0 +1,48 @@
+id: daringbadi
+name: Daringbadi
+state: OR
+lat: 19.90
+lng: 84.13
+cat: [ hills ]
+interests: [ waterfalls, relax ]
+fit: { family: 4, friends: 4, couple: 4, solo: 3, kids: 4, seniors: 3 }
+best: [ 10, 11, 12, 1, 2 ]
+peak: [ 12, 1 ]
+highlights:
+  - { months: [ 12, 1 ], tag: clear-views, text: "Coldest hill station in Odisha – frosty mornings in the pine forest" }
+  - { months: [ 8, 9 ], tag: waterfalls, text: "Midubanda and nearby falls at their fullest in the late monsoon" }
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 915
+remote: 0.5
+airport: { code: BBI, name: Bhubaneswar, driveHours: 6 }
+railhead: { code: BAM, name: Brahmapur, driveHours: 4 }
+about: "Called the 'Kashmir of Odisha' – a cool plateau in Kandhamal with pine forests, coffee gardens, waterfalls and occasional winter frost."
+note: Stays are limited (government nature camp and small hotels) – book ahead in December–January.
+places:
+  - name: Daringbadi pine forest
+    type: Nature
+    desc: Pine woods on the edge of town, the signature sight of Daringbadi.
+  - name: Midubanda Waterfall
+    type: Waterfall
+    desc: Forest waterfall a short drive from town.
+  - name: Coffee and pepper gardens
+    type: Experience
+    desc: Hillside plantations started by the forest department.
+  - name: Hill View Park
+    type: Viewpoint
+    desc: Garden and viewpoint over the surrounding valleys.
+  - name: Mandasaru Gorge
+    type: Nature
+    desc: Deep forested gorge with rich birdlife, about an hour away.
+  - name: Doluri river
+    type: Nature
+    desc: Riverside spot with rocks and pools for picnics.
+source: https://en.wikipedia.org/wiki/Daringbadi
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Lover%27s_point%2C_Daringbadi.jpg/1280px-Lover%27s_point%2C_Daringbadi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Lover%27s_point,_Daringbadi.jpg
+  author: The original uploader was সন্দীপ সরকার at Bangla Wikipedia.
+  licence: CC BY-SA 3.0

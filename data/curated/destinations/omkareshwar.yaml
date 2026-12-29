@@ -1,0 +1,49 @@
+id: omkareshwar
+name: Omkareshwar
+state: MP
+lat: 22.24
+lng: 76.15
+cat: [ plains ]
+interests: [ pilgrimage, relax ]
+fit: { family: 5, friends: 3, couple: 3, solo: 4, kids: 3, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 7, 8, 2 ]
+highlights:
+  - months: [ 7, 8 ]
+    tag: festival
+    text: Shravan month – peak pilgrim season with long queues for darshan
+closures: []
+days: [ 1, 1 ]
+budget: 1
+stayAltitudeM: 180
+remote: 0
+airport: { code: IDR, name: Indore (Devi Ahilyabai Holkar), driveHours: 2.5 }
+railhead: { code: KNW, name: Khandwa Junction, driveHours: 1.5 }
+about: Island temple town on the Narmada with the Omkareshwar Jyotirlinga, river ghats and the giant Statue of Oneness of Adi Shankaracharya.
+note: Easy to combine with Ujjain and Mandu on a Malwa circuit. Boats may stop when the Narmada floods in the monsoon.
+places:
+  - name: Omkareshwar Jyotirlinga
+    type: Temple
+    desc: One of the twelve Jyotirlingas, on Mandhata island in the Narmada.
+  - name: Mamleshwar Temple
+    type: Temple
+    desc: Old stone temple on the south bank, also revered as part of the Jyotirlinga.
+  - name: Statue of Oneness
+    type: Heritage
+    desc: 108-ft statue of Adi Shankaracharya on a hill on Mandhata island.
+  - name: Narmada boat ride
+    type: Experience
+    desc: Short boat trip between the ghats and around the island.
+  - name: Mandhata island parikrama
+    type: Experience
+    desc: Walking circuit of the island past small temples and river views.
+  - name: Siddhanath Temple
+    type: Heritage
+    desc: Ruined temple with a frieze of carved elephants on the island's plateau.
+source: https://en.wikipedia.org/wiki/Omkareshwar_Temple
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Omkareswar_Jyotirlinga.jpg/1280px-Omkareswar_Jyotirlinga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Omkareswar_Jyotirlinga.jpg
+  author: Deveshc92
+  licence: CC BY 4.0

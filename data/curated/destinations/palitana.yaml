@@ -1,0 +1,52 @@
+id: palitana
+name: Palitana (Shatrunjaya)
+state: GJ
+lat: 21.52
+lng: 71.82
+cat: [ plains, hills ]
+interests: [ pilgrimage, heritage, trekking ]
+fit: { family: 4, friends: 3, couple: 3, solo: 4, kids: 2, seniors: 2 }
+best: [ 11, 12, 1, 2, 3 ]
+peak: [ 11, 3 ]
+highlights:
+  - months: [ 11 ]
+    tag: festival
+    text: Kartik Purnima – the hill reopens after the monsoon and thousands of pilgrims climb on the first day
+closures:
+  - months: [ 7, 8, 9, 10 ]
+    reason: The Shatrunjaya hill temples are closed to pilgrims during the monsoon (chaturmas)
+    hard: true
+days: [ 1, 1 ]
+budget: 1
+stayAltitudeM: 70
+remote: 0
+airport: { code: BHU, name: Bhavnagar, driveHours: 1.5 }
+railhead: { code: PIT, name: Palitana, driveHours: 0.25 }
+about: Shatrunjaya hill above Palitana is one of Jainism's holiest sites, crowned by more than 800 marble temples reached by about 3,500 steps.
+note: The climb takes about 2 hours – start at dawn, carry no food (none is allowed on the hill) and come down by evening; nobody stays overnight on top. Dolis (chair carriers) are available for those who cannot climb. Palitana is a vegetarian town.
+places:
+  - name: Shatrunjaya hill climb
+    type: Experience
+    desc: Stone stairway of about 3,500 steps through the temple-covered hill.
+  - name: Adinath Temple
+    type: Temple
+    desc: The main temple on the summit, dedicated to the first Tirthankara.
+  - name: Chaumukh Tonk
+    type: Temple
+    desc: Highest temple cluster, with a four-faced Tirthankara shrine.
+  - name: Angar Pir Dargah
+    type: Heritage
+    desc: Small Muslim shrine on the summit, revered by locals.
+  - name: Summit viewpoint
+    type: Viewpoint
+    desc: Views over the Shatrunjaya river and plains of Saurashtra.
+  - name: Hastagiri Jain Tirth
+    type: Temple
+    desc: Hilltop Jain temple about 25 km away, reachable by road.
+source: https://en.wikipedia.org/wiki/Palitana
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Satrunjaya_Hill_Stairway.jpg/1280px-Satrunjaya_Hill_Stairway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Satrunjaya_Hill_Stairway.jpg
+  author: Trinidade
+  licence: CC BY-SA 3.0

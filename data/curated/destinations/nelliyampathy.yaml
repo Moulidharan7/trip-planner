@@ -1,0 +1,52 @@
+id: nelliyampathy
+name: Nelliyampathy
+state: KL
+lat: 10.53
+lng: 76.69
+cat: [ hills, forest ]
+interests: [ relax, trekking, waterfalls ]
+fit: { family: 4, friends: 5, couple: 5, solo: 4, kids: 3, seniors: 3 }
+best: [ 9, 10, 11, 12, 1, 2, 3, 4, 5 ]
+peak: [ 12, 4, 5 ]
+highlights:
+  - months: [ 7, 8, 9 ]
+    tag: waterfalls
+    text: Seasonal waterfalls along the hairpin ghat road
+closures:
+  - months: [ 6, 7, 8 ]
+    reason: Ghat road can close after landslides in heavy monsoon rain
+    hard: false
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 1000
+remote: 0
+airport: { code: CJB, name: Coimbatore, driveHours: 3 }
+railhead: { code: PGT, name: Palakkad Junction, driveHours: 2 }
+about: A quiet range of tea, coffee and cardamom estates above Palakkad, with cliff viewpoints over the plains, an orange farm and dense evergreen forest.
+note: Mobile signal is patchy; stays are estate bungalows and homestays. Fuel up at Nemmara before the ghat.
+places:
+  - name: Seetharkundu Viewpoint
+    type: Viewpoint
+    desc: Cliff edge with views over the Palakkad plains and a seasonal waterfall.
+  - name: Kesavanpara Viewpoint
+    type: Viewpoint
+    desc: Rock outcrop reached by a short forest walk.
+  - name: Pothundi Dam
+    type: Dam
+    desc: Old earthen dam and garden at the foot of the ghat road.
+  - name: Government Orange and Vegetable Farm
+    type: Garden
+    desc: Hillside farm famous for its oranges and passion fruit.
+  - name: Padagiri
+    type: Adventure
+    desc: The range's highest peak, a jeep ride and trek through estates.
+  - name: Tea and coffee estates
+    type: Nature
+    desc: Plantation walks among tea, coffee and cardamom.
+source: https://en.wikipedia.org/wiki/Nelliampathi
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/The_Western_Ghats003.jpg/1280px-The_Western_Ghats003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:The_Western_Ghats003.jpg
+  author: Shagil Kannur
+  licence: CC BY-SA 4.0

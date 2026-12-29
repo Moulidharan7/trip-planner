@@ -1,0 +1,52 @@
+id: bekal
+name: Bekal
+state: KL
+lat: 12.39
+lng: 75.03
+cat: [ beach ]
+interests: [ heritage, beach, relax ]
+fit: { family: 5, friends: 4, couple: 5, solo: 4, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 12, 1, 2, 3 ]
+    tag: festival
+    text: Theyyam ritual performances in village shrines around Kasaragod
+closures:
+  - months: [ 6, 7, 8, 9 ]
+    reason: Monsoon – rough sea, swimming unsafe
+    hard: false
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 10
+remote: 0
+airport: { code: IXE, name: Mangaluru, driveHours: 1.5 }
+railhead: { code: KZE, name: Kanhangad, driveHours: 0.3 }
+about: Northern Kerala's seaside highlight – Bekal Fort, the largest fort in Kerala, juts into the sea beside palm-fringed beaches, with backwaters and Theyyam nearby.
+note: Kannur airport (CNN) is about 2 hours away as an alternative. Theyyam dates vary by shrine – ask locally.
+places:
+  - name: Bekal Fort
+    type: Fort
+    desc: Huge keyhole-shaped laterite fort on a headland over the sea.
+  - name: Bekal Beach Park
+    type: Beach
+    desc: Beach park beside the fort, good at sunset.
+  - name: Kappil Beach
+    type: Beach
+    desc: Quiet beach with a small hill viewpoint.
+  - name: Chandragiri Fort
+    type: Fort
+    desc: Small 17th-century fort where the Chandragiri river meets the sea.
+  - name: Ananthapura Lake Temple
+    type: Temple
+    desc: Vishnu temple in the middle of a lake, the original seat of Padmanabha.
+  - name: Valiyaparamba backwaters
+    type: Experience
+    desc: Houseboat or canoe trips on quiet backwaters, about an hour away.
+source: https://en.wikipedia.org/wiki/Bekal_Fort
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Bakel_Fort_Beach_Kasaragod7.jpg/1280px-Bakel_Fort_Beach_Kasaragod7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Bakel_Fort_Beach_Kasaragod7.jpg
+  author: Vinayaraj
+  licence: CC BY-SA 3.0

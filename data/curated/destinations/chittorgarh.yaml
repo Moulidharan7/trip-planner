@@ -1,0 +1,49 @@
+id: chittorgarh
+name: Chittorgarh
+state: RJ
+lat: 24.88
+lng: 74.62
+cat: [ plains ]
+interests: [ heritage ]
+fit: { family: 4, friends: 4, couple: 4, solo: 4, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights: []
+closures: []
+days: [ 1, 1 ]
+budget: 1
+stayAltitudeM: 400
+remote: 0
+airport: { code: UDR, name: Udaipur (Maharana Pratap), driveHours: 1.5 }
+railhead: { code: COR, name: Chittaurgarh Junction, driveHours: 0.25 }
+about: India's largest fort, a UNESCO-listed hill fort full of towers, palaces and stories of Rajput valour, Rani Padmini and Meera Bai.
+note: The fort covers about 700 acres – go by car or auto and allow at least half a day. Easy day trip from Udaipur.
+places:
+  - name: Chittorgarh Fort
+    type: Fort
+    desc: Vast hilltop fort with seven gates, reservoirs and ruined palaces.
+  - name: Vijay Stambha
+    type: Heritage
+    desc: Nine-storey 'Tower of Victory' covered in carvings, built by Rana Kumbha.
+  - name: Kirti Stambha
+    type: Heritage
+    desc: 12th-century Jain 'Tower of Fame' dedicated to Adinath.
+  - name: Rani Padmini's Palace
+    type: Palace
+    desc: Palace beside a lotus pool, linked to the legend of Padmini.
+  - name: Rana Kumbha Palace
+    type: Palace
+    desc: Ruins of the fort's oldest palace, with a light-and-sound show in the evening.
+  - name: Meera Temple
+    type: Temple
+    desc: Temple associated with the poet-saint Meera Bai.
+  - name: Gaumukh Reservoir
+    type: Heritage
+    desc: Spring-fed tank where water flows from a cow-mouth spout.
+source: https://en.wikipedia.org/wiki/Chittor_Fort
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Chittorgarh_fort.JPG/1280px-Chittorgarh_fort.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Chittorgarh_fort.JPG
+  author: Ssjoshi111
+  licence: CC BY-SA 3.0

@@ -1,0 +1,52 @@
+id: bikaner
+name: Bikaner
+state: RJ
+lat: 28.02
+lng: 73.31
+cat: [ desert ]
+interests: [ heritage, food ]
+fit: { family: 4, friends: 4, couple: 4, solo: 4, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 1 ]
+    tag: festival
+    text: Bikaner Camel Festival – camel parades, decorated camels and folk music, held every January
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 240
+remote: 0
+airport: { code: BKB, name: Bikaner (Nal), driveHours: 0.5 }
+railhead: { code: BKN, name: Bikaner Junction, driveHours: 0.25 }
+about: A desert city of red-sandstone forts and palaces, famous for its camels, the rat temple at Deshnoke and Bikaneri bhujia.
+note: Flights to Bikaner are limited; Jodhpur is about 4.5 hours by road. Summers are scorching (above 45°C).
+places:
+  - name: Junagarh Fort
+    type: Fort
+    desc: Never-conquered fort with ornate palace rooms, mirror work and a museum.
+  - name: Lalgarh Palace
+    type: Palace
+    desc: Early 20th-century royal palace mixing Rajput and European styles.
+  - name: Karni Mata Temple, Deshnoke
+    type: Temple
+    desc: Famous 'rat temple' where thousands of rats are revered, 30 km away.
+  - name: National Research Centre on Camel
+    type: Experience
+    desc: Camel breeding farm with camel rides and camel-milk products.
+  - name: Bhandasar Jain Temple
+    type: Temple
+    desc: 15th-century temple with bright murals and gold-leaf paintings.
+  - name: Rampuria Havelis
+    type: Heritage
+    desc: Lanes of richly carved red-sandstone merchant mansions in the old city.
+  - name: Bhujia and sweets
+    type: Food
+    desc: Try Bikaneri bhujia, kachori and rasgulla from the old-city shops.
+source: https://en.wikipedia.org/wiki/Bikaner
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/The_Laxmi_Niwas_Palace%2C_Bikaner%2C_Rajasthan.jpg/1280px-The_Laxmi_Niwas_Palace%2C_Bikaner%2C_Rajasthan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:The_Laxmi_Niwas_Palace,_Bikaner,_Rajasthan.jpg
+  author: DevUbc
+  licence: CC BY-SA 4.0

@@ -1,0 +1,49 @@
+id: bundi
+name: Bundi
+state: RJ
+lat: 25.44
+lng: 75.64
+cat: [ plains ]
+interests: [ heritage, relax ]
+fit: { family: 4, friends: 4, couple: 5, solo: 5, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 11 ]
+    tag: festival
+    text: Bundi Utsav – cultural festival around Kartik Purnima with lamps on the lakes and ghats
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 270
+remote: 0
+airport: { code: JAI, name: Jaipur, driveHours: 3.5 }
+railhead: { code: KOTA, name: Kota Junction, driveHours: 1 }
+about: A small, unhurried Rajput town of blue houses, stepwells and a hillside palace covered in murals, beloved by Rudyard Kipling.
+note: The climb to Taragarh Fort is steep and overgrown in parts, with monkeys about. Bundi has its own station, but Kota has far more trains.
+places:
+  - name: Garh Palace and Chitrashala
+    type: Palace
+    desc: Hillside palace with some of Rajasthan's finest wall paintings.
+  - name: Taragarh Fort
+    type: Fort
+    desc: 14th-century 'Star Fort' above the town with sweeping views.
+  - name: Raniji ki Baori
+    type: Heritage
+    desc: Deep, carved stepwell built by a queen in 1699.
+  - name: Sukh Mahal
+    type: Palace
+    desc: Summer palace on Jait Sagar lake where Kipling is said to have stayed.
+  - name: Chaurasi Khambon ki Chhatri
+    type: Heritage
+    desc: Cenotaph with 84 pillars on the road to Kota.
+  - name: Nawal Sagar
+    type: Lake
+    desc: Lake in the old town with a half-submerged temple and palace reflections.
+source: https://en.wikipedia.org/wiki/Taragarh_Fort,_Bundi
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Garh_Palace_and_Taragarh_Fort%2C_Bundi_2011-12-26_EK_II.jpg/1280px-Garh_Palace_and_Taragarh_Fort%2C_Bundi_2011-12-26_EK_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Garh_Palace_and_Taragarh_Fort,_Bundi_2011-12-26_EK_II.jpg
+  author: Eklavya Yadav
+  licence: CC BY-SA 3.0

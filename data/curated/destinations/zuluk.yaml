@@ -1,0 +1,52 @@
+id: zuluk
+name: Zuluk & Old Silk Route
+state: SK
+lat: 27.25
+lng: 88.78
+cat: [ hills ]
+interests: [ snow, adventure, relax ]
+fit: { family: 3, friends: 5, couple: 4, solo: 4, kids: 2, seniors: 1 }
+best: [ 3, 4, 5, 10, 11, 12 ]
+peak: [ 10, 11 ]
+highlights:
+  - { months: [ 12, 1, 2, 3 ], tag: snow, text: "Snow at Nathang Valley and Kupup on the upper Silk Route" }
+  - { months: [ 10, 11 ], tag: clear-views, text: "Clear Kanchenjunga sunrise views from Lungthung" }
+  - { months: [ 4, 5 ], tag: blooms, text: "Rhododendrons in flower along the zigzag road" }
+closures:
+  - { months: [ 6, 7, 8 ], reason: "Monsoon landslides on the Rongli–Zuluk road and clouds hide the views", hard: false }
+  - { months: [ 1, 2 ], reason: "Heavy snow can close the road above Zuluk to Nathang and Kupup for days", hard: false }
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 3000
+remote: 1
+airport: { code: IXB, name: Bagdogra, driveHours: 6 }
+railhead: { code: NJP, name: New Jalpaiguri, driveHours: 5.5 }
+about: A tiny village at about 3,000 m on the old Silk Route to Tibet, famous for its zigzag mountain road, homestays and Kanchenjunga sunrises.
+note: Nights are freezing and stays are simple homestays. Going higher to Nathang (around 4,000 m) carries a real altitude-sickness risk – not ideal for small children or seniors.
+permits: Restricted Area Permit needed, arranged through a registered Sikkim tour operator or homestay and checked at Rongli; foreign nationals are generally not allowed on this route.
+places:
+  - name: Thambi Viewpoint and the zigzag road
+    type: Viewpoint
+    desc: Lookout over the famous road with dozens of hairpin bends looping down the mountain.
+  - name: Lungthung
+    type: Viewpoint
+    desc: High ridge above Zuluk for sunrise over Kanchenjunga.
+  - name: Nathang Valley
+    type: Nature
+    desc: High-altitude valley of grassland and yaks, often snow-covered in winter.
+  - name: Kupup (Elephant) Lake
+    type: Lake
+    desc: Small lake shaped like an elephant near the Jelep La border pass.
+  - name: Old Baba Mandir
+    type: Temple
+    desc: Shrine to the soldier Baba Harbhajan Singh, revered by the army.
+  - name: Lampokhari (Aritar) Lake
+    type: Lake
+    desc: Forest-ringed boating lake at Aritar on the way up from Rongli.
+source: https://en.wikipedia.org/wiki/Dzuluk
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Zuluk_at_dawn.jpg/1280px-Zuluk_at_dawn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Zuluk_at_dawn.jpg
+  author: Tsen2006
+  licence: CC BY-SA 4.0

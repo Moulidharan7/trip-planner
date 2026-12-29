@@ -1,0 +1,51 @@
+id: guwahati
+name: Guwahati
+state: AS
+lat: 26.14
+lng: 91.74
+cat: [ plains ]
+interests: [ pilgrimage, heritage, food, wildlife ]
+fit: { family: 4, friends: 4, couple: 4, solo: 4, kids: 3, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 6, 12 ]
+highlights:
+  - { months: [ 6 ], tag: festival, text: "Ambubachi Mela draws huge crowds to Kamakhya Temple" }
+  - { months: [ 4 ], tag: festival, text: "Rongali (Bohag) Bihu, Assam's spring new-year festival" }
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 55
+remote: 0
+airport: { code: GAU, name: Guwahati, driveHours: 0.75 }
+railhead: { code: GHY, name: Guwahati, driveHours: 0.25 }
+about: The gateway to the North-East on the Brahmaputra, home to the Kamakhya shrine, river-island temples and rhinos an hour away at Pobitora.
+note: Easy to combine with Shillong (3 h) or Kaziranga (5 h). Expect long queues at Kamakhya – special darshan tickets are available.
+places:
+  - name: Kamakhya Temple
+    type: Temple
+    desc: Major Shakti Peetha on Nilachal Hill, one of the holiest shrines in Assam.
+  - name: Umananda Island
+    type: Island
+    desc: Tiny river island with a Shiva temple, reached by a short ferry ride.
+  - name: Brahmaputra sunset cruise
+    type: Experience
+    desc: Evening river cruise along the Guwahati waterfront.
+  - name: Pobitora Wildlife Sanctuary
+    type: Wildlife
+    desc: Small sanctuary an hour away with one of the densest one-horned rhino populations.
+  - name: Assam State Museum
+    type: Museum
+    desc: Sculpture, manuscripts and tribal life galleries in the city centre.
+  - name: Srimanta Sankardev Kalakshetra
+    type: Culture
+    desc: Cultural complex showcasing Assamese art, theatre and heritage.
+  - name: Basistha Ashram
+    type: Temple
+    desc: Shiva temple by forest streams on the city's southern edge.
+source: https://en.wikipedia.org/wiki/Guwahati
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Kamakhya_Temple_-_DEV_8829.jpg/1280px-Kamakhya_Temple_-_DEV_8829.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Kamakhya_Temple_-_DEV_8829.jpg
+  author: Devkmaravi
+  licence: CC BY-SA 4.0

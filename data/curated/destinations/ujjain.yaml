@@ -1,0 +1,55 @@
+id: ujjain
+name: Ujjain
+state: MP
+lat: 23.18
+lng: 75.78
+cat: [ plains ]
+interests: [ pilgrimage, heritage, food ]
+fit: { family: 5, friends: 3, couple: 3, solo: 4, kids: 3, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 7, 8, 2 ]
+highlights:
+  - months: [ 7, 8 ]
+    tag: festival
+    text: Shravan month – Mondays bring Mahakal's royal procession (sawari) through the city and huge crowds
+  - months: [ 2, 3 ]
+    tag: festival
+    text: Maha Shivratri – the Mahakaleshwar temple stays open through the night
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 490
+remote: 0
+airport: { code: IDR, name: Indore (Devi Ahilyabai Holkar), driveHours: 1.5 }
+railhead: { code: UJN, name: Ujjain Junction, driveHours: 0.25 }
+about: An ancient temple city on the Shipra river, home to the Mahakaleshwar Jyotirlinga and one of the four Kumbh Mela sites.
+note: The dawn Bhasma Aarti must be booked online in advance and has a dress code. Crowds are heavy on Mondays, in Shravan and on festivals.
+places:
+  - name: Mahakaleshwar Jyotirlinga
+    type: Temple
+    desc: One of the twelve Jyotirlingas, famous for the pre-dawn Bhasma Aarti.
+  - name: Shri Mahakal Lok
+    type: Culture
+    desc: Large new temple corridor with sculptures and murals telling Shiva's stories.
+  - name: Ram Ghat
+    type: Experience
+    desc: Main bathing ghat on the Shipra, with an evening aarti.
+  - name: Kal Bhairav Temple
+    type: Temple
+    desc: Old temple where liquor is offered to the deity.
+  - name: Harsiddhi Temple
+    type: Temple
+    desc: Shakti temple with two tall lamp towers lit on festival evenings.
+  - name: Vedh Shala (Jantar Mantar)
+    type: Museum
+    desc: 18th-century astronomical observatory built by Jai Singh II.
+  - name: Sandipani Ashram
+    type: Temple
+    desc: Ashram where Krishna is said to have studied as a boy.
+source: https://en.wikipedia.org/wiki/Ujjain
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Mahakaleshwar_Temple%2C_Ujjain.jpg/1280px-Mahakaleshwar_Temple%2C_Ujjain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Mahakaleshwar_Temple,_Ujjain.jpg
+  author: Ashverse
+  licence: CC BY-SA 4.0

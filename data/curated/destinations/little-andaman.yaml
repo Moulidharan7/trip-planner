@@ -1,0 +1,48 @@
+id: little-andaman
+name: Little Andaman
+state: AN
+lat: 10.59
+lng: 92.55
+cat: [ beach, forest ]
+interests: [ beach, waterfalls, adventure, relax ]
+fit: { family: 3, friends: 5, couple: 4, solo: 5, kids: 2, seniors: 2 }
+best: [ 11, 12, 1, 2, 3, 4 ]
+peak: [ 12, 1 ]
+highlights:
+  - { months: [ 3, 4, 5 ], tag: beach-season, text: "Surf season at Butler Bay" }
+closures:
+  - { months: [ 6, 7, 8, 9 ], reason: "Monsoon – ferries from Sri Vijaya Puram are often cancelled in rough seas", hard: false }
+days: [ 2, 4 ]
+budget: 1
+stayAltitudeM: 10
+remote: 2.5
+airport: { code: IXZ, name: Sri Vijaya Puram (Port Blair), driveHours: 7 }
+about: A far-flung, little-visited island south of Sri Vijaya Puram with surf beaches, jungle waterfalls and red oil-palm plantations around Hut Bay.
+note: Reached only by a 6–8 hour government ferry (hours above are the sea crossing). Stays are few and basic, and ATMs and mobile data are unreliable.
+permits: Indian visitors need no permit for the Hut Bay side; the Onge Tribal Reserve covering much of the island is strictly off-limits.
+places:
+  - name: Butler Bay Beach
+    type: Beach
+    desc: Long curving beach known as India's best surfing spot.
+  - name: White Surf Waterfall
+    type: Waterfall
+    desc: Jungle waterfall a short walk from the road.
+  - name: Whisper Wave Waterfall
+    type: Waterfall
+    desc: Forest waterfall reached by a longer jungle trek.
+  - name: Netaji Nagar Beach
+    type: Beach
+    desc: Wide, empty beach with coconut palms.
+  - name: Hut Bay Lighthouse
+    type: Viewpoint
+    desc: Lighthouse with views over the island's coast and forest.
+  - name: Red oil palm plantation
+    type: Nature
+    desc: Vast plantation of oil palms on the island's interior.
+source: https://en.wikipedia.org/wiki/Little_Andaman
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Little_Andamans_%2810902%29.jpg/1280px-Little_Andamans_%2810902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Little_Andamans_(10902).jpg
+  author: PJeganathan
+  licence: CC BY-SA 3.0

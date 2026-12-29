@@ -1,0 +1,47 @@
+id: sivasagar
+name: Sivasagar
+state: AS
+lat: 26.98
+lng: 94.64
+cat: [ plains ]
+interests: [ heritage, relax ]
+fit: { family: 4, friends: 3, couple: 4, solo: 4, kids: 3, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - { months: [ 4 ], tag: festival, text: "Rongali Bihu celebrations around the old Ahom capital" }
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 90
+remote: 0.5
+airport: { code: JRH, name: Jorhat, driveHours: 1.5 }
+railhead: { code: SLGR, name: Simaluguri, driveHours: 0.5 }
+about: The old capital of the Ahom kings, who ruled Assam for 600 years – royal palaces, an amphitheatre, giant temple tanks and the UNESCO-listed Charaideo burial mounds.
+note: Pairs well with Majuli and Jorhat's tea estates. Most monuments are spread out – hire an auto or cab for the day.
+places:
+  - name: Rang Ghar
+    type: Heritage
+    desc: Two-storey royal pavilion from where Ahom kings watched buffalo fights and games.
+  - name: Talatal Ghar
+    type: Palace
+    desc: Large brick palace of the Ahoms with multiple storeys and old passages.
+  - name: Kareng Ghar, Garhgaon
+    type: Palace
+    desc: Seven-storey Ahom palace in the earlier capital of Garhgaon.
+  - name: Sivadol and Borpukhuri
+    type: Temple
+    desc: Tall Shiva temple standing beside the great Sivasagar tank in the town centre.
+  - name: Charaideo Maidams
+    type: Heritage
+    desc: UNESCO-listed mound burials of the Ahom royal family, about 30 km away.
+  - name: Joysagar tank and Joydol
+    type: Heritage
+    desc: One of India's largest man-made tanks, with Vishnu temples on its bank.
+source: https://en.wikipedia.org/wiki/Sivasagar
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ranghar_-_Assam.jpg/1280px-Ranghar_-_Assam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Ranghar_-_Assam.jpg
+  author: anas shaikh
+  licence: CC BY 2.0

@@ -1,0 +1,50 @@
+id: chakrata
+name: Chakrata
+state: UK
+lat: 30.70
+lng: 77.87
+cat: [ hills ]
+interests: [ relax, trekking, waterfalls, snow ]
+fit: { family: 4, friends: 5, couple: 4, solo: 4, kids: 3, seniors: 3 }
+best: [ 3, 4, 5, 6, 9, 10, 11 ]
+peak: [ 5, 6 ]
+highlights:
+  - { months: [ 12, 1, 2 ], tag: snow, text: "Occasional snowfall in town and at Deoban" }
+  - { months: [ 7, 8, 9 ], tag: waterfalls, text: "Tiger Falls at full flow after the rains" }
+closures:
+  - { months: [ 7, 8 ], reason: "Heavy monsoon rain and landslides on the Kalsi road", hard: false }
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 2100
+remote: 0
+airport: { code: DED, name: Dehradun (Jolly Grant), driveHours: 3.5 }
+railhead: { code: DDN, name: Dehradun, driveHours: 3 }
+about: A quiet army cantonment town in deodar forest above Dehradun, with forest walks, caves and a tall waterfall.
+note: Chakrata is a cantonment – foreign nationals need prior permission, and photography near army areas is restricted.
+permits: Indian nationals need no permit; foreign nationals need prior permission to visit the cantonment area.
+places:
+  - name: Tiger Falls
+    type: Waterfall
+    desc: One of the tallest single-drop waterfalls in the region, reached by a short walk.
+  - name: Deoban
+    type: Viewpoint
+    desc: Deodar forest ridge with views of the Garhwal Himalaya and good birdwatching.
+  - name: Budher Caves and Moila Top
+    type: Cave
+    desc: Limestone caves and a meadow on a forest trek near Lokhandi.
+  - name: Kanasar
+    type: Nature
+    desc: Old deodar forest with a forest rest house and campsites.
+  - name: Lakhamandal Temple
+    type: Temple
+    desc: Ancient Shiva temple on the Yamuna with many old carved stones.
+  - name: Chilmiri Neck
+    type: Viewpoint
+    desc: Open ridge near town popular for sunsets.
+source: https://en.wikipedia.org/wiki/Chakrata
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Chakrata_small.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Chakrata_small.JPG
+  author: '"Nipun Sohanlal"'
+  licence: CC BY-SA 3.0

@@ -1,0 +1,49 @@
+id: karwar
+name: Karwar
+state: KA
+lat: 14.81
+lng: 74.13
+cat: [ beach ]
+interests: [ beach, relax, heritage ]
+fit: { family: 4, friends: 4, couple: 5, solo: 4, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights: []
+closures:
+  - months: [ 6, 7, 8, 9 ]
+    reason: Monsoon – rough sea, island boat trips suspended
+    hard: false
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 10
+remote: 0
+airport: { code: GOI, name: Goa (Dabolim), driveHours: 2 }
+railhead: { code: KAWR, name: Karwar, driveHours: 0.3 }
+about: A quiet port town where the Kali river meets the Arabian Sea, with uncrowded beaches, small islands and a warship museum – the peaceful neighbour of Goa.
+note: Parts of the coast belong to the Indian Navy (INS Kadamba) and are off-limits.
+places:
+  - name: Rabindranath Tagore Beach
+    type: Beach
+    desc: Town beach with a promenade, named after the poet who stayed here.
+  - name: INS Chapal Warship Museum
+    type: Museum
+    desc: Decommissioned missile boat turned into a museum on the beachfront.
+  - name: Devbagh Beach
+    type: Beach
+    desc: Casuarina-lined beach and island resort across the Kali estuary.
+  - name: Kurumgad Island
+    type: Island
+    desc: Turtle-shaped island reached by boat, with a small temple and snorkelling.
+  - name: Sadashivgad Fort
+    type: Fort
+    desc: Hill fort above the Kali bridge with views over the river mouth.
+  - name: Kali River boat ride
+    type: Experience
+    desc: Sunset boat trips on the estuary past fishing villages and mangroves.
+source: https://en.wikipedia.org/wiki/Karwar
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Karwar_Evening.jpg/1280px-Karwar_Evening.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Karwar_Evening.jpg
+  author: Adityanaik (en.wikipedia)
+  licence: CC BY-SA 2.5

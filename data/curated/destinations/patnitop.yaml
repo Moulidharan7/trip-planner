@@ -1,0 +1,48 @@
+id: patnitop
+name: Patnitop
+state: JK
+lat: 33.08
+lng: 75.33
+cat: [ hills ]
+interests: [ snow, relax, adventure ]
+fit: { family: 5, friends: 4, couple: 4, solo: 3, kids: 4, seniors: 4 }
+best: [ 3, 4, 5, 6, 9, 10, 11, 12, 1, 2 ]
+peak: [ 5, 6, 12, 1 ]
+highlights:
+  - { months: [ 12, 1, 2 ], tag: snow, text: "Snowfall on the meadows – easy snow trip from Jammu" }
+closures:
+  - { months: [ 7, 8 ], reason: "Monsoon rain and landslides on the old highway", hard: false }
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 2020
+remote: 0
+airport: { code: IXJ, name: Jammu, driveHours: 3 }
+railhead: { code: UHP, name: Udhampur, driveHours: 1.5 }
+about: A pine-forested hilltop resort on the old Jammu–Srinagar road with meadows, short walks and winter snow.
+note: The Chenani–Nashri tunnel on NH44 bypasses Patnitop – take the old road via Kud to reach the resort.
+places:
+  - name: Nathatop
+    type: Viewpoint
+    desc: High meadow above Patnitop with views of the Pir Panjal and winter snow play.
+  - name: Sanasar Lake
+    type: Lake
+    desc: Meadow and small lake about 20 km away, known for paragliding.
+  - name: Nag Temple
+    type: Temple
+    desc: Old wooden temple to the serpent deity in the forest near the resort.
+  - name: Kud
+    type: Food
+    desc: Roadside town famous for its patisa sweets.
+  - name: Patnitop meadows
+    type: Nature
+    desc: Open grassy slopes in deodar forest for walks, picnics and pony rides.
+  - name: Shiv Garh
+    type: Viewpoint
+    desc: Highest point of the area with a small shrine and wide views.
+source: https://en.wikipedia.org/wiki/Patnitop
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Paragliding_at_Sanasar.jpg/1280px-Paragliding_at_Sanasar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Paragliding_at_Sanasar.jpg
+  author: Extremehimalayan at English Wikipedia
+  licence: Public domain

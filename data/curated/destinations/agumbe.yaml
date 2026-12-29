@@ -1,0 +1,58 @@
+id: agumbe
+name: Agumbe
+state: KA
+lat: 13.50
+lng: 75.09
+cat: [ hills, forest ]
+interests: [ waterfalls, trekking, wildlife, relax ]
+fit: { family: 3, friends: 5, couple: 4, solo: 5, kids: 2, seniors: 2 }
+best: [ 8, 9, 10, 11, 12, 1, 2 ]
+peak: [ 10, 12 ]
+highlights:
+  - months: [ 7, 8, 9 ]
+    tag: monsoon
+    text: Among the wettest places in South India – mist, rain and swollen waterfalls
+  - months: [ 8, 9, 10 ]
+    tag: waterfalls
+    text: Barkana, Kunchikal and Jogigundi falls at their fullest after the rains
+closures:
+  - months: [ 6, 7 ]
+    reason: Heaviest monsoon – forest treks may be shut and leeches are everywhere
+    hard: false
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 650
+remote: 0
+airport: { code: IXE, name: Mangaluru, driveHours: 2.5 }
+railhead: { code: UD, name: Udupi, driveHours: 1.5 }
+about: A tiny rainforest village in the Western Ghats, called the Cherrapunji of the South – known for king cobras, waterfalls and its sunset view over the Arabian Sea plains.
+note: Agumbe Ghat has many hairpin bends. Stays are simple homestays; carry leech socks in the rains.
+places:
+  - name: Agumbe Sunset Point
+    type: Viewpoint
+    desc: Cliff-edge viewpoint where the sun sets over the coastal plain on a clear day.
+  - name: Barkana Falls
+    type: Waterfall
+    desc: One of India's tallest waterfalls, seen from a viewpoint after a forest walk.
+  - name: Jogigundi Falls
+    type: Waterfall
+    desc: Small waterfall falling into a pool, a short walk from the road.
+  - name: Onake Abbi Falls
+    type: Waterfall
+    desc: Forest trek to a waterfall shaped like a pestle.
+  - name: Agumbe Rainforest Research Station
+    type: Wildlife
+    desc: Field station famous for king cobra research; nature walks on request.
+  - name: Doddamane house
+    type: Culture
+    desc: Old Malnad house where the TV series Malgudi Days was filmed.
+  - name: Kundadri hill
+    type: Temple
+    desc: Rocky hill with a Jain temple and wide Western Ghats views, about 20 km away.
+source: https://en.wikipedia.org/wiki/Agumbe
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Agumbe_View_point.jpg/1280px-Agumbe_View_point.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Agumbe_View_point.jpg
+  author: Shashidhara halady
+  licence: CC BY-SA 4.0

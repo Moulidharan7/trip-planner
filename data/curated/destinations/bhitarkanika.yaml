@@ -1,0 +1,49 @@
+id: bhitarkanika
+name: Bhitarkanika National Park
+state: OR
+lat: 20.72
+lng: 86.88
+cat: [ forest, backwaters ]
+interests: [ wildlife, relax ]
+fit: { family: 4, friends: 4, couple: 4, solo: 4, kids: 4, seniors: 3 }
+best: [ 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - { months: [ 11, 12, 1, 2 ], tag: wildlife, text: "Migratory birds in the mangroves and saltwater crocodiles basking on the mudbanks" }
+closures:
+  - { months: [ 5, 6, 7 ], reason: "Park closed for the saltwater crocodile breeding season (1 May – 31 July)", hard: true }
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 5
+remote: 0.5
+airport: { code: BBI, name: Bhubaneswar, driveHours: 4 }
+railhead: { code: BHC, name: Bhadrak, driveHours: 2 }
+about: A maze of mangrove creeks on the Odisha coast with one of India's largest populations of saltwater crocodiles, explored by boat.
+note: Boat safaris start from Chandbali, Khola or Gupti jetties. Carry insect repellent; stays are simple forest lodges and eco-resorts.
+permits: Entry and boat permits issued by the forest department at Chandbali, Khola or Gupti.
+places:
+  - name: Mangrove boat safari
+    type: Experience
+    desc: Boat ride through narrow mangrove creeks looking for crocodiles, monitor lizards and kingfishers.
+  - name: Dangmal
+    type: Wildlife
+    desc: Island forest camp with a crocodile breeding and research centre.
+  - name: Bagagahana heronry
+    type: Wildlife
+    desc: Large nesting colony of herons, egrets and storks.
+  - name: Habalikhati beach
+    type: Beach
+    desc: Remote beach at the park's sea edge with a nature camp.
+  - name: Bhitarkanika forest trail
+    type: Nature
+    desc: Short walkway and watchtower through dense mangrove forest.
+  - name: Gahirmatha coast
+    type: Wildlife
+    desc: Marine sanctuary nearby, one of the world's largest olive ridley turtle nesting beaches (largely off-limits).
+source: https://en.wikipedia.org/wiki/Bhitarkanika_National_Park
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Sunrise_at_Bhitarakanika.jpg/1280px-Sunrise_at_Bhitarakanika.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Sunrise_at_Bhitarakanika.jpg
+  author: Puru150
+  licence: CC BY-SA 4.0
