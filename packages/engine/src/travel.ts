@@ -148,6 +148,11 @@ const extraDays = (dest: Destination) => (dest.remote >= 1 ? dest.remote : 0);
 /** Round to the nearest half hour (min 0.5) – honest precision for an approximation. */
 const half = (h: number) => Math.max(0.5, Math.round(h * 2) / 2);
 
+/**
+ * Straight-line km covered per hour of the railhead → destination drive (winding roads at ~35–40 km/h on
+ * ~1.4× the straight distance). Kolkata → Darjeeling: train to NJP ≈ 10 h + 3 h drive, not 12 h + 3 h.
+ */
+const RAILHEAD_KM_PER_HOUR = 25;
 /** Overnight windows (hours) – night bus / night train. */
 const ROAD_NIGHT: [number, number] = [6.5, 12.5];
 const TRAIN_NIGHT: [number, number] = [6.5, 14.5];
@@ -183,10 +188,12 @@ export function estimateTravel(
 
   if (mode === "train") {
     if (!dest.railhead || straight <= 150 || ISLANDS.has(dest.state)) return undefined;
-    const trainPart = (overland * 1.2) / 55 + 1; // express trains ~55 km/h on ~1.2× straight distance, +1 h station overhead
     const transfer = dest.railhead.driveHours;
+    // the train only goes as far as the railhead: drop the transfer's straight-line share (never more than half)
+    const railKm = Math.max(overland / 2, overland - transfer * RAILHEAD_KM_PER_HOUR);
+    const trainPart = (railKm * 1.2) / 55 + 1; // express trains ~55 km/h on ~1.2× straight distance, +1 h station overhead
     const hours = half(trainPart + transfer);
-    const km = Math.round(overland * 1.2 + transfer * 40);
+    const km = Math.round(railKm * 1.2 + transfer * 40);
     const overnight = overnightOK && inRange(trainPart, TRAIN_NIGHT);
     let dayCost: number;
     if (overnight) dayCost = overnightDayCost(transfer);

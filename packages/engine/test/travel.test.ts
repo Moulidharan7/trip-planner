@@ -82,11 +82,18 @@ describe("estimateTravel", () => {
     expect(tawang.dayCost).toBeGreaterThanOrEqual(1 + 1);
   });
 
-  it("train hours follow (km × 1.2)/55 + 1 h + railhead drive", () => {
+  it("train hours follow (rail km × 1.2)/55 + 1 h + railhead drive; the train stops ~25 km per drive hour short", () => {
     const d = dest({ lat: 17.0, lng: 75.8, railhead: { code: "X", name: "X Jn", driveHours: 2 } });
-    const straight = haversineKm(blr, d);
+    const railKm = haversineKm(blr, d) - 2 * 25;
     const e = estimateTravel(blr, d, "train")!;
-    expect(Math.abs(e.hours - ((straight * 1.2) / 55 + 1 + 2))).toBeLessThanOrEqual(0.25);
+    expect(Math.abs(e.hours - ((railKm * 1.2) / 55 + 1 + 2))).toBeLessThanOrEqual(0.25);
+  });
+
+  it("Kolkata → Darjeeling by train ≈ 10 h to NJP + 3 h drive (overnight)", () => {
+    const t = estimateTravel(city("kolkata"), place("darjeeling"), "train")!;
+    expect(t.overnight).toBe(true);
+    expect(t.hours).toBeGreaterThanOrEqual(12);
+    expect(t.hours).toBeLessThanOrEqual(14);
   });
 
   it("flight needs an airport, > 600 km and a different airport", () => {
