@@ -7,15 +7,11 @@ import type {
   City,
   DataBundle,
   Destination,
-  Holiday,
   ItineraryDay,
-  LongWeekend,
   Query,
   Result,
   TravelEstimate,
   TravelMode,
-  WeeklyOff,
-  StateCode,
 } from "@kc/schema";
 
 export interface Point {
@@ -90,27 +86,7 @@ export function buildItinerary(
   }));
 }
 
-export interface LongWeekendOptions {
-  /** Only windows starting on/after this date (YYYY-MM-DD). */
-  from?: string;
-  to?: string;
-  state?: StateCode;
-  weeklyOff: WeeklyOff;
-  /** Max leave days to bridge (0 = only natural long weekends). */
-  maxLeaves: number;
-  /** Treat central restricted holidays as days off. */
-  includeRestricted?: boolean;
-  /** Minimum consecutive days off to count as a window (default 3). */
-  minDays?: number;
-}
-
-/** Find long weekends and "take N leaves, get M days" bridges. */
-export function findLongWeekends(holidays: Holiday[], opts: LongWeekendOptions): LongWeekend[] {
-  // NAIVE STUB – engine worker replaces.
-  void holidays;
-  void opts;
-  return [];
-}
+export { findLongWeekends, type LongWeekendOptions } from "./longweekends.ts";
 
 /** Parse free text like "5 days family hills from Chennai in Jan" (English + common Hinglish/Tanglish words). */
 export function parseQuery(text: string, cities: City[]): Partial<Query> {
