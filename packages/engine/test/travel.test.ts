@@ -74,15 +74,18 @@ describe("estimateTravel", () => {
     expect(estimateTravel(city("delhi"), place("ladakh"), "train")).toBeUndefined(); // no railhead
     const t = estimateTravel(city("kolkata"), place("darjeeling"), "train")!;
     expect(t.overnight).toBe(true);
-    // overnight 0.25 + remote 0.5
-    expect(t.dayCost).toBe(0.75);
+    // overnight 0.25; remote 0.5 is NOT added – the railhead drive already covers the transfer
+    expect(t.dayCost).toBe(0.25);
+    // remote ≥ 1 (permits/acclimatisation) still counts: Spiti by train via Chandigarh is not offered, Tawang by flight is
+    const tawang = estimateTravel(city("kolkata"), place("tawang"), "flight")!;
+    expect(tawang.dayCost).toBeGreaterThanOrEqual(1 + 1);
   });
 
-  it("train hours follow (km × 1.25)/50 + 1 h + railhead drive", () => {
+  it("train hours follow (km × 1.2)/55 + 1 h + railhead drive", () => {
     const d = dest({ lat: 17.0, lng: 75.8, railhead: { code: "X", name: "X Jn", driveHours: 2 } });
     const straight = haversineKm(blr, d);
     const e = estimateTravel(blr, d, "train")!;
-    expect(Math.abs(e.hours - ((straight * 1.25) / 50 + 1 + 2))).toBeLessThanOrEqual(0.25);
+    expect(Math.abs(e.hours - ((straight * 1.2) / 55 + 1 + 2))).toBeLessThanOrEqual(0.25);
   });
 
   it("flight needs an airport, > 600 km and a different airport", () => {

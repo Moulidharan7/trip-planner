@@ -80,6 +80,12 @@ function overnightDayCost(transferHours: number): number {
   return transferHours <= 3 ? 0.25 : dayCostForHours(transferHours);
 }
 
+/**
+ * Extra one-way days for public transport. Hub drive hours already cover the transfer, so only
+ * `remote` ≥ 1 counts (permits, acclimatisation, multi-day transfers – Ladakh, Spiti, Tawang…).
+ */
+const extraDays = (dest: Destination) => (dest.remote >= 1 ? dest.remote : 0);
+
 /** Round to the nearest half hour (min 0.5) – honest precision for an approximation. */
 const half = (h: number) => Math.max(0.5, Math.round(h * 2) / 2);
 
@@ -117,16 +123,16 @@ export function estimateTravel(
 
   if (mode === "train") {
     if (!dest.railhead || straight <= 150 || ISLANDS.has(dest.state)) return undefined;
-    const trainPart = (overland * 1.25) / 50 + 1; // incl. ~1 h station overhead
+    const trainPart = (overland * 1.2) / 55 + 1; // express trains ~55 km/h on ~1.2× straight distance, +1 h station overhead
     const transfer = dest.railhead.driveHours;
     const hours = half(trainPart + transfer);
-    const km = Math.round(overland * 1.25 + transfer * 40);
+    const km = Math.round(overland * 1.2 + transfer * 40);
     const overnight = overnightOK && inRange(trainPart, TRAIN_NIGHT);
     let dayCost: number;
     if (overnight) dayCost = overnightDayCost(transfer);
     else if (overnightOK && trainPart > TRAIN_NIGHT[1]) dayCost = Math.max(0.5, dayCostForHours(hours - 10)); // one night on board
     else dayCost = dayCostForHours(hours);
-    return { mode, km, hours, overnight, dayCost: dayCost + dest.remote };
+    return { mode, km, hours, overnight, dayCost: dayCost + extraDays(dest) };
   }
 
   // flight
@@ -134,7 +140,7 @@ export function estimateTravel(
   if (from.airport && from.airport === dest.airport.code) return undefined;
   const hours = half(2.5 + straight / 700 + dest.airport.driveHours);
   const km = Math.round(straight + dest.airport.driveHours * 40);
-  return { mode, km, hours, overnight: false, dayCost: dayCostForHours(hours) + dest.remote };
+  return { mode, km, hours, overnight: false, dayCost: dayCostForHours(hours) + extraDays(dest) };
 }
 
 /** All allowed travel options, best first (lowest dayCost, then fewest hours). */

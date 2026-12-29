@@ -8,13 +8,13 @@ import { estimateTravel, travelOptions, type Origin } from "./travel.ts";
 /** Score weights (sum 100; hidden-gems mode doubles crowd, then the score is normalised). */
 export const WEIGHTS = {
   group: 20,
-  season: 20,
-  travel: 15,
+  season: 18,
+  travel: 22,
   daysFit: 10,
-  utilisation: 10,
+  utilisation: 8,
   crowd: 10,
   interest: 10,
-  multiLandscape: 5,
+  multiLandscape: 2,
 } as const;
 
 /** Interests whose quality depends on the month, and the highlight tags that mark the right months. */
@@ -29,6 +29,13 @@ const SEASONAL_INTERESTS: Partial<Record<Interest, HighlightTag[]>> = {
 const LW_CROWD_HOURS = 8;
 /** Flights cost more and add airport hassle – a small travel-efficiency penalty keeps nearby drives ahead. */
 const FLIGHT_PENALTY = 0.2;
+/**
+ * Hours on the road/rail still tire people even when an overnight leg saves daytime.
+ * Penalty per one-way hour, scaled up for short trips (a 12 h overnight bus is fine for a week,
+ * not for a weekend): 2-day trip → 12 h costs ~0.48, 2 h costs ~0.08; 7-day trip → 12 h ≈ 0.18.
+ */
+const HOUR_BURDEN = 0.027;
+const hoursBurden = (hours: number, days: number) => HOUR_BURDEN * hours * Math.min(1.5, 3 / Math.max(2, days));
 const MAX_REASONS = 5;
 
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
@@ -112,7 +119,13 @@ export function scoreDestination(q: Query, d: Destination, ctx: Ctx): Result {
   season = clamp01(season);
 
   /* ---- travel efficiency, days fit, utilisation ---- */
-  const travelEff = clamp01(1 - (2 * travel.dayCost) / Math.max(1, q.days) - (travel.mode === "flight" ? FLIGHT_PENALTY : 0));
+  const travelEff = clamp01(
+    1 -
+      (2 * travel.dayCost) / Math.max(1, q.days) -
+      // sleeping on a night train is far less tiring than the same hours on a bus
+      hoursBurden(travel.overnight && travel.mode === "train" ? travel.hours / 2 : travel.hours, q.days) -
+      (travel.mode === "flight" ? FLIGHT_PENALTY : 0),
+  );
   const daysFit =
     daysThere < minDays ? 0 : daysThere >= idealDays || idealDays === minDays ? 1 : 0.5 + (0.5 * (daysThere - minDays)) / (idealDays - minDays);
   const utilisation = daysThere <= idealDays + 1 ? 1 : clamp01((idealDays + 1) / daysThere);

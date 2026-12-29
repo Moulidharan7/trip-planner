@@ -63,4 +63,19 @@ describe("golden queries", () => {
       expect(plan.some((day) => day.items.some((i) => i.kind === "place"))).toBe(true);
     }
   });
+
+  it("weekend trips stay close: top 3 for a 2-day trip from every launch metro are ≤ 7 h away", () => {
+    for (const c of ["bengaluru", "chennai", "hyderabad", "mumbai", "pune", "delhi", "kolkata", "ahmedabad"]) {
+      const res = rank(q(c, { days: 2, group: "family", month: 2 }), data).slice(0, 3);
+      for (const r of res) expect(r.travel.hours, `${c} → ${r.id}`).toBeLessThanOrEqual(7);
+    }
+  });
+
+  it("Chennai · 2 days · Mar → Mahabalipuram in top 3", () => {
+    expect(top(q("chennai", { days: 2, group: "family", month: 3 }), 3)).toContain("mahabalipuram");
+  });
+
+  it("Kolkata · 5 days · Oct → Darjeeling in top 3 (overnight train)", () => {
+    expect(top(q("kolkata", { days: 5, group: "family", month: 10 }), 3)).toContain("darjeeling");
+  });
 });
