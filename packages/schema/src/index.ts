@@ -176,6 +176,18 @@ export const Destination = z.object({
   photo: Photo.optional(),
   /** false = drafted, not yet checked by a human. */
   verified: z.boolean().default(false),
+  /** Date (YYYY-MM-DD) a person last checked the facts against the sources; set together with verified: true. */
+  checkedOn: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+  /**
+   * Translations of the curated text. `placeDesc[i]` translates `places[i].desc` (place names stay as-is).
+   * Missing fields fall back to English.
+   */
+  tr: z
+    .object({
+      hi: z.object({ about: z.string().optional(), note: z.string().optional(), placeDesc: z.array(z.string()).optional() }).optional(),
+      ta: z.object({ about: z.string().optional(), note: z.string().optional(), placeDesc: z.array(z.string()).optional() }).optional(),
+    })
+    .optional(),
 });
 export type Destination = z.infer<typeof Destination>;
 export type DestinationInput = z.input<typeof Destination>;
@@ -219,11 +231,39 @@ export type HolidayFile = z.infer<typeof HolidayFile>;
 /* ------------------------- generated bundle ------------------------ */
 
 /** Shape of data/generated/*.json consumed by engine + web. */
+/* ----------------------------- festival ---------------------------- */
+
+export const Festival = z.object({
+  id: Slug,
+  name: z.string(),
+  /** First and last day (YYYY-MM-DD); same date for one-day events. */
+  start: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  end: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  /** Destination ids where it is best experienced (must exist). */
+  destinations: z.array(Slug).min(1),
+  state: StateCode.optional(),
+  desc: z.string(),
+  /** true when the date is announced/fixed; false = estimated from the lunar calendar or last year. */
+  confirmed: z.boolean().default(false),
+  source: Url,
+  tr: z.object({ hi: z.object({ name: z.string().optional(), desc: z.string().optional() }).optional(), ta: z.object({ name: z.string().optional(), desc: z.string().optional() }).optional() }).optional(),
+});
+export type Festival = z.infer<typeof Festival>;
+export const FestivalFile = z.object({ year: z.number().int(), festivals: z.array(Festival) });
+
+/**
+ * Precomputed road distances (OSM routing at build time): roads[cityId][destinationId] = [km, hours].
+ * Engine falls back to the straight-line estimate when a pair is missing.
+ */
+export type RoadTable = Record<string, Record<string, [number, number]>>;
+
 export interface DataBundle {
   version: string;
   destinations: Destination[];
   cities: City[];
   holidays: Holiday[];
+  festivals?: Festival[];
+  roads?: RoadTable;
 }
 
 /* -------------------- engine contract (types only) ------------------ */
