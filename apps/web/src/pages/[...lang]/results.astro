@@ -1,0 +1,16 @@
+---
+// Results shell: the island reads the query from the URL and ranks client-side (static site, no server).
+import Base from "../../layouts/Base.astro";
+import Results from "../../islands/results/Results";
+import { langFromParam, langPaths, t } from "../../i18n";
+import { pickStrings } from "../../components/ui/strings";
+export const getStaticPaths = langPaths;
+const lang = langFromParam(Astro.params.lang);
+const strings = pickStrings(lang, ["results", "finder", "engine", "common"]);
+---
+<Base lang={lang} path="/results" title={t(lang, "results.title")} description={t(lang, "results.metaDescription")}>
+  <meta slot="head" name="robots" content="noindex, follow" />
+  <h1 class="text-2xl font-bold">{t(lang, "results.title")}</h1>
+  <Results client:load lang={lang} strings={strings} />
+  <noscript><p class="mt-4">{t(lang, "results.noscript")}</p></noscript>
+</Base>

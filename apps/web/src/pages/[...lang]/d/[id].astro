@@ -1,0 +1,166 @@
+---
+/**
+ * Static destination page for every destination × language. The personal parts (travel from your city,
+ * day-by-day plan, save offline) are islands that read the query from the URL.
+ */
+import Base from "../../../layouts/Base.astro";
+import MonthStrip from "../../../components/ui/MonthStrip.astro";
+import DestinationMap from "../../../components/map/DestinationMap";
+import AddToVote from "../../../components/vote/AddToVote";
+import TripPlan from "../../../islands/destination/TripPlan";
+import SaveButton from "../../../islands/destination/SaveButton";
+import { pickStrings } from "../../../components/ui/strings";
+import { LANGS, MONTHS, href, langFromParam, t } from "../../../i18n";
+import { cities, destinations, reportUrl } from "../../../lib/data";
+import { PLACE_EMOJI, STATE_NAMES, fmtHours, shortAuthor, thumbUrl } from "../../../lib/format";
+import { GROUPS, type Destination } from "@kc/schema";
+
+export function getStaticPaths() {
+  return LANGS.flatMap((l) =>
+    destinations.map((d) => ({ params: { lang: l === "en" ? undefined : l, id: d.id }, props: { dest: d } })),
+  );
+}
+
+const { dest: d } = Astro.props as { dest: Destination };
+const lang = langFromParam(Astro.params.lang);
+const path = `/d/${d.id}`;
+const stateName = STATE_NAMES[d.state] ?? d.state;
+const hero = thumbUrl(d.photo?.url, 960);
+const og = thumbUrl(d.photo?.url, 1280);
+const planStrings = pickStrings(lang, ["destination", "results", "finder", "engine", "common"]);
+const saveStrings = Object.fromEntries(
+  Object.entries(planStrings).filter(([k]) => k.startsWith("dest.") || k.startsWith("finder.group.") || k.startsWith("finder.kids") || k.startsWith("finder.seniors") || k.startsWith("common.day") || k.startsWith("month.")),
+);
+const cityNames = Object.fromEntries(cities.map((c) => [c.id, c.name]));
+const goodFor = GROUPS.filter((g) => d.fit[g] >= 4);
+const monthList = (ms: number[]) => ms.map((m) => MONTHS[lang][m - 1]).join(", ");
+const url = new URL(href(path, lang), Astro.site).toString();
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "TouristDestination",
+  name: d.name,
+  description: d.about,
+  url,
+  ...(og && { image: og }),
+  geo: { "@type": "GeoCoordinates", latitude: d.lat, longitude: d.lng },
+  containedInPlace: { "@type": "AdministrativeArea", name: stateName },
+  touristType: goodFor.map((g) => t("en", `finder.group.${g}`)),
+  includesAttraction: d.places.map((p) => ({ "@type": "TouristAttraction", name: p.name, description: p.desc })),
+  isBasedOn: d.source,
+};
+---
+<Base lang={lang} path={path} title={`${d.name}, ${stateName}`} description={d.about} image={og}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")} />
+
+  <article class="space-y-6">
+    <header>
+      {hero ? (
+        <figure>
+          <img src={hero} alt={d.name} width="960" height="540" fetchpriority="high" decoding="async" class="aspect-[16/9] w-full rounded-2xl bg-stone-200 object-cover" />
+          <figcaption class="mt-1 text-xs text-muted">
+            <a href={d.photo!.page} class="underline" rel="noopener">{t(lang, "dest.photoBy", { author: shortAuthor(d.photo!.author) })}</a>
+            · {d.photo!.licence} · {t(lang, "dest.photoSource")}
+          </figcaption>
+        </figure>
+      ) : (
+        <div class="grid aspect-[16/9] place-items-center rounded-2xl bg-orange-50 text-6xl" aria-hidden="true">🏞️</div>
+      )}
+      <h1 class="mt-4 text-3xl font-extrabold leading-tight">{d.name}</h1>
+      <p class="text-muted">{stateName}</p>
+      {!d.verified && (
+        <p class="mt-2 inline-flex items-center gap-1 rounded-full bg-amber-100 px-3 py-1 text-xs font-medium text-amber-900" title={t(lang, "dest.draftInfo")}>
+          📝 {t(lang, "common.draft")}
+        </p>
+      )}
+      <ul class="mt-3 flex flex-wrap gap-2 text-sm">
+        <li class="rounded-full bg-white px-3 py-1 ring-1 ring-stone-200">🗓️ {d.days[0] === d.days[1] ? t(lang, "dest.idealDaysOne", { n: d.days[0] }) : t(lang, "dest.idealDays", { min: d.days[0], ideal: d.days[1] })}</li>
+        <li class="rounded-full bg-white px-3 py-1 ring-1 ring-stone-200">{t(lang, `finder.budget.${d.budget}`)}</li>
+        {d.stayAltitudeM >= 500 && <li class="rounded-full bg-white px-3 py-1 ring-1 ring-stone-200">⛰️ {t(lang, "dest.altitude", { m: d.stayAltitudeM.toLocaleString("en-IN") })}</li>}
+        {d.cat.map((c) => <li class="rounded-full bg-white px-3 py-1 ring-1 ring-stone-200">{t(lang, `finder.land.${c}`)}</li>)}
+      </ul>
+      <div class="mt-3 flex flex-wrap gap-2">
+        <SaveButton client:idle lang={lang} strings={saveStrings} id={d.id} name={d.name} state={stateName} photo={thumbUrl(d.photo?.url, 330)} cityNames={cityNames} />
+        <AddToVote client:visible lang={lang} destinationId={d.id} name={d.name} />
+      </div>
+    </header>
+
+    <TripPlan client:idle lang={lang} strings={planStrings} destId={d.id} cities={cities} />
+
+    <section aria-labelledby="about-h">
+      <h2 id="about-h" class="text-xl font-bold">{t(lang, "dest.about")}</h2>
+      <p class="mt-2">{d.about}</p>
+      {goodFor.length > 0 && (
+        <p class="mt-2 text-sm">
+          <strong>{t(lang, "dest.goodFor")}:</strong> {goodFor.map((g) => t(lang, `finder.group.${g}`)).join(" · ")}
+          {d.fit.kids >= 4 && ` · ${t(lang, "finder.kids")}`}
+          {d.fit.seniors >= 4 && ` · ${t(lang, "finder.seniors")}`}
+        </p>
+      )}
+    </section>
+
+    <section aria-labelledby="months-h">
+      <h2 id="months-h" class="text-xl font-bold">{t(lang, "dest.months")}</h2>
+      <div class="mt-2"><MonthStrip lang={lang} best={d.best} peak={d.peak} highlights={d.highlights} closures={d.closures} /></div>
+      {d.highlights.length > 0 && (
+        <>
+          <h3 class="mt-4 font-semibold">{t(lang, "dest.highlights")}</h3>
+          <ul class="mt-1 space-y-1 text-sm">
+            {d.highlights.map((h) => <li>✨ <strong>{monthList(h.months)}:</strong> {h.text}</li>)}
+          </ul>
+        </>
+      )}
+      {d.closures.length > 0 && (
+        <>
+          <h3 class="mt-4 font-semibold">{t(lang, "dest.closures")}</h3>
+          <ul class="mt-1 space-y-1 text-sm">
+            {d.closures.map((c) => (
+              <li>🚧 <strong>{monthList(c.months)}</strong> ({t(lang, c.hard ? "dest.closure.hard" : "dest.closure.soft")}): {c.reason}</li>
+            ))}
+          </ul>
+        </>
+      )}
+    </section>
+
+    {(d.permits || d.note) && (
+      <section class="space-y-2 rounded-2xl bg-amber-50 p-4 ring-1 ring-amber-200">
+        {d.permits && <p><strong>🪪 {t(lang, "dest.permits")}:</strong> {d.permits}</p>}
+        {d.note && <p><strong>💡 {t(lang, "dest.note")}:</strong> {d.note}</p>}
+      </section>
+    )}
+
+    <section aria-labelledby="places-h">
+      <h2 id="places-h" class="text-xl font-bold">{t(lang, "dest.places")}</h2>
+      <ul class="mt-2 divide-y divide-stone-200 rounded-2xl bg-white ring-1 ring-stone-200">
+        {d.places.map((p) => (
+          <li class="flex gap-3 p-3">
+            <span class="text-2xl" aria-hidden="true">{PLACE_EMOJI[p.type]}</span>
+            <div>
+              <h3 class="font-semibold leading-snug">{p.name}</h3>
+              <p class="text-sm text-muted">{p.desc}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section aria-labelledby="map-h">
+      <h2 id="map-h" class="text-xl font-bold">{t(lang, "dest.map")}</h2>
+      <div class="mt-2"><DestinationMap client:visible name={d.name} lat={d.lat} lng={d.lng} /></div>
+    </section>
+
+    <section aria-labelledby="getting-h">
+      <h2 id="getting-h" class="text-xl font-bold">{t(lang, "dest.gettingThere")}</h2>
+      <ul class="mt-2 space-y-1">
+        {d.airport && <li>✈️ {t(lang, "dest.airport", { name: d.airport.name, code: d.airport.code, h: fmtHours(d.airport.driveHours) })}</li>}
+        {d.railhead && <li>🚆 {t(lang, "dest.railhead", { name: d.railhead.name, code: d.railhead.code, h: fmtHours(d.railhead.driveHours) })}</li>}
+        {!d.airport && !d.railhead && <li>🚗 {t(lang, "dest.noHubs")}</li>}
+      </ul>
+    </section>
+
+    <footer class="flex flex-wrap gap-x-4 gap-y-2 border-t border-stone-200 pt-4 text-sm">
+      <a class="inline-flex min-h-11 items-center underline" href={d.source} rel="noopener">{t(lang, "dest.source")}: {new URL(d.source).hostname.replace(/^\w+\./, "")}</a>
+      <a class="inline-flex min-h-11 items-center underline" href={reportUrl(`${d.name} (${d.id}): `)} rel="noopener">⚑ {t(lang, "dest.report")}</a>
+    </footer>
+  </article>
+</Base>

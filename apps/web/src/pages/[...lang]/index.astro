@@ -1,12 +1,53 @@
 ---
-// Home page. The search island (3-tap finder) is added by the web-core worker.
+// Home: natural-language box + 3-tap finder island, then static popular getaways (SEO + no-JS browsing).
 import Base from "../../layouts/Base.astro";
-import { langFromParam, langPaths, t } from "../../i18n";
-import { destinations } from "../../lib/data";
+import Finder from "../../islands/finder/Finder";
+import { href, langFromParam, langPaths, t } from "../../i18n";
+import { cities, destinations } from "../../lib/data";
+import { pickStrings } from "../../components/ui/strings";
+import { thumbUrl } from "../../lib/format";
 export const getStaticPaths = langPaths;
 const lang = langFromParam(Astro.params.lang);
+const strings = pickStrings(lang, ["finder", "common"]);
+// popular = family-friendly verified-or-photo'd places, best family fit first
+const popular = [...destinations]
+  .filter((d) => d.photo)
+  .sort((a, b) => b.fit.family + b.fit.friends - (a.fit.family + a.fit.friends) || a.name.localeCompare(b.name))
+  .slice(0, 6);
 ---
-<Base lang={lang} path="/">
-  <h1 class="text-2xl font-bold">{t(lang, "app.tagline")}</h1>
-  <p class="mt-2 text-muted">{destinations.length} destinations</p>
+<Base lang={lang} path="/" description={t(lang, "finder.home.subtitle")}>
+  <section class="pt-2 pb-4">
+    <h1 class="text-3xl font-extrabold leading-tight tracking-tight">{t(lang, "finder.home.title")}</h1>
+    <p class="mt-2 text-muted">{t(lang, "finder.home.subtitle")}</p>
+  </section>
+
+  <Finder client:load lang={lang} strings={strings} cities={cities} />
+
+  <ul class="mt-6 space-y-2 text-sm">
+    {["promise1", "promise2", "promise3"].map((k, i) => (
+      <li class="flex gap-2"><span aria-hidden="true">{["🤝", "💬", "📴"][i]}</span>{t(lang, `finder.home.${k}`)}</li>
+    ))}
+  </ul>
+
+  <section class="mt-8" aria-labelledby="home-lw">
+    <a href={href("/long-weekends", lang)} class="block rounded-2xl bg-gradient-to-br from-orange-100 to-amber-50 p-4 ring-1 ring-orange-200 hover:ring-brand">
+      <h2 id="home-lw" class="text-lg font-bold">🗓️ {t(lang, "finder.home.lwTitle")}</h2>
+      <p class="mt-1 text-sm">{t(lang, "finder.home.lwBody")}</p>
+      <span class="mt-2 inline-block font-semibold text-brand-dark">{t(lang, "finder.home.lwCta")} →</span>
+    </a>
+  </section>
+
+  <section class="mt-8" aria-labelledby="home-popular">
+    <h2 id="home-popular" class="mb-3 text-lg font-bold">{t(lang, "finder.home.popular")}</h2>
+    <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+      {popular.map((d) => (
+        <li>
+          <a href={href(`/d/${d.id}`, lang)} class="block overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-stone-200 hover:ring-brand">
+            <img src={thumbUrl(d.photo?.url, 330)} alt="" loading="lazy" decoding="async" width="330" height="220" class="aspect-[3/2] w-full bg-stone-200 object-cover" />
+            <span class="block px-3 py-2 text-sm font-semibold leading-snug">{d.name}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
 </Base>
