@@ -1,0 +1,15 @@
+{
+  "map.weekend.title": "{city} का वीकेंड मैप",
+  "map.weekend.aria": "{city} से घूमने की जगहों का नक्शा, रंग लगभग सफ़र के समय के हिसाब से",
+  "map.weekend.legend": "{city} से लगभग सफ़र का समय",
+  "map.weekend.empty": "अभी दिखाने के लिए कोई जगह नहीं",
+  "map.band.4h": "4 घंटे तक",
+  "map.band.8h": "4–8 घंटे",
+  "map.band.overnight": "रात भर का सफ़र",
+  "map.band.far": "दूर",
+  "map.dot": "{name}, {band}",
+  "map.origin": "शुरुआत: {city}",
+  "map.dest.aria": "{name} का नक्शा",
+  "map.dest.loading": "नक्शा लोड हो रहा है…",
+  "map.dest.offline": "सरल नक्शा – लाइव नक्शा उपलब्ध नहीं"
+}

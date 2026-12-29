@@ -1,0 +1,15 @@
+{
+  "map.weekend.title": "{city} – வார இறுதி வரைபடம்",
+  "map.weekend.aria": "{city} இலிருந்து செல்லக்கூடிய இடங்களின் வரைபடம், தோராயமான பயண நேரப்படி வண்ணம்",
+  "map.weekend.legend": "{city} இலிருந்து தோராயமான பயண நேரம்",
+  "map.weekend.empty": "இப்போது காட்ட இடங்கள் இல்லை",
+  "map.band.4h": "4 மணி நேரம் வரை",
+  "map.band.8h": "4–8 மணி நேரம்",
+  "map.band.overnight": "இரவுப் பயணம்",
+  "map.band.far": "தொலைவு",
+  "map.dot": "{name}, {band}",
+  "map.origin": "தொடக்கம்: {city}",
+  "map.dest.aria": "{name} வரைபடம்",
+  "map.dest.loading": "வரைபடம் ஏற்றப்படுகிறது…",
+  "map.dest.offline": "எளிய வரைபடம் – நேரடி வரைபடம் கிடைக்கவில்லை"
+}
