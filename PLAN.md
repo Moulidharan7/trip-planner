@@ -257,6 +257,10 @@ Lives in `packages/engine` – pure TypeScript, shared by the website, Worker an
 
 ### 7.2 Score (0–100, weights configurable)
 
+> **Current values (29 Dec 2026):** see the documented knob block at the top of `packages/engine/src/rank.ts`
+> (trip-length-aware comfort budget, flight/night costs spread over the trip, weights scaled by trip length).
+> Targets are encoded in `packages/engine/test/targets.test.ts`. The list below is the original design.
+
 | Factor | Weight | Signal |
 |---|---|---|
 | Group fit | 20 | `fit[group] / 5` (+ kids/seniors adjustments) |

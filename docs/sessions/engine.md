@@ -25,7 +25,7 @@ Pure TypeScript – no I/O, no DOM. Tests in `packages/engine/test/*.test.ts` (V
 Hard filters → `excluded` Msg (shown in "Why not X?", omitted from `rank` unless `includeExcluded`):
 landscapes (any match; empty = all) · `daysThere < days[0]` ("needs {min} days, you'd have {have}") ·
 hard closure in month · kids/seniors and `stayAltitudeM > 3000` · budget above `query.budget` · no allowed mode.
-Score 0–100 (weights): group fit 20 (`fit[group]`, averaged with `fit.kids`/`fit.seniors` when toggled) ·
+Score 0–100 (original weights – current values live in the knob block at the top of `packages/engine/src/rank.ts`): group fit 20 (`fit[group]`, averaged with `fit.kids`/`fit.seniors` when toggled) ·
 season 20 (best month 1.0, highlight month bonus, otherwise ~0.3, soft closure −) · travel efficiency 15
 (1 − 2×dayCost/days) · days fit 10 · utilisation 10 (avoid 2-day places for 10-day trips) · crowd 10
 (peak month lowers; `longWeekend` + within ~8 h of a metro lowers more; `hiddenGems` doubles this weight and
