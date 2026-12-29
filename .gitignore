@@ -26,3 +26,8 @@ data/raw/
 
 # Claude Code local state & worker worktrees
 .claude/
+
+# Playwright (e2e) output
+test-results/
+playwright-report/
+blob-report/
