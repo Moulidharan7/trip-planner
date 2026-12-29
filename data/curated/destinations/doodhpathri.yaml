@@ -1,0 +1,45 @@
+id: doodhpathri
+name: Doodhpathri
+state: JK
+lat: 33.85
+lng: 74.56
+cat: [ hills ]
+interests: [ relax, trekking ]
+fit: { family: 5, friends: 4, couple: 5, solo: 3, kids: 4, seniors: 4 }
+best: [ 5, 6, 7, 8, 9, 10 ]
+peak: [ 6, 7 ]
+highlights:
+  - { months: [ 5, 6 ], tag: blooms, text: "Green meadows dotted with wildflowers as the snow melts" }
+closures:
+  - { months: [ 12, 1, 2, 3 ], reason: "Snowbound – the road to the meadows is usually closed", hard: true }
+days: [ 1, 1 ]
+budget: 1
+stayAltitudeM: 1600
+remote: 0
+airport: { code: SXR, name: Srinagar, driveHours: 1.5 }
+railhead: { code: BDGM, name: Budgam, driveHours: 1.5 }
+about: Rolling high meadows and the Shaliganga stream in Budgam district – a quieter day trip from Srinagar than Gulmarg or Pahalgam.
+note: Most people visit as a day trip from Srinagar (stays are counted there); only a few huts operate at the meadows.
+places:
+  - name: Doodhpathri meadows
+    type: Nature
+    desc: Wide grassy bowls ringed by pine forest, used by shepherds in summer.
+  - name: Shaliganga river
+    type: Nature
+    desc: Milky white stream over boulders that gives the place its name.
+  - name: Mujpathri
+    type: Nature
+    desc: Upper meadow reached on foot or by pony.
+  - name: Pony rides
+    type: Experience
+    desc: Hire ponies with local guides to explore the meadows.
+  - name: Charar-e-Sharief
+    type: Temple
+    desc: Sufi shrine of Sheikh Noor-ud-din Noorani on the way from Srinagar.
+source: https://en.wikipedia.org/wiki/Doodhpathri
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/A_bench_with_scenic_view_Doodhpathri_southwest_Jammu_Kashmir_India.jpg/1280px-A_bench_with_scenic_view_Doodhpathri_southwest_Jammu_Kashmir_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:A_bench_with_scenic_view_Doodhpathri_southwest_Jammu_Kashmir_India.jpg
+  author: Ankur P from Pune, India
+  licence: CC BY-SA 2.0

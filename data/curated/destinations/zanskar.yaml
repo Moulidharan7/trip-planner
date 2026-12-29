@@ -1,0 +1,48 @@
+id: zanskar
+name: Zanskar (Padum)
+state: LA
+lat: 33.47
+lng: 76.88
+cat: [ hills, desert ]
+interests: [ adventure, trekking, heritage ]
+fit: { family: 2, friends: 5, couple: 3, solo: 5, kids: 1, seniors: 1 }
+best: [ 6, 7, 8, 9 ]
+peak: [ 7, 8 ]
+highlights:
+  - { months: [ 7, 8 ], tag: rafting, text: "Multi-day rafting expeditions down the Zanskar river gorge" }
+  - { months: [ 1, 2 ], tag: snow, text: "Chadar trek on the frozen Zanskar river (from Chilling near Leh)" }
+closures:
+  - { months: [ 11, 12, 1, 2, 3, 4, 5 ], reason: "Pensi La and Shinku La are snowbound – Padum is cut off by road", hard: true }
+days: [ 4, 6 ]
+budget: 2
+stayAltitudeM: 3650
+remote: 3
+airport: { code: IXL, name: Leh, driveHours: 12 }
+about: A remote high-altitude valley of Buddhist monasteries, glaciers and rivers, reached over Pensi La from Kargil or Shinku La from Manali.
+note: Sleeping altitude around 3,650 m – acclimatise in Kargil or Leh first. Very basic stays, long rough roads and patchy mobile network.
+places:
+  - name: Karsha Monastery
+    type: Temple
+    desc: Largest monastery in Zanskar, built into a cliff above Padum.
+  - name: Phugtal Monastery
+    type: Cave
+    desc: Monastery built around a cliff cave, reached by a road-end hike.
+  - name: Stongde Monastery
+    type: Temple
+    desc: Hilltop monastery across the valley from Padum.
+  - name: Drang-Drung Glacier
+    type: Nature
+    desc: Long glacier seen from the road just below Pensi La.
+  - name: Pensi La
+    type: Viewpoint
+    desc: 4,400 m pass with lakes and glacier views at the gateway to Zanskar.
+  - name: Rangdum Monastery
+    type: Temple
+    desc: Monastery on a hillock in the Suru valley on the way from Kargil.
+source: https://en.wikipedia.org/wiki/Zanskar_district
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/7/75/Zanskar_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Zanskar_Valley.jpg
+  author: Corto Maltese 1999
+  licence: CC BY 2.0

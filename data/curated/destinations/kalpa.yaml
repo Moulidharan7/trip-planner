@@ -1,0 +1,52 @@
+id: kalpa
+name: Kalpa
+state: HP
+lat: 31.53
+lng: 78.25
+cat: [ hills ]
+interests: [ relax, snow, trekking ]
+fit: { family: 4, friends: 4, couple: 5, solo: 5, kids: 3, seniors: 3 }
+best: [ 4, 5, 6, 9, 10 ]
+peak: [ 5, 6 ]
+highlights:
+  - { months: [ 9, 10 ], tag: clear-views, text: "Kinner Kailash range at its sharpest, with apple harvest in the orchards" }
+  - { months: [ 12, 1, 2 ], tag: snow, text: "Snow on the village roofs and orchards" }
+closures:
+  - { months: [ 7, 8 ], reason: "Monsoon landslides on NH5 through Kinnaur", hard: false }
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 2960
+remote: 1
+airport: { code: SLV, name: Shimla, driveHours: 7 }
+railhead: { code: SML, name: Shimla, driveHours: 7 }
+about: An old Kinnauri village above Reckong Peo, facing the Kinner Kailash peaks across the Sutlej.
+note: Good stop on the way to Nako and Spiti. NH5 has long landslide-prone stretches – drive in daylight.
+places:
+  - name: Kinner Kailash view
+    type: Viewpoint
+    desc: Sunrise and sunset on the Kinner Kailash range and its rock pillar, seen from the village.
+  - name: Narayan-Nagini Temple
+    type: Temple
+    desc: Wooden temple complex in typical Kinnauri style.
+  - name: Hu-Bu-Lan-Kar Gompa
+    type: Temple
+    desc: Small Buddhist monastery said to date back to the 10th century.
+  - name: Roghi village
+    type: Culture
+    desc: Village a few km away reached by a cliff-side road with deep valley views.
+  - name: Suicide Point
+    type: Viewpoint
+    desc: Sheer drop above the valley on the Roghi road.
+  - name: Apple orchards
+    type: Experience
+    desc: Walk among orchards around the village, laden with fruit in September–October.
+  - name: Reckong Peo market
+    type: Shopping
+    desc: District town below Kalpa for Kinnauri caps, shawls and dry fruit.
+source: https://en.wikipedia.org/wiki/Kalpa,_Himachal_Pradesh
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Kalpa_%288512894537%29.jpg/1280px-Kalpa_%288512894537%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Kalpa_(8512894537).jpg
+  author: Carlos Adampol Galindo from DF, México
+  licence: CC BY-SA 2.0

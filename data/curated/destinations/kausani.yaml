@@ -1,0 +1,48 @@
+id: kausani
+name: Kausani
+state: UK
+lat: 29.84
+lng: 79.60
+cat: [ hills ]
+interests: [ relax, heritage, trekking ]
+fit: { family: 5, friends: 4, couple: 5, solo: 4, kids: 4, seniors: 4 }
+best: [ 3, 4, 5, 6, 10, 11, 12 ]
+peak: [ 5, 6, 10 ]
+highlights:
+  - { months: [ 10, 11, 12 ], tag: clear-views, text: "Sunrise over a 300 km stretch of the Himalaya incl. Trishul and Nanda Devi" }
+closures:
+  - { months: [ 7, 8 ], reason: "Monsoon clouds and landslides on hill roads", hard: false }
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 1890
+remote: 0
+airport: { code: PGH, name: Pantnagar, driveHours: 5.5 }
+railhead: { code: KGM, name: Kathgodam, driveHours: 5 }
+about: A pine-covered ridge village in Kumaon, praised by Gandhi for its sunrise view of the snow peaks.
+note: Easy to combine with Baijnath, Almora and Binsar.
+places:
+  - name: Anasakti Ashram
+    type: Heritage
+    desc: Ashram where Gandhi stayed in 1929, with a small museum and a sunset prayer.
+  - name: Sumitranandan Pant Museum
+    type: Museum
+    desc: Birthplace home of the Hindi poet, now a small museum.
+  - name: Kausani Tea Estate
+    type: Experience
+    desc: Hillside tea garden where you can walk and buy local tea.
+  - name: Baijnath Temple
+    type: Temple
+    desc: Group of old stone temples on the Gomati river, about 16 km away.
+  - name: Rudradhari Falls and Caves
+    type: Waterfall
+    desc: Short trek through pine forest and terraced fields to a waterfall and caves.
+  - name: Kausani Shawl Factory
+    type: Shopping
+    desc: Local weavers' cooperative selling woollen shawls.
+source: https://en.wikipedia.org/wiki/Kausani
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Sunrise_from_Kausani%2C_Almora%2C_Uttarakhand%2C_India.jpg/1280px-Sunrise_from_Kausani%2C_Almora%2C_Uttarakhand%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Sunrise_from_Kausani,_Almora,_Uttarakhand,_India.jpg
+  author: Abhijit Kar Gupta from Kolkata, India
+  licence: CC BY 2.0

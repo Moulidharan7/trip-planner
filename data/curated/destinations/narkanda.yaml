@@ -1,0 +1,46 @@
+id: narkanda
+name: Narkanda
+state: HP
+lat: 31.26
+lng: 77.46
+cat: [ hills ]
+interests: [ snow, relax, adventure, trekking ]
+fit: { family: 4, friends: 5, couple: 5, solo: 4, kids: 4, seniors: 3 }
+best: [ 3, 4, 5, 6, 9, 10, 11, 12, 1, 2 ]
+peak: [ 5, 6, 12 ]
+highlights:
+  - { months: [ 1, 2 ], tag: skiing, text: "Beginner ski slopes near town when there is enough snow" }
+  - { months: [ 12, 1, 2 ], tag: snow, text: "Snowfall on Hatu Peak and the road from Shimla" }
+closures:
+  - { months: [ 7, 8 ], reason: "Monsoon rain and landslides on the Shimla road", hard: false }
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 2700
+remote: 0
+airport: { code: SLV, name: Shimla, driveHours: 2.5 }
+railhead: { code: SML, name: Shimla, driveHours: 2 }
+about: A small ridge town in fir forest beyond Shimla, known for Hatu Peak, winter skiing and apple country.
+note: Snow can close the road from Theog to Hatu Peak for days in winter – carry chains or hire a local taxi.
+places:
+  - name: Hatu Peak and Hatu Mata Temple
+    type: Temple
+    desc: Carved wooden temple on the highest point near town, about 7 km uphill through forest.
+  - name: Narkanda ski slopes
+    type: Adventure
+    desc: Gentle slopes used for beginner ski courses in good snow years.
+  - name: Tannu Jubbar Lake
+    type: Lake
+    desc: Small forest lake with a temple, a short drive away.
+  - name: Kotgarh apple orchards
+    type: Experience
+    desc: Valley where Samuel Stokes introduced American apples in the early 1900s.
+  - name: Thanedar
+    type: Heritage
+    desc: Orchard village with the Stokes family's old church and homes.
+source: https://en.wikipedia.org/wiki/Narkanda
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/NARKANDA.jpg/1280px-NARKANDA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:NARKANDA.jpg
+  author: Manjeet44877
+  licence: CC BY-SA 4.0

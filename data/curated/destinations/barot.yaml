@@ -1,0 +1,47 @@
+id: barot
+name: Barot Valley
+state: HP
+lat: 32.04
+lng: 76.85
+cat: [ hills, forest ]
+interests: [ relax, trekking, adventure ]
+fit: { family: 4, friends: 5, couple: 4, solo: 4, kids: 3, seniors: 3 }
+best: [ 3, 4, 5, 6, 9, 10, 11 ]
+peak: [ 5, 6 ]
+highlights: []
+closures:
+  - { months: [ 7, 8 ], reason: "Monsoon landslides on the Ghatasni–Barot road", hard: false }
+days: [ 2, 3 ]
+budget: 1
+stayAltitudeM: 1830
+remote: 0.5
+airport: { code: KUU, name: Kullu (Bhuntar), driveHours: 4 }
+railhead: { code: JDNX, name: Joginder Nagar, driveHours: 1.5 }
+about: A quiet riverside valley on the Uhl in Mandi district, known for trout, deodar forest and a century-old hydel project.
+note: Few shops and ATMs – carry cash. Pairs well with Bir Billing, about 2 hours away.
+places:
+  - name: Uhl river and trout farm
+    type: Experience
+    desc: Government trout hatchery and angling spots along the clear Uhl river.
+  - name: Barot reservoir
+    type: Dam
+    desc: Small reservoir of the Shanan hydel project built in the 1920s.
+  - name: Shanan haulage trolley
+    type: Heritage
+    desc: Old winch-operated trolley line built to carry material up from Joginder Nagar.
+  - name: Nargu Wildlife Sanctuary
+    type: Wildlife
+    desc: Forested sanctuary across the river, home to monal and Himalayan black bear.
+  - name: Lohardi village
+    type: Culture
+    desc: Riverside village up the valley with campsites and trailheads.
+  - name: Thamsar Pass trek
+    type: Adventure
+    desc: Multi-day trek over the Dhauladhar to Bara Bhangal (summer only, with a guide).
+source: https://en.wikipedia.org/wiki/Barot,_Himachal_Pradesh
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c2/Barot_Valley_%2CMandi%2CHimachal_Pardesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Barot_Valley_,Mandi,Himachal_Pardesh.jpg
+  author: Harvinder Chandigarh
+  licence: CC BY-SA 4.0

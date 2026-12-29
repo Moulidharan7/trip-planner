@@ -1,0 +1,50 @@
+id: sangla
+name: Sangla Valley & Chitkul
+state: HP
+lat: 31.43
+lng: 78.27
+cat: [ hills ]
+interests: [ trekking, relax, snow, adventure ]
+fit: { family: 3, friends: 5, couple: 5, solo: 5, kids: 3, seniors: 2 }
+best: [ 4, 5, 6, 9, 10 ]
+peak: [ 5, 6 ]
+highlights:
+  - { months: [ 9, 10 ], tag: clear-views, text: "Clear skies and autumn colours along the Baspa river" }
+  - { months: [ 9 ], tag: festival, text: "Phulaich flower festival in the Kinnaur villages" }
+closures:
+  - { months: [ 7, 8 ], reason: "Monsoon landslides on NH5 and the Karcham–Sangla road", hard: false }
+  - { months: [ 12, 1, 2 ], reason: "Heavy snow – the Chitkul road is often blocked and many stays close", hard: false }
+days: [ 2, 4 ]
+budget: 2
+stayAltitudeM: 2700
+remote: 1
+airport: { code: SLV, name: Shimla, driveHours: 8 }
+railhead: { code: SML, name: Shimla, driveHours: 8 }
+about: A Kinnaur valley of apple orchards, wooden temples and the Baspa river, ending at Chitkul, the last village before the Tibet border.
+note: Chitkul (about 3,450 m) is higher than Sangla – sleep in Sangla first if you are coming straight from the plains.
+places:
+  - name: Chitkul
+    type: Culture
+    desc: Last inhabited village on the old Hindustan–Tibet road, with wooden houses and the Mathi temple.
+  - name: Kamru Fort
+    type: Fort
+    desc: Old wooden tower-fort and temple above Sangla, reached by a steep village lane.
+  - name: Baspa river
+    type: Nature
+    desc: Trout river flowing through meadows and pine forest along the valley.
+  - name: Rakchham
+    type: Nature
+    desc: Village set among boulders and meadows between Sangla and Chitkul.
+  - name: Bering Nag Temple
+    type: Temple
+    desc: Main temple of Sangla, centre of the Phulech flower festival in autumn.
+  - name: Batseri
+    type: Culture
+    desc: Village known for its carved wooden temple and apple orchards.
+source: https://en.wikipedia.org/wiki/Sangla,_India
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A_scenic_view_of_Sangla_valley_Kamru_fort_forests_in_Himachal_India_2015.jpg/1280px-A_scenic_view_of_Sangla_valley_Kamru_fort_forests_in_Himachal_India_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:A_scenic_view_of_Sangla_valley_Kamru_fort_forests_in_Himachal_India_2015.jpg
+  author: Ashish Gupta from Noida, India
+  licence: CC BY 2.0

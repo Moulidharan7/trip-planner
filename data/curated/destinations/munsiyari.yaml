@@ -1,0 +1,53 @@
+id: munsiyari
+name: Munsiyari
+state: UK
+lat: 30.07
+lng: 80.24
+cat: [ hills ]
+interests: [ trekking, snow, relax, adventure ]
+fit: { family: 3, friends: 5, couple: 4, solo: 5, kids: 3, seniors: 2 }
+best: [ 3, 4, 5, 6, 10, 11 ]
+peak: [ 5, 6 ]
+highlights:
+  - { months: [ 10, 11 ], tag: clear-views, text: "Crisp post-monsoon views of the five Panchachuli peaks" }
+  - { months: [ 12, 1, 2 ], tag: snow, text: "Snowfall in town and on Khaliya Top" }
+  - { months: [ 4, 5 ], tag: blooms, text: "Rhododendrons in bloom on the Khaliya trail" }
+closures:
+  - { months: [ 7, 8 ], reason: "Monsoon landslides often block the mountain roads", hard: false }
+days: [ 2, 4 ]
+budget: 1
+stayAltitudeM: 2200
+remote: 1
+airport: { code: PGH, name: Pantnagar, driveHours: 10 }
+railhead: { code: KGM, name: Kathgodam, driveHours: 10 }
+about: A remote Kumaon hill town facing the Panchachuli peaks – the base for the Milam and Khaliya Top treks.
+note: The last stretch via Birthi is a long, winding mountain drive; break the journey at Chaukori or Almora.
+places:
+  - name: Panchachuli viewpoint
+    type: Viewpoint
+    desc: The five snow peaks of Panchachuli seen right from town, best at sunrise.
+  - name: Khaliya Top
+    type: Adventure
+    desc: Day trek through oak and rhododendron forest to a high meadow with wide Himalayan views.
+  - name: Birthi Falls
+    type: Waterfall
+    desc: Tall waterfall beside the road about 35 km before Munsiyari.
+  - name: Nanda Devi Temple
+    type: Temple
+    desc: Small hilltop temple with views over the Gori Ganga valley.
+  - name: Tribal Heritage Museum
+    type: Museum
+    desc: Private museum of Johar valley Bhotia life, trade and tools.
+  - name: Maheshwari Kund
+    type: Lake
+    desc: Small pond in the forest a short walk from town.
+  - name: Darkot village
+    type: Culture
+    desc: Village known for hand-woven woollen shawls and carpets.
+source: https://en.wikipedia.org/wiki/Munsiari
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Munsiari_IMG_20160617_132452119_%2832987221606%29.jpg/1280px-Munsiari_IMG_20160617_132452119_%2832987221606%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Munsiari_IMG_20160617_132452119_(32987221606).jpg
+  author: Ashish Gupta from Noida, India
+  licence: CC BY 2.0

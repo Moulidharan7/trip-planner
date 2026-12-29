@@ -1,0 +1,49 @@
+id: binsar
+name: Binsar
+state: UK
+lat: 29.71
+lng: 79.76
+cat: [ forest, hills ]
+interests: [ wildlife, relax, trekking ]
+fit: { family: 4, friends: 4, couple: 5, solo: 4, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3, 4, 5, 6 ]
+peak: [ 5, 6, 10 ]
+highlights:
+  - { months: [ 10, 11, 12, 1 ], tag: clear-views, text: "A 300 km sweep of peaks incl. Nanda Devi from Zero Point" }
+  - { months: [ 3, 4 ], tag: blooms, text: "Rhododendron forest in flower" }
+closures:
+  - { months: [ 7, 8 ], reason: "Monsoon clouds hide the views and trails are leech-filled", hard: false }
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 2400
+remote: 0.5
+airport: { code: PGH, name: Pantnagar, driveHours: 4.5 }
+railhead: { code: KGM, name: Kathgodam, driveHours: 3.5 }
+about: An oak and rhododendron forest sanctuary above Almora with one of Kumaon's widest Himalayan panoramas.
+note: There is no grid power inside the sanctuary – stays run on solar, so expect limited electricity. Entry fee per person and vehicle.
+places:
+  - name: Zero Point
+    type: Viewpoint
+    desc: Watchtower at the top of the sanctuary, a forest walk of about 2 km, with views of Nanda Devi and Trishul.
+  - name: Binsar Wildlife Sanctuary trails
+    type: Wildlife
+    desc: Forest walks for birds such as the Himalayan monal, plus barking deer and langurs.
+  - name: Bineshwar Mahadev Temple
+    type: Temple
+    desc: Old stone Shiva temple in the forest inside the sanctuary.
+  - name: Jageshwar Temples
+    type: Temple
+    desc: Cluster of over 100 ancient stone temples in a deodar grove, about an hour away.
+  - name: Kasar Devi
+    type: Temple
+    desc: Hilltop temple and the "Crank's Ridge" lane of cafes near Almora.
+  - name: Almora bazaar
+    type: Shopping
+    desc: Old stone-paved market known for bal mithai and copperware.
+source: https://en.wikipedia.org/wiki/Binsar_Wildlife_Sanctuary
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Binsar_Oak_Forests.JPG/1280px-Binsar_Oak_Forests.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Binsar_Oak_Forests.JPG
+  author: SudiptoDutta
+  licence: CC BY-SA 3.0
