@@ -86,7 +86,7 @@ function VoteBar({ lang, count }: { lang: AddToVoteProps["lang"]; count: number 
         {count >= 2 ? (
           <a
             href={href("/vote/new", lang)}
-            class="inline-flex min-h-11 w-full items-center justify-center rounded-full bg-brand-dark px-5 font-semibold text-white hover:bg-orange-800 sm:w-auto"
+            class="inline-flex min-h-11 w-full items-center justify-center rounded-full bg-brand-dark px-5 font-semibold text-white hover:bg-brand sm:w-auto"
           >
             🗳️ {t("vote.bar.cta", { n: count })}
           </a>

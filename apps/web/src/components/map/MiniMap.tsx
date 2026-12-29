@@ -23,8 +23,8 @@ export default function MiniMap({ outline, name, lat, lng, label }: MiniMapProps
   return (
     <svg viewBox={`0 0 ${W} ${H}`} class="h-full w-full" role="img" aria-label={label} style={{ fontFamily: MAP_FONT }}>
       {outline && <path d={outlinePath(outline, project)} fill={MAP_COLORS.land} stroke={MAP_COLORS.border} stroke-width={1} stroke-linejoin="round" />}
-      <circle cx={x} cy={y} r={11} fill="#e8590c" opacity={0.25} />
-      <circle cx={x} cy={y} r={5} fill="#e8590c" stroke={MAP_COLORS.paper} stroke-width={1.5} />
+      <circle cx={x} cy={y} r={11} fill="#0d5c63" opacity={0.25} />
+      <circle cx={x} cy={y} r={5} fill="#0d5c63" stroke={MAP_COLORS.paper} stroke-width={1.5} />
       <text
         x={right ? x + 10 : x - 10}
         y={y + 4}

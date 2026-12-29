@@ -7,12 +7,15 @@ import type { ShareCard } from "./ShareBar";
 
 export const CARD_W = 1080;
 export const CARD_H = 1350;
-const BRAND = "#e8590c";
-const BRAND_DARK = "#c2410c";
-const PAPER = "#fffbf5";
-const INK = "#1c1917";
-const MUTED = "#57534e";
-const FONT = `"Noto Sans", "Noto Sans Devanagari", "Noto Sans Tamil", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`;
+// Trippick palette (mirrors the theme tokens in styles/global.css)
+const BRAND = "#0d5c63";
+const BRAND_DARK = "#083e45";
+const NIGHT = "#072f35";
+const ACCENT = "#f2a33a";
+const PAPER = "#f8f5ef";
+const INK = "#142027";
+const MUTED = "#5a6570";
+const FONT = `"Plus Jakarta Sans Variable", "Noto Sans", "Noto Sans Devanagari", "Noto Sans Tamil", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`;
 const BANNER_H = 560;
 const PAD = 72;
 
@@ -58,8 +61,8 @@ async function draw(card: ShareCard, labels: CardLabels, photo: HTMLImageElement
     const h = photo.naturalHeight * scale;
     ctx.drawImage(photo, (CARD_W - w) / 2, (BANNER_H - h) / 2, w, h);
     const g = ctx.createLinearGradient(0, 0, 0, 200);
-    g.addColorStop(0, "rgba(0,0,0,0.45)");
-    g.addColorStop(1, "rgba(0,0,0,0)");
+    g.addColorStop(0, "rgba(7,47,53,0.5)");
+    g.addColorStop(1, "rgba(7,47,53,0)");
     ctx.fillStyle = g;
     ctx.fillRect(0, 0, CARD_W, 200);
   } else {
@@ -70,7 +73,7 @@ async function draw(card: ShareCard, labels: CardLabels, photo: HTMLImageElement
   ctx.font = `700 40px ${FONT}`;
   const bw = ctx.measureText(labels.brand).width + 56;
   roundRect(ctx, PAD - 8, 56, bw, 72, 36);
-  ctx.fillStyle = "rgba(255,251,245,0.94)";
+  ctx.fillStyle = "rgba(248,245,239,0.95)";
   ctx.fill();
   ctx.fillStyle = BRAND_DARK;
   ctx.textBaseline = "middle";
@@ -83,9 +86,9 @@ async function draw(card: ShareCard, labels: CardLabels, photo: HTMLImageElement
     const text = fit(ctx, card.badge, CARD_W - 2 * PAD - 64);
     const w = ctx.measureText(text).width + 64;
     roundRect(ctx, PAD, BANNER_H - 46, w, 92, 46);
-    ctx.fillStyle = BRAND;
+    ctx.fillStyle = ACCENT;
     ctx.fill();
-    ctx.fillStyle = "#ffffff";
+    ctx.fillStyle = INK;
     ctx.fillText(text, PAD + 32, BANNER_H);
     y = BANNER_H + 110;
   }
@@ -111,8 +114,11 @@ async function draw(card: ShareCard, labels: CardLabels, photo: HTMLImageElement
     y += 60;
   }
 
-  // Footer bar with the site URL.
-  ctx.fillStyle = BRAND;
+  // Footer bar with the site URL (deep teal gradient).
+  const fg = ctx.createLinearGradient(0, footerTop, CARD_W, CARD_H);
+  fg.addColorStop(0, BRAND);
+  fg.addColorStop(1, NIGHT);
+  ctx.fillStyle = fg;
   ctx.fillRect(0, footerTop, CARD_W, CARD_H - footerTop);
   ctx.fillStyle = "#ffffff";
   ctx.textBaseline = "middle";
@@ -131,21 +137,26 @@ async function draw(card: ShareCard, labels: CardLabels, photo: HTMLImageElement
   });
 }
 
-/** Offline banner: saffron sky, sun and layered hills. */
+/** Offline banner: teal dusk sky, saffron sun and layered hills. */
 function drawHills(ctx: CanvasRenderingContext2D) {
   const sky = ctx.createLinearGradient(0, 0, 0, BANNER_H);
-  sky.addColorStop(0, "#ffd8a8");
-  sky.addColorStop(1, "#ffa94d");
+  sky.addColorStop(0, "#14808b");
+  sky.addColorStop(1, "#0a4950");
   ctx.fillStyle = sky;
   ctx.fillRect(0, 0, CARD_W, BANNER_H);
-  ctx.fillStyle = "#fff4e6";
+  const halo = ctx.createRadialGradient(780, 250, 60, 780, 250, 220);
+  halo.addColorStop(0, "rgba(242,163,58,0.4)");
+  halo.addColorStop(1, "rgba(242,163,58,0)");
+  ctx.fillStyle = halo;
+  ctx.fillRect(0, 0, CARD_W, BANNER_H);
+  ctx.fillStyle = ACCENT;
   ctx.beginPath();
   ctx.arc(780, 250, 90, 0, Math.PI * 2);
   ctx.fill();
   const layers: [string, number, number, number][] = [
-    ["#f76707", 330, 120, 0.9],
-    ["#e8590c", 400, 90, 1.7],
-    ["#c2410c", 470, 70, 2.6],
+    ["#127380", 330, 120, 0.9],
+    [BRAND, 400, 90, 1.7],
+    [NIGHT, 470, 70, 2.6],
   ];
   for (const [color, base, amp, freq] of layers) {
     ctx.fillStyle = color;

@@ -296,7 +296,7 @@ export default function VotePoll({ lang }: VotePollProps) {
         <button
           type="submit"
           disabled={busy}
-          class="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-brand-dark px-6 font-semibold text-white hover:bg-orange-800 disabled:opacity-50"
+          class="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-brand-dark px-6 font-semibold text-white hover:bg-brand disabled:opacity-50"
         >
           {busy ? t("vote.page.saving") : isMine ? t("vote.page.update") : t("vote.page.submit")}
         </button>

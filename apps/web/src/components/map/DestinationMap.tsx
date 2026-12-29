@@ -108,7 +108,7 @@ export default function DestinationMap({ name, lat, lng, zoom = 9 }: Destination
         });
         map.addControl(new maplibre.AttributionControl({ compact: false, customAttribution: ATTRIBUTION }));
         map.addControl(new maplibre.NavigationControl({ showCompass: false }), "top-right");
-        new maplibre.Marker({ color: "#e8590c" }).setLngLat([lng, lat]).addTo(map);
+        new maplibre.Marker({ color: "#0d5c63" }).setLngLat([lng, lat]).addTo(map);
         timer = setTimeout(fail, 15000); // tiles never arrived (flaky network)
         map.once("load", () => {
           clearTimeout(timer);

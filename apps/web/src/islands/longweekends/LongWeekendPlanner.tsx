@@ -159,7 +159,7 @@ export default function LongWeekendPlanner({ lang, year, holidays, cities, site 
         <label class="flex min-h-11 cursor-pointer items-start gap-3 text-sm">
           <input
             type="checkbox"
-            class="mt-0.5 h-5 w-5 shrink-0 accent-[#c2410c]"
+            class="mt-0.5 h-5 w-5 shrink-0 accent-brand"
             checked={prefs.restricted}
             onChange={(e) => set("restricted", e.currentTarget.checked)}
           />

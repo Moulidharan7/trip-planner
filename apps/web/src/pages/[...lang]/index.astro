@@ -5,7 +5,7 @@ import Finder from "../../islands/finder/Finder";
 import { href, langFromParam, langPaths, t } from "../../i18n";
 import { cities, destinations } from "../../lib/data";
 import { pickStrings } from "../../components/ui/strings";
-import { thumbUrl } from "../../lib/format";
+import { STATE_NAMES, thumbUrl } from "../../lib/format";
 export const getStaticPaths = langPaths;
 const lang = langFromParam(Astro.params.lang);
 const strings = pickStrings(lang, ["finder", "common"]);
@@ -16,35 +16,62 @@ const popular = [...destinations]
   .slice(0, 6);
 ---
 <Base lang={lang} path="/" description={t(lang, "finder.home.subtitle")}>
-  <section class="pt-2 pb-4">
-    <h1 class="text-3xl font-extrabold leading-tight tracking-tight">{t(lang, "finder.home.title")}</h1>
-    <p class="mt-2 text-muted">{t(lang, "finder.home.subtitle")}</p>
+  <!-- Hero: full-bleed deep teal band on phones, rounded panel from sm up. Decorative SVG only (no images). -->
+  <section class:list={["hero-surface relative -mx-4 overflow-hidden px-5 pt-9 pb-20 text-white sm:mx-0 sm:rounded-3xl sm:px-10 sm:pt-14 sm:pb-24", lang === "en" ? "-mt-4 sm:mt-0" : ""]}>
+    <div aria-hidden="true" class="absolute top-7 right-6 size-12 rounded-full bg-accent shadow-[0_0_48px_18px_rgb(242_163_58/0.35)] sm:top-10 sm:right-12 sm:size-16"></div>
+    <svg aria-hidden="true" class="absolute inset-x-0 bottom-0 h-24 w-full sm:h-32" viewBox="0 0 400 120" preserveAspectRatio="none">
+      <path d="M0 78 C 50 52 90 66 130 54 S 210 28 260 50 S 350 40 400 52 V120 H0Z" fill="#0d5c63" opacity=".55" />
+      <path d="M0 98 C 70 76 120 92 190 80 S 320 70 400 84 V120 H0Z" fill="#072f35" opacity=".9" />
+      <path d="M24 104 C 90 88 150 100 214 86 S 316 66 352 60" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="1 6" vector-effect="non-scaling-stroke" />
+    </svg>
+    <h1 class="relative pr-14 text-[2.1rem] leading-[1.08] font-extrabold sm:pr-24 sm:text-5xl">{t(lang, "finder.home.title")}</h1>
+    <p class="relative mt-3 max-w-xl text-base text-white/85 sm:text-lg">{t(lang, "finder.home.subtitle")}</p>
   </section>
 
-  <Finder client:load lang={lang} strings={strings} cities={cities} />
+  <div class="relative z-10 -mt-12 sm:-mt-14 sm:px-6 [&>div>form:first-child]:shadow-lg [&>div>form:first-child]:ring-black/5">
+    <Finder client:load lang={lang} strings={strings} cities={cities} />
+  </div>
 
-  <ul class="mt-6 space-y-2 text-sm">
+  <ul class="mt-8 grid gap-2 sm:grid-cols-3">
     {["promise1", "promise2", "promise3"].map((k, i) => (
-      <li class="flex gap-2"><span aria-hidden="true">{["🤝", "💬", "📴"][i]}</span>{t(lang, `finder.home.${k}`)}</li>
+      <li class="flex items-start gap-3 rounded-2xl bg-surface/70 p-3 text-sm leading-snug ring-1 ring-line">
+        <span class="grid size-8 shrink-0 place-items-center rounded-full bg-brand-50 text-brand" aria-hidden="true">
+          <svg viewBox="0 0 24 24" class="size-[18px]" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            {i === 0 && <path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3zM9 12l2 2 4-4" />}
+            {i === 1 && <path d="M5 5h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-8l-4 3v-3H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM8.5 10.5l2 2 4-4" />}
+            {i === 2 && <path d="M12 4v10m0 0l-4-4m4 4l4-4M5 18h14" />}
+          </svg>
+        </span>
+        <span class="pt-1">{t(lang, `finder.home.${k}`)}</span>
+      </li>
     ))}
   </ul>
 
   <section class="mt-8" aria-labelledby="home-lw">
-    <a href={href("/long-weekends", lang)} class="block rounded-2xl bg-gradient-to-br from-orange-100 to-amber-50 p-4 ring-1 ring-orange-200 hover:ring-brand">
-      <h2 id="home-lw" class="text-lg font-bold">🗓️ {t(lang, "finder.home.lwTitle")}</h2>
-      <p class="mt-1 text-sm">{t(lang, "finder.home.lwBody")}</p>
-      <span class="mt-2 inline-block font-semibold text-brand-dark">{t(lang, "finder.home.lwCta")} →</span>
+    <a href={href("/long-weekends", lang)} class="group flex items-center gap-4 rounded-2xl bg-accent-50 p-4 ring-1 ring-accent-100 transition duration-200 hover:shadow-md hover:ring-accent sm:p-5">
+      <span class="grid size-12 shrink-0 place-items-center rounded-xl bg-accent text-ink shadow-sm" aria-hidden="true">
+        <svg viewBox="0 0 24 24" class="size-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17M8 14h2M14 14h2M8 17h2"/></svg>
+      </span>
+      <span class="min-w-0">
+        <h2 id="home-lw" class="text-lg font-bold">{t(lang, "finder.home.lwTitle")}</h2>
+        <span class="mt-0.5 block text-sm text-ink/80">{t(lang, "finder.home.lwBody")}</span>
+        <span class="mt-2 inline-flex items-center gap-1 text-sm font-bold text-brand-dark">{t(lang, "finder.home.lwCta")} <span aria-hidden="true" class="transition-transform duration-200 group-hover:translate-x-0.5">→</span></span>
+      </span>
     </a>
   </section>
 
-  <section class="mt-8" aria-labelledby="home-popular">
-    <h2 id="home-popular" class="mb-3 text-lg font-bold">{t(lang, "finder.home.popular")}</h2>
-    <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+  <section class="mt-10" aria-labelledby="home-popular">
+    <h2 id="home-popular" class="h-section mb-4">{t(lang, "finder.home.popular")}</h2>
+    <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">
       {popular.map((d) => (
         <li>
-          <a href={href(`/d/${d.id}`, lang)} class="block overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-stone-200 hover:ring-brand">
-            <img src={thumbUrl(d.photo?.url, 330)} alt="" loading="lazy" decoding="async" width="330" height="220" class="aspect-[3/2] w-full bg-stone-200 object-cover" />
-            <span class="block px-3 py-2 text-sm font-semibold leading-snug">{d.name}</span>
+          <a href={href(`/d/${d.id}`, lang)} class="group relative block aspect-[4/5] overflow-hidden rounded-2xl bg-brand-dark shadow-sm ring-1 ring-black/5 transition duration-200 hover:shadow-lg">
+            <img src={thumbUrl(d.photo?.url, 330)} alt="" loading="lazy" decoding="async" width="330" height="412" class="absolute inset-0 size-full object-cover transition-transform duration-200 group-hover:scale-[1.04]" />
+            <span class="photo-fade absolute inset-0" aria-hidden="true"></span>
+            <span class="absolute inset-x-0 bottom-0 p-3">
+              <span class="block text-base leading-tight font-bold text-white [overflow-wrap:anywhere]">{d.name}</span>
+              <span class="mt-0.5 block text-xs font-medium text-white/80">{STATE_NAMES[d.state] ?? d.state}</span>
+            </span>
           </a>
         </li>
       ))}

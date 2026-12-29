@@ -118,7 +118,7 @@ export default function NewPoll({ lang }: NewPollProps) {
         <div class="flex flex-wrap gap-3">
           <a
             href={path}
-            class="inline-flex min-h-11 items-center rounded-full bg-brand-dark px-5 font-semibold text-white hover:bg-orange-800"
+            class="inline-flex min-h-11 items-center rounded-full bg-brand-dark px-5 font-semibold text-white hover:bg-brand"
           >
             {t("vote.new.open")}
           </a>
@@ -219,7 +219,7 @@ export default function NewPoll({ lang }: NewPollProps) {
       <button
         type="submit"
         disabled={busy || known.length < 2 || (!!SITE_KEY && !captcha)}
-        class="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-brand-dark px-6 font-semibold text-white hover:bg-orange-800 disabled:cursor-not-allowed disabled:opacity-50"
+        class="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-brand-dark px-6 font-semibold text-white hover:bg-brand disabled:cursor-not-allowed disabled:opacity-50"
       >
         {busy ? t("vote.new.creating") : `🗳️ ${t("vote.new.create")}`}
       </button>

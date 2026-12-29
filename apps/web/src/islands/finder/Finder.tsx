@@ -304,7 +304,7 @@ export default function Finder({ lang, strings, cities }: FinderProps) {
 
         <button
           type="submit"
-          class="sticky bottom-3 min-h-14 w-full rounded-2xl bg-brand text-lg font-bold text-white shadow-lg hover:bg-brand-dark"
+          class="sticky bottom-3 min-h-14 w-full rounded-2xl bg-accent text-lg font-bold text-ink shadow-lg transition-colors hover:bg-accent-dark"
         >
           {t("finder.submit")} →
         </button>

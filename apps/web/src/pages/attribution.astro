@@ -2,7 +2,7 @@
 // Sources, licences and per-photo credits for every destination (required by CC BY-SA / ODbL).
 import Base from "../layouts/Base.astro";
 import { t } from "../i18n";
-import { destinations, REPO_URL } from "../lib/data";
+import { destinations } from "../lib/data";
 import { shortAuthor, thumbUrl } from "../lib/format";
 const lang = "en" as const;
 const sorted = [...destinations].sort((a, b) => a.name.localeCompare(b.name));
@@ -18,7 +18,6 @@ const sorted = [...destinations].sort((a, b) => a.name.localeCompare(b.name));
     <li><a class="underline" href="https://github.com/datameet/maps">{t(lang, "attr.outline")}</a></li>
     <li><a class="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">{t(lang, "attr.wiki")}</a></li>
     <li><a class="underline" href="https://dopt.gov.in/">{t(lang, "attr.holidays")}</a></li>
-    <li><a class="underline" href={REPO_URL}>{t(lang, "attr.code")}</a></li>
   </ul>
 
   <h2 class="mt-6 text-xl font-bold">{t(lang, "attr.photos")}</h2>
