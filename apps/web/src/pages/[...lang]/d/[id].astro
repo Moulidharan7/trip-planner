@@ -35,9 +35,9 @@ const cityNames = Object.fromEntries(cities.map((c) => [c.id, c.name]));
 const goodFor = GROUPS.filter((g) => d.fit[g] >= 4);
 const monthList = (ms: number[]) => ms.map((m) => MONTHS[lang][m - 1]).join(", ");
 const url = new URL(href(path, lang), Astro.site).toString();
-/** "2026-12-29" → "29 Dec 2026" (month in the page language). */
+/** "2026-12-29" → "29 Dec 2026" (English months: the badge text is English-only for now, hi/ta fall back). */
 const checkedDate = d.checkedOn
-  ? (([y, m, day]) => `${Number(day)} ${MONTHS[lang][Number(m) - 1]} ${y}`)(d.checkedOn.split("-"))
+  ? (([y, m, day]) => `${Number(day)} ${MONTHS.en[Number(m) - 1]} ${y}`)(d.checkedOn.split("-"))
   : "";
 
 const jsonLd = {
