@@ -36,7 +36,7 @@ export interface LongWeekendPlannerProps {
   year: number;
   holidays: Holiday[];
   cities: (CityOption & { state: string })[];
-  /** Absolute site origin used for share links before hydration (e.g. https://kahaan-chalein.pages.dev). */
+  /** Absolute site origin used for share links before hydration (e.g. https://trippick.kc-api.workers.dev). */
   site: string;
 }
 

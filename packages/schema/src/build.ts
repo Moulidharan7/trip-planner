@@ -8,7 +8,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
 import { z } from "zod";
-import { City, Destination, HolidayFile, type DataBundle } from "./index.ts";
+import { City, Destination, HolidayFile, StateCode as StateCodeSchema, type DataBundle } from "./index.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "../../..");
 const cur = join(root, "data/curated");
@@ -61,6 +61,17 @@ if (errors.length) {
   process.exit(1);
 }
 
+// places.json – every town/suburb for the origin picker (built by build-places.ts, committed)
+const PlaceRow = z.tuple([z.string().min(1), StateCodeSchema, z.number().min(6).max(37.5), z.number().min(68).max(97.5), z.enum(["t", "s"]), z.string()]);
+let places: { source: string; places: z.infer<typeof PlaceRow>[] } | undefined;
+try {
+  const r = z.object({ source: z.string(), places: z.array(PlaceRow).min(1000) }).safeParse(JSON.parse(readFileSync(join(cur, "places.json"), "utf8")));
+  if (r.success) places = r.data;
+  else errors.push(`places.json: ${r.error.issues.slice(0, 3).map((i) => `${i.path.join(".")} ${i.message}`).join("; ")}`);
+} catch (e) {
+  errors.push(`places.json: ${(e as Error).message}`);
+}
+
 const bundle: DataBundle = {
   version: new Date().toISOString().slice(0, 10),
   destinations,
@@ -72,5 +83,6 @@ if (!checkOnly) {
   const out = join(root, "data/generated");
   mkdirSync(out, { recursive: true });
   writeFileSync(join(out, "bundle.json"), JSON.stringify(bundle));
+  if (places) writeFileSync(join(out, "places.json"), JSON.stringify(places));
   console.log(`→ data/generated/bundle.json (${(JSON.stringify(bundle).length / 1024).toFixed(0)} KB)`);
 }

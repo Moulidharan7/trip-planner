@@ -10,7 +10,8 @@
     "validate": "tsx src/build.ts --check",
     "build-data": "tsx src/build.ts",
     "typecheck": "tsc --noEmit -p .",
-    "photos": "tsx src/fetch-photos.ts"
+    "photos": "tsx src/fetch-photos.ts",
+    "places": "tsx src/build-places.ts"
   },
   "dependencies": {
     "zod": "^3.25.0"

@@ -1,6 +1,6 @@
 # Worker hand-off – common rules (read first)
 
-You are one of several parallel workers building **Kahaan Chalein?**, an India trip-finder PWA, today.
+You are one of several parallel workers building **Trippick**, an India trip-finder PWA.
 The lead integrates all branches. Quality and a working result matter more than extra features.
 
 ## Read before coding

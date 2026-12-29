@@ -1,4 +1,4 @@
-# Kahaan Chalein? 🧭
+# Trippick 🧭
 
 **Where should we go?** Tell us your city, how many days you have and who's coming – we'll suggest where in
 India to go, how to fit it in and what to see. Free, honest, no bookings, works offline.

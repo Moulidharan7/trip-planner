@@ -55,7 +55,7 @@ export default function ShareBar(props: ShareBarProps) {
         url: safeOrigin(url),
       });
       if (cancelled || !blob) return;
-      const f = new File([blob], "kahaan-chalein.png", { type: "image/png" });
+      const f = new File([blob], "trippick.png", { type: "image/png" });
       try {
         if (navigator.canShare({ files: [f] })) setFile(f);
       } catch {

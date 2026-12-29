@@ -76,7 +76,7 @@
   "finder.submit": "Find trips",
   "finder.needCity": "Pick your starting city first.",
   "attr.title": "Sources & credits",
-  "attr.intro": "Kahaan Chalein? is built only on free and open data. Thank you to everyone who shares it.",
+  "attr.intro": "Trippick is built only on free and open data. Thank you to everyone who shares it.",
   "attr.sources": "Data sources",
   "attr.osm": "Map data © OpenStreetMap contributors, licensed under the Open Database Licence (ODbL).",
   "attr.tiles": "Map tiles: OpenFreeMap and OpenMapTiles, based on OpenStreetMap.",

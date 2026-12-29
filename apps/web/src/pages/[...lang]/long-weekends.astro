@@ -32,7 +32,7 @@ const onWeekend = gazetted.filter((h) => isWeekend(h.date)).length;
 const cityOptions = cities
   .map((c) => ({ id: c.id, name: c.name, state: c.state }))
   .sort((a, b) => a.name.localeCompare(b.name));
-const site = (Astro.site ?? new URL("https://kahaan-chalein.pages.dev")).origin;
+const site = (Astro.site ?? new URL("https://trippick.kc-api.workers.dev")).origin;
 
 const title = t(lang, "lw.seoTitle", { year });
 const description = t(lang, "lw.seoDesc", { year, natural: natural.length, hacks: hacks.length });

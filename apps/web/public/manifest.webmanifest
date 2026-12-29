@@ -1,6 +1,6 @@
 {
-  "name": "Kahaan Chalein? – India trip finder",
-  "short_name": "Kahaan Chalein",
+  "name": "Trippick – India trip finder",
+  "short_name": "Trippick",
   "description": "Where should we go? Trips that fit your days, group and season.",
   "start_url": "/?source=pwa",
   "scope": "/",

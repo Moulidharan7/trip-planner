@@ -12,7 +12,7 @@ import { parseDocument } from "yaml";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "../../..");
 const dir = join(root, "data/curated/destinations");
-const UA = "KahaanChalein/0.1 (https://github.com/Moulidharan7/trip-planner; open-source trip finder)";
+const UA = "Trippick/0.1 (https://github.com/Moulidharan7/trip-planner; open-source trip finder)";
 const force = process.argv.includes("--force");
 const FREE = /^(cc[ -]by|cc0|public domain|pd)/i;
 

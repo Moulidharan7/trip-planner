@@ -3,7 +3,7 @@
   //   - static site (apps/web/dist) as free static assets – works even if the API code fails
   //   - /api/* routes (group votes) handled by src/index.ts with D1
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "kahaan-chalein",
+  "name": "trippick",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-01",
   "observability": { "enabled": true },

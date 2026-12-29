@@ -17,7 +17,7 @@ const BANNER_H = 560;
 const PAD = 72;
 
 export interface CardLabels {
-  /** Brand name shown top-left, e.g. "Kahaan Chalein?" */
+  /** Brand name shown top-left, e.g. "Trippick" */
   brand: string;
   /** Footer line under the URL, e.g. "Free India trip finder". */
   tagline: string;

@@ -7,4 +7,6 @@ if (!existsSync(src)) {
 }
 mkdirSync(new URL("../public/data/", import.meta.url), { recursive: true });
 copyFileSync(src, new URL("../public/data/bundle.json", import.meta.url));
-console.log("copied bundle.json → public/data/");
+const places = new URL("../../../data/generated/places.json", import.meta.url);
+if (existsSync(places)) copyFileSync(places, new URL("../public/data/places.json", import.meta.url));
+console.log("copied bundle.json + places.json → public/data/");

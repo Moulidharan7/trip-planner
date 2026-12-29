@@ -1,6 +1,6 @@
 # India Trip Finder – Product & Build Plan (v3 · lean build on top of v2)
 
-> **Working name:** "Kahaan Chalein?" ("Where shall we go?") – placeholder, see §17.
+> **Name:** **Trippick** (chosen 29 Dec 2026, replaces the working name "Kahaan Chalein?"). Live at https://trippick.kc-api.workers.dev.
 > **One-liner:** Tell us your city, how many days you have and who's coming –
 > we'll tell you where in India to go, how to fit it in, and what to see. Free, honest, no booking push.
 
