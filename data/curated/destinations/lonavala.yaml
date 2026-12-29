@@ -1,0 +1,82 @@
+id: lonavala
+name: Lonavala & Khandala
+state: MH
+lat: 18.75
+lng: 73.41
+cat:
+  - hills
+interests:
+  - waterfalls
+  - trekking
+  - heritage
+fit:
+  family: 5
+  friends: 5
+  couple: 4
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+peak:
+  - 7
+  - 8
+  - 9
+highlights:
+  - months:
+      - 6
+      - 7
+      - 8
+      - 9
+    tag: monsoon
+    text: Monsoon waterfalls and green Sahyadris
+  - months:
+      - 5
+      - 6
+    tag: fireflies
+    text: Fireflies near Rajmachi
+closures: []
+days:
+  - 1
+  - 2
+budget: 1
+stayAltitudeM: 620
+remote: 0
+airport:
+  code: PNQ
+  name: Pune
+  driveHours: 1.5
+railhead:
+  code: LNL
+  name: Lonavala
+  driveHours: 0
+about: Classic weekend escape from Mumbai and Pune – forts, caves, lakes and chikki.
+places:
+  - name: Tiger's Leap
+    type: Viewpoint
+    desc: Cliff viewpoint with a sheer valley drop.
+  - name: Bhushi Dam
+    type: Lake
+    desc: Water flowing over steps – popular in the monsoon.
+  - name: Karla & Bhaja Caves
+    type: Heritage
+    desc: 2nd-century BC Buddhist rock-cut caves.
+  - name: Lohagad Fort
+    type: Adventure
+    desc: Easy fort trek with sweeping views.
+  - name: Pawna Lake
+    type: Experience
+    desc: Lakeside camping under the stars.
+  - name: Rajmachi
+    type: Adventure
+    desc: Trek to twin forts and a fireflies hotspot (May–June).
+source: https://en.wikipedia.org/wiki/Lonavala
+verified: false

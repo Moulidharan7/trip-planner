@@ -1,0 +1,71 @@
+id: yercaud
+name: Yercaud
+state: TN
+lat: 11.78
+lng: 78.21
+cat:
+  - hills
+interests:
+  - relax
+fit:
+  family: 5
+  friends: 3
+  couple: 4
+  solo: 2
+  kids: 5
+  seniors: 5
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+peak:
+  - 4
+  - 5
+highlights:
+  - months:
+      - 5
+    tag: festival
+    text: Summer Festival and Flower Show
+closures: []
+days:
+  - 1
+  - 2
+budget: 1
+stayAltitudeM: 1500
+remote: 0
+airport:
+  code: TRZ
+  name: Tiruchirappalli
+  driveHours: 3.5
+railhead:
+  code: SA
+  name: Salem
+  driveHours: 1
+about: A quiet, budget-friendly hill station in the Shevaroy Hills – perfect for a short family getaway.
+places:
+  - name: Yercaud Lake
+    type: Lake
+    desc: Boating in the heart of town.
+  - name: Lady's Seat
+    type: Viewpoint
+    desc: Views of the Salem plains and the ghat road's hairpin bends.
+  - name: Pagoda Point
+    type: Viewpoint
+    desc: Stone pyramids built by local tribes with great sunset views.
+  - name: Kiliyur Falls
+    type: Waterfall
+    desc: Seasonal 300 ft waterfall, best after the monsoon.
+  - name: Shevaroy Temple
+    type: Temple
+    desc: Cave temple on the highest point of Yercaud.
+  - name: Botanical Garden & Orchidarium
+    type: Garden
+    desc: Orchids and rare plants of the Eastern Ghats.
+source: https://en.wikipedia.org/wiki/Yercaud
+verified: false

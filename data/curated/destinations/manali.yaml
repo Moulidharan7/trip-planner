@@ -1,0 +1,94 @@
+id: manali
+name: Manali
+state: HP
+lat: 32.24
+lng: 77.19
+cat:
+  - hills
+interests:
+  - snow
+  - adventure
+  - trekking
+fit:
+  family: 5
+  friends: 5
+  couple: 5
+  solo: 5
+  kids: 4
+  seniors: 3
+best:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+peak:
+  - 5
+  - 6
+  - 12
+  - 1
+highlights:
+  - months:
+      - 12
+      - 1
+      - 2
+    tag: snow
+    text: Snow at Solang and Sissu
+  - months:
+      - 5
+      - 6
+    tag: clear-views
+    text: Rohtang Pass open with snowfields
+closures: []
+days:
+  - 3
+  - 5
+budget: 2
+stayAltitudeM: 2050
+remote: 0.5
+airport:
+  code: KUU
+  name: Bhuntar (Kullu)
+  driveHours: 1.5
+railhead:
+  code: CDG
+  name: Chandigarh
+  driveHours: 8
+about: Snow-capped peaks, adventure sports and the gateway to Lahaul through the Atal Tunnel.
+note: Rohtang Pass is open roughly May–Oct and needs a permit; Solang & Sissu offer snow in winter.
+permits: Rohtang Pass needs an online permit (seasonal, roughly May–Oct).
+places:
+  - name: Hadimba Devi Temple
+    type: Temple
+    desc: Pagoda-style wooden temple in a cedar forest.
+  - name: Old Manali
+    type: Culture
+    desc: Cafés, guesthouses and riverside walks.
+  - name: Solang Valley
+    type: Adventure
+    desc: Paragliding, ropeway, zorbing – and skiing in winter.
+  - name: Atal Tunnel & Sissu
+    type: Viewpoint
+    desc: 9 km tunnel to the snowy Lahaul valley and Sissu waterfall.
+  - name: Rohtang Pass
+    type: Viewpoint
+    desc: High pass (3,978 m) with snowfields – seasonal, permit required.
+  - name: Vashisht Hot Springs
+    type: Nature
+    desc: Natural sulphur springs and an ancient temple.
+  - name: Jogini Falls
+    type: Waterfall
+    desc: Short trek from Vashisht to a sacred waterfall.
+  - name: Naggar Castle
+    type: Heritage
+    desc: 15th-century castle and the Roerich art gallery.
+  - name: Mall Road
+    type: Shopping
+    desc: Shawls, woollens and local food.
+source: https://en.wikipedia.org/wiki/Manali,_Himachal_Pradesh
+verified: false

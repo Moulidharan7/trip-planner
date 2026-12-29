@@ -1,0 +1,76 @@
+id: auli
+name: Auli
+state: UK
+lat: 30.53
+lng: 79.57
+cat:
+  - hills
+interests:
+  - snow
+  - adventure
+  - trekking
+fit:
+  family: 4
+  friends: 5
+  couple: 4
+  solo: 4
+  kids: 3
+  seniors: 2
+best:
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+peak:
+  - 1
+  - 2
+  - 5
+  - 6
+highlights:
+  - months:
+      - 1
+      - 2
+      - 3
+    tag: skiing
+    text: Ski season on the Auli slopes
+closures: []
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 2800
+remote: 1
+airport:
+  code: DED
+  name: Dehradun
+  driveHours: 8
+railhead:
+  code: RKSH
+  name: Rishikesh
+  driveHours: 9
+about: India's premier ski destination with sweeping views of Nanda Devi.
+note: Skiing season is roughly January–March.
+places:
+  - name: Auli Ski Slopes
+    type: Adventure
+    desc: Skiing and snowboarding lessons for beginners.
+  - name: Auli Ropeway
+    type: Experience
+    desc: One of Asia's longest cable cars from Joshimath.
+  - name: Gorson Bugyal
+    type: Nature
+    desc: Alpine meadow trek through oak and conifer forests.
+  - name: Auli Artificial Lake
+    type: Lake
+    desc: One of the highest man-made lakes in the world.
+  - name: Nanda Devi Viewpoint
+    type: Viewpoint
+    desc: Unobstructed views of India's second-highest peak.
+  - name: Kuari Pass Trek
+    type: Adventure
+    desc: Popular multi-day trek with Himalayan panoramas.
+source: https://en.wikipedia.org/wiki/Auli,_India
+verified: false

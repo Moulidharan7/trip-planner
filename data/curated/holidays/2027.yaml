@@ -1,0 +1,78 @@
+year: 2027
+sources:
+  - name: "DoPT O.M. No. 12/2/2023-JCA dated 16.07.2026 – Holidays for Central Government offices, 2027"
+    url: "https://www.staffnews.in/2026/07/list-of-holidays-2027-to-be-observed-in-central-government-offices.html"
+note: >-
+  Central (gazetted + restricted) dates are from the DoPT list. Moon-dependent dates (Id, Muharram,
+  Milad) may shift. State entries are DRAFTS derived from festival dates in the DoPT restricted list and
+  fixed state days – replace with each state government's official 2027 notification when available.
+holidays:
+  # ---- Central gazetted (Delhi/New Delhi central offices) ----
+  - { date: "2027-01-26", name: Republic Day, kind: gazetted, scope: IN }
+  - { date: "2027-03-10", name: Id-ul-Fitr, kind: gazetted, scope: IN }
+  - { date: "2027-03-23", name: Holi, kind: gazetted, scope: IN }
+  - { date: "2027-03-26", name: Good Friday, kind: gazetted, scope: IN }
+  - { date: "2027-04-15", name: Ram Navami, kind: gazetted, scope: IN }
+  - { date: "2027-04-19", name: Mahavir Jayanti, kind: gazetted, scope: IN }
+  - { date: "2027-05-17", name: Id-ul-Zuha (Bakrid), kind: gazetted, scope: IN }
+  - { date: "2027-05-20", name: Buddha Purnima, kind: gazetted, scope: IN }
+  - { date: "2027-06-16", name: Muharram, kind: gazetted, scope: IN }
+  - { date: "2027-08-15", name: Independence Day, kind: gazetted, scope: IN }
+  - { date: "2027-08-25", name: Janmashtami, kind: gazetted, scope: IN }
+  - { date: "2027-10-02", name: Gandhi Jayanti, kind: gazetted, scope: IN }
+  - { date: "2027-10-09", name: Dussehra, kind: gazetted, scope: IN }
+  - { date: "2027-10-29", name: Diwali, kind: gazetted, scope: IN }
+  - { date: "2027-11-14", name: Guru Nanak Jayanti, kind: gazetted, scope: IN }
+  - { date: "2027-12-25", name: Christmas, kind: gazetted, scope: IN }
+  # ---- Central restricted (optional; shown as "optional holiday") ----
+  - { date: "2027-01-01", name: New Year's Day, kind: restricted, scope: IN }
+  - { date: "2027-01-14", name: Makar Sankranti, kind: restricted, scope: IN }
+  - { date: "2027-01-15", name: Pongal, kind: restricted, scope: IN }
+  - { date: "2027-02-11", name: Basant Panchami, kind: restricted, scope: IN }
+  - { date: "2027-03-06", name: Maha Shivratri, kind: restricted, scope: IN }
+  - { date: "2027-04-07", name: Ugadi / Gudi Padwa, kind: restricted, scope: IN }
+  - { date: "2027-04-14", name: Vaisakhi / Vishu / Tamil New Year, kind: restricted, scope: IN }
+  - { date: "2027-07-05", name: Rath Yatra, kind: restricted, scope: IN }
+  - { date: "2027-08-17", name: Raksha Bandhan, kind: restricted, scope: IN }
+  - { date: "2027-09-04", name: Ganesh Chaturthi, kind: restricted, scope: IN }
+  - { date: "2027-09-12", name: Onam, kind: restricted, scope: IN }
+  - { date: "2027-10-28", name: Naraka Chaturdasi, kind: restricted, scope: IN }
+  - { date: "2027-11-04", name: Chhath Puja, kind: restricted, scope: IN }
+  - { date: "2027-12-24", name: Christmas Eve, kind: restricted, scope: IN }
+  # ---- State drafts (8 launch-metro states) ----
+  # Tamil Nadu
+  - { date: "2027-01-15", name: Pongal, kind: state, scope: TN }
+  - { date: "2027-01-16", name: Thiruvalluvar Day, kind: state, scope: TN }
+  - { date: "2027-01-17", name: Uzhavar Thirunal, kind: state, scope: TN }
+  - { date: "2027-04-14", name: Tamil New Year, kind: state, scope: TN }
+  - { date: "2027-09-04", name: Vinayakar Chathurthi, kind: state, scope: TN }
+  - { date: "2027-10-08", name: Ayudha Pooja, kind: state, scope: TN }
+  - { date: "2027-10-28", name: Deepavali, kind: state, scope: TN }
+  # Karnataka
+  - { date: "2027-01-14", name: Makara Sankranti, kind: state, scope: KA }
+  - { date: "2027-04-07", name: Ugadi, kind: state, scope: KA }
+  - { date: "2027-05-01", name: May Day, kind: state, scope: KA }
+  - { date: "2027-09-04", name: Ganesh Chaturthi, kind: state, scope: KA }
+  - { date: "2027-10-08", name: Mahanavami / Ayudha Pooja, kind: state, scope: KA }
+  - { date: "2027-11-01", name: Kannada Rajyotsava, kind: state, scope: KA }
+  # Telangana
+  - { date: "2027-01-14", name: Sankranti, kind: state, scope: TG }
+  - { date: "2027-04-07", name: Ugadi, kind: state, scope: TG }
+  - { date: "2027-06-02", name: Telangana Formation Day, kind: state, scope: TG }
+  - { date: "2027-09-04", name: Vinayaka Chavithi, kind: state, scope: TG }
+  # Maharashtra
+  - { date: "2027-02-19", name: Chhatrapati Shivaji Maharaj Jayanti, kind: state, scope: MH }
+  - { date: "2027-04-07", name: Gudi Padwa, kind: state, scope: MH }
+  - { date: "2027-05-01", name: Maharashtra Day, kind: state, scope: MH }
+  - { date: "2027-09-04", name: Ganesh Chaturthi, kind: state, scope: MH }
+  # Delhi – follows the central list
+  # West Bengal
+  - { date: "2027-01-23", name: Netaji Jayanti, kind: state, scope: WB }
+  - { date: "2027-04-15", name: Bengali New Year, kind: state, scope: WB }
+  - { date: "2027-10-06", name: Durga Puja (Saptami), kind: state, scope: WB }
+  - { date: "2027-10-07", name: Durga Puja (Ashtami), kind: state, scope: WB }
+  - { date: "2027-10-08", name: Durga Puja (Navami), kind: state, scope: WB }
+  # Gujarat
+  - { date: "2027-01-14", name: Uttarayan, kind: state, scope: GJ }
+  - { date: "2027-05-01", name: Gujarat Sthapana Divas, kind: state, scope: GJ }
+  - { date: "2027-10-30", name: Gujarati New Year, kind: state, scope: GJ }

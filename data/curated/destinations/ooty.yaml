@@ -1,0 +1,81 @@
+id: ooty
+name: Ooty & Coonoor
+state: TN
+lat: 11.41
+lng: 76.7
+cat:
+  - hills
+interests:
+  - relax
+  - waterfalls
+fit:
+  family: 5
+  friends: 4
+  couple: 5
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+peak:
+  - 4
+  - 5
+  - 6
+  - 12
+highlights:
+  - months:
+      - 5
+    tag: blooms
+    text: Summer Flower Show at the Botanical Garden
+closures: []
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 2240
+remote: 0.5
+airport:
+  code: CJB
+  name: Coimbatore
+  driveHours: 3.5
+railhead:
+  code: MTP
+  name: Mettupalayam
+  driveHours: 1.5
+about: The 'Queen of the Nilgiris' – tea gardens, lakes, misty viewpoints and the UNESCO-listed toy train.
+note: December–January nights can drop close to 0°C; carry warm layers.
+places:
+  - name: Government Botanical Garden
+    type: Garden
+    desc: 55-acre terraced garden from 1848 with a fossilised tree trunk and rare plants.
+  - name: Ooty Lake
+    type: Lake
+    desc: Boating, horse rides and a mini-train along the lakeside.
+  - name: Doddabetta Peak
+    type: Viewpoint
+    desc: Highest point of the Nilgiris (2,637 m) with a telescope house.
+  - name: Nilgiri Mountain Railway
+    type: Experience
+    desc: UNESCO heritage toy train between Mettupalayam, Coonoor and Ooty.
+  - name: Pykara Lake & Falls
+    type: Waterfall
+    desc: Calm lake with speed-boating and a cascading waterfall nearby.
+  - name: Rose Garden
+    type: Garden
+    desc: One of India's largest rose gardens with thousands of varieties.
+  - name: Sim's Park & Dolphin's Nose, Coonoor
+    type: Viewpoint
+    desc: Botanical park and a dramatic viewpoint over Catherine Falls.
+  - name: Avalanche Lake
+    type: Lake
+    desc: Pristine, less-crowded lake surrounded by shola forest (forest-department trip).
+source: https://en.wikipedia.org/wiki/Ooty
+verified: false

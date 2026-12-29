@@ -1,0 +1,83 @@
+id: chikmagalur
+name: Chikmagalur
+state: KA
+lat: 13.32
+lng: 75.77
+cat:
+  - hills
+  - forest
+interests:
+  - trekking
+  - waterfalls
+  - heritage
+  - relax
+fit:
+  family: 4
+  friends: 5
+  couple: 5
+  solo: 4
+  kids: 4
+  seniors: 4
+best:
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 10
+  - 11
+  - 12
+  - 1
+highlights:
+  - months:
+      - 8
+      - 9
+      - 10
+    tag: waterfalls
+    text: Hebbe and Jhari falls at their best after the monsoon
+closures: []
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 1090
+remote: 0.5
+airport:
+  code: IXE
+  name: Mangaluru
+  driveHours: 3
+railhead:
+  code: DRU
+  name: Kadur
+  driveHours: 1
+about: Birthplace of coffee in India, with Karnataka's highest peak and lush Western Ghats trails.
+places:
+  - name: Mullayanagiri
+    type: Viewpoint
+    desc: Highest peak in Karnataka (1,930 m) – drive up and climb the last stretch.
+  - name: Baba Budangiri
+    type: Viewpoint
+    desc: Sacred hill range where coffee was first planted in India.
+  - name: Hebbe Falls
+    type: Waterfall
+    desc: Two-tier waterfall reached by jeep through coffee estates.
+  - name: Jhari (Buttermilk) Falls
+    type: Waterfall
+    desc: Milky white falls on an off-road jeep trail.
+  - name: Kudremukh National Park
+    type: Wildlife
+    desc: Rolling grasslands and shola forest – a popular trekking area.
+  - name: Belur & Halebidu
+    type: Heritage
+    desc: Exquisitely carved 12th-century Hoysala temples.
+  - name: Kalhatti Falls
+    type: Waterfall
+    desc: Waterfall beside an ancient Veerabhadra temple.
+  - name: Coffee Museum
+    type: Museum
+    desc: Learn about coffee from bean to cup.
+source: https://en.wikipedia.org/wiki/Chikmagalur
+verified: false

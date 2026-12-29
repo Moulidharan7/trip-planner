@@ -1,0 +1,58 @@
+---
+/**
+ * Base layout used by every page. Props: lang, title, description, (optional) image for og:image.
+ * Slots: default (main content).
+ */
+import "../styles/global.css";
+import { t, href, LANGS, LANG_NAMES, type Lang } from "../i18n";
+import { REPO_URL } from "../lib/data";
+
+interface Props { lang: Lang; title?: string; description?: string; image?: string; path?: string; }
+const { lang, title, description, image, path = "/" } = Astro.props;
+const fullTitle = title ? `${title} · ${t(lang, "app.name")}` : `${t(lang, "app.name")} – ${t(lang, "app.tagline")}`;
+const desc = description ?? t(lang, "app.tagline");
+const canonical = new URL(href(path, lang), Astro.site);
+const og = image ?? new URL("/og-default.png", Astro.site).toString();
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={canonical} />
+    {LANGS.map((l) => <link rel="alternate" hreflang={l} href={new URL(href(path, l), Astro.site)} />)}
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:image" content={og} />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#e8590c" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <slot name="head" />
+  </head>
+  <body class="min-h-dvh flex flex-col">
+    <header class="sticky top-0 z-20 bg-paper/95 backdrop-blur border-b border-stone-200">
+      <nav class="mx-auto max-w-3xl flex items-center gap-3 px-4 h-14">
+        <a href={href("/", lang)} class="font-bold text-lg text-brand">{t(lang, "app.name")}</a>
+        <a href={href("/long-weekends", lang)} class="ml-auto text-sm">{t(lang, "nav.longWeekends")}</a>
+        <a href={href("/saved", lang)} class="text-sm">{t(lang, "nav.saved")}</a>
+        <select aria-label="Language" class="text-sm bg-transparent" onchange="location.href=this.value">
+          {LANGS.map((l) => <option value={href(path, l)} selected={l === lang}>{LANG_NAMES[l]}</option>)}
+        </select>
+      </nav>
+    </header>
+    <main class="mx-auto w-full max-w-3xl flex-1 px-4 py-4">
+      {lang !== "en" && <p class="mb-3 text-xs text-muted">{t(lang, "common.betaTranslation")}</p>}
+      <slot />
+    </main>
+    <footer class="mx-auto w-full max-w-3xl px-4 py-6 text-xs text-muted space-y-2 border-t border-stone-200">
+      <p>{t(lang, "footer.disclaimer")}</p>
+      <p>{t(lang, "footer.attribution")} <a class="underline" href="/attribution">/attribution</a></p>
+      <p><a class="underline" href={`${REPO_URL}/issues/new`}>{t(lang, "footer.report")}</a> · <a class="underline" href={REPO_URL}>{t(lang, "footer.github")}</a></p>
+    </footer>
+  </body>
+</html>

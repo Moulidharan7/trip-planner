@@ -1,0 +1,25 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# deps & builds
+node_modules/
+dist/
+.astro/
+.wrangler/
+coverage/
+*.tsbuildinfo
+
+# secrets – never commit
+.env
+.env.*
+.dev.vars
+*.pem
+
+# generated data (rebuilt from data/curated by `pnpm data`)
+data/generated/
+
+# large raw downloads
+data/raw/
+*.osm.pbf

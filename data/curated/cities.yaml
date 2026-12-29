@@ -1,0 +1,42 @@
+# Origin cities. metro: true = one of the 8 launch metros (curated nearby getaways + SEO pages).
+# Coordinates: city centre, 2 decimals. airport: nearest commercial airport (IATA).
+- { id: bengaluru, name: Bengaluru, state: KA, lat: 12.97, lng: 77.59, airport: BLR, metro: true, aliases: [bangalore, blr] }
+- { id: chennai, name: Chennai, state: TN, lat: 13.08, lng: 80.27, airport: MAA, metro: true, aliases: [madras] }
+- { id: hyderabad, name: Hyderabad, state: TG, lat: 17.39, lng: 78.49, airport: HYD, metro: true, aliases: [hyd, secunderabad] }
+- { id: mumbai, name: Mumbai, state: MH, lat: 19.08, lng: 72.88, airport: BOM, metro: true, aliases: [bombay, navi mumbai, thane] }
+- { id: pune, name: Pune, state: MH, lat: 18.52, lng: 73.86, airport: PNQ, metro: true, aliases: [poona] }
+- { id: delhi, name: Delhi NCR, state: DL, lat: 28.61, lng: 77.21, airport: DEL, metro: true, aliases: [new delhi, gurgaon, gurugram, noida, ncr, dilli] }
+- { id: kolkata, name: Kolkata, state: WB, lat: 22.57, lng: 88.36, airport: CCU, metro: true, aliases: [calcutta] }
+- { id: ahmedabad, name: Ahmedabad, state: GJ, lat: 23.02, lng: 72.57, airport: AMD, metro: true, aliases: [amdavad, gandhinagar] }
+- { id: kochi, name: Kochi, state: KL, lat: 9.93, lng: 76.27, airport: COK, aliases: [cochin, ernakulam] }
+- { id: coimbatore, name: Coimbatore, state: TN, lat: 11.02, lng: 76.96, airport: CJB, aliases: [kovai] }
+- { id: madurai, name: Madurai, state: TN, lat: 9.93, lng: 78.12, airport: IXM }
+- { id: tiruchirappalli, name: Tiruchirappalli, state: TN, lat: 10.79, lng: 78.70, airport: TRZ, aliases: [trichy] }
+- { id: mysuru, name: Mysuru, state: KA, lat: 12.30, lng: 76.64, airport: BLR, aliases: [mysore] }
+- { id: mangaluru, name: Mangaluru, state: KA, lat: 12.91, lng: 74.86, airport: IXE, aliases: [mangalore] }
+- { id: hubballi, name: Hubballi, state: KA, lat: 15.36, lng: 75.12, airport: HBX, aliases: [hubli, dharwad] }
+- { id: thiruvananthapuram, name: Thiruvananthapuram, state: KL, lat: 8.52, lng: 76.94, airport: TRV, aliases: [trivandrum] }
+- { id: kozhikode, name: Kozhikode, state: KL, lat: 11.26, lng: 75.78, airport: CCJ, aliases: [calicut] }
+- { id: visakhapatnam, name: Visakhapatnam, state: AP, lat: 17.69, lng: 83.22, airport: VTZ, aliases: [vizag] }
+- { id: vijayawada, name: Vijayawada, state: AP, lat: 16.51, lng: 80.65, airport: VGA }
+- { id: panaji, name: Panaji (Goa), state: GA, lat: 15.50, lng: 73.83, airport: GOI, aliases: [goa, panjim] }
+- { id: nashik, name: Nashik, state: MH, lat: 20.00, lng: 73.79, airport: ISK }
+- { id: nagpur, name: Nagpur, state: MH, lat: 21.15, lng: 79.09, airport: NAG }
+- { id: surat, name: Surat, state: GJ, lat: 21.17, lng: 72.83, airport: STV }
+- { id: vadodara, name: Vadodara, state: GJ, lat: 22.31, lng: 73.18, airport: BDQ, aliases: [baroda] }
+- { id: indore, name: Indore, state: MP, lat: 22.72, lng: 75.86, airport: IDR }
+- { id: bhopal, name: Bhopal, state: MP, lat: 23.26, lng: 77.41, airport: BHO }
+- { id: raipur, name: Raipur, state: CG, lat: 21.25, lng: 81.63, airport: RPR }
+- { id: jaipur, name: Jaipur, state: RJ, lat: 26.91, lng: 75.79, airport: JAI }
+- { id: agra, name: Agra, state: UP, lat: 27.18, lng: 78.01, airport: AGR }
+- { id: lucknow, name: Lucknow, state: UP, lat: 26.85, lng: 80.95, airport: LKO }
+- { id: kanpur, name: Kanpur, state: UP, lat: 26.45, lng: 80.33, airport: LKO }
+- { id: varanasi, name: Varanasi, state: UP, lat: 25.32, lng: 82.97, airport: VNS, aliases: [banaras, kashi] }
+- { id: chandigarh, name: Chandigarh, state: CH, lat: 30.73, lng: 76.78, airport: IXC, aliases: [mohali, panchkula] }
+- { id: dehradun, name: Dehradun, state: UK, lat: 30.32, lng: 78.03, airport: DED }
+- { id: amritsar, name: Amritsar, state: PB, lat: 31.63, lng: 74.87, airport: ATQ }
+- { id: jammu, name: Jammu, state: JK, lat: 32.73, lng: 74.86, airport: IXJ }
+- { id: patna, name: Patna, state: BR, lat: 25.59, lng: 85.14, airport: PAT }
+- { id: ranchi, name: Ranchi, state: JH, lat: 23.34, lng: 85.31, airport: IXR }
+- { id: bhubaneswar, name: Bhubaneswar, state: OR, lat: 20.30, lng: 85.82, airport: BBI }
+- { id: guwahati, name: Guwahati, state: AS, lat: 26.14, lng: 91.74, airport: GAU }

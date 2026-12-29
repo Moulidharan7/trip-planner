@@ -1,0 +1,19 @@
+{
+  "name": "@kc/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": { "hono": "^4.10.0" },
+  "devDependencies": {
+    "wrangler": "^4.50.0",
+    "@cloudflare/workers-types": "^4.20251201.0",
+    "vitest": "^4.1.0",
+    "typescript": "^5.7.0"
+  }
+}

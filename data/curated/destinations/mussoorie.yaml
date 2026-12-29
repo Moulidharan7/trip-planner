@@ -1,0 +1,78 @@
+id: mussoorie
+name: Mussoorie & Landour
+state: UK
+lat: 30.46
+lng: 78.07
+cat:
+  - hills
+interests:
+  - relax
+  - heritage
+fit:
+  family: 5
+  friends: 4
+  couple: 5
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 9
+  - 10
+  - 11
+  - 12
+peak:
+  - 5
+  - 6
+  - 12
+highlights:
+  - months:
+      - 1
+    tag: snow
+    text: Occasional snowfall in Landour
+closures: []
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 2000
+remote: 0
+airport:
+  code: DED
+  name: Dehradun
+  driveHours: 2
+railhead:
+  code: DDN
+  name: Dehradun
+  driveHours: 1.5
+about: The 'Queen of the Hills' – colonial charm, Himalayan views and quaint Landour lanes.
+places:
+  - name: Mall Road
+    type: Shopping
+    desc: Bustling promenade with shops and eateries.
+  - name: Kempty Falls
+    type: Waterfall
+    desc: Popular waterfall with bathing pools.
+  - name: Gun Hill
+    type: Viewpoint
+    desc: Ropeway to the second-highest point with Himalayan views.
+  - name: Lal Tibba
+    type: Viewpoint
+    desc: Highest point in Landour – views of Bandarpunch and Kedarnath peaks.
+  - name: Camel's Back Road
+    type: Nature
+    desc: 3 km walking road around a camel-shaped rock.
+  - name: Landour
+    type: Culture
+    desc: Cantonment town of bakeries, old churches and Ruskin Bond's home.
+  - name: George Everest's House
+    type: Heritage
+    desc: Restored home of the surveyor with ridge views.
+  - name: Company Garden
+    type: Garden
+    desc: Flower gardens with an artificial lake.
+source: https://en.wikipedia.org/wiki/Mussoorie
+verified: false

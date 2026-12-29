@@ -1,0 +1,80 @@
+id: wayanad
+name: Wayanad
+state: KL
+lat: 11.69
+lng: 76.13
+cat:
+  - hills
+  - forest
+interests:
+  - wildlife
+  - trekking
+  - waterfalls
+  - heritage
+fit:
+  family: 5
+  friends: 5
+  couple: 4
+  solo: 4
+  kids: 5
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+peak:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 4
+  - 5
+highlights: []
+closures: []
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 780
+remote: 0.5
+airport:
+  code: CCJ
+  name: Kozhikode
+  driveHours: 2.5
+railhead:
+  code: CLT
+  name: Kozhikode
+  driveHours: 2.5
+about: Green highlands with prehistoric caves, a heart-shaped lake, dams and wildlife sanctuaries.
+places:
+  - name: Edakkal Caves
+    type: Heritage
+    desc: Natural caves with Neolithic rock engravings.
+  - name: Banasura Sagar Dam
+    type: Lake
+    desc: India's largest earth dam with speed boats and islands.
+  - name: Chembra Peak
+    type: Adventure
+    desc: Trek to a heart-shaped lake (permit required).
+  - name: Soochipara Falls
+    type: Waterfall
+    desc: Three-tiered waterfall surrounded by forest.
+  - name: Pookode Lake
+    type: Lake
+    desc: Freshwater lake with pedal boats among evergreen forests.
+  - name: Muthanga Wildlife Sanctuary
+    type: Wildlife
+    desc: Jeep safari to spot elephants, deer and bison.
+  - name: Kuruva Island
+    type: Nature
+    desc: River islands explored on bamboo rafts.
+  - name: Thirunelli Temple
+    type: Temple
+    desc: Ancient Vishnu temple in the Brahmagiri forests.
+source: https://en.wikipedia.org/wiki/Wayanad_district
+verified: false

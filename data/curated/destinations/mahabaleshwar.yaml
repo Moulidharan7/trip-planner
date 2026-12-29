@@ -1,0 +1,86 @@
+id: mahabaleshwar
+name: Mahabaleshwar & Panchgani
+state: MH
+lat: 17.92
+lng: 73.66
+cat:
+  - hills
+interests:
+  - relax
+  - food
+  - heritage
+fit:
+  family: 5
+  friends: 4
+  couple: 5
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+peak:
+  - 4
+  - 5
+  - 10
+  - 11
+  - 12
+highlights:
+  - months:
+      - 12
+      - 1
+      - 2
+      - 3
+    tag: festival
+    text: Strawberry season
+closures:
+  - months:
+      - 7
+      - 8
+    reason: Very heavy monsoon rain; many viewpoints shut
+    hard: false
+days:
+  - 2
+  - 2
+budget: 2
+stayAltitudeM: 1350
+remote: 0
+airport:
+  code: PNQ
+  name: Pune
+  driveHours: 3
+railhead:
+  code: PUNE
+  name: Pune
+  driveHours: 3
+about: Strawberry farms, valley viewpoints and Maratha forts in the Sahyadris.
+places:
+  - name: Venna Lake
+    type: Lake
+    desc: Boating and horse rides.
+  - name: Arthur's Seat
+    type: Viewpoint
+    desc: "'Queen of all points' over the Savitri valley."
+  - name: Mapro Garden
+    type: Food
+    desc: Strawberry products, fresh cream and sandwiches.
+  - name: Pratapgad Fort
+    type: Heritage
+    desc: Fort of Shivaji Maharaj's famous battle.
+  - name: Table Land, Panchgani
+    type: Viewpoint
+    desc: Second-longest volcanic plateau in Asia.
+  - name: Lingmala Falls
+    type: Waterfall
+    desc: 600 ft waterfall, best after the monsoon.
+  - name: Elephant's Head Point
+    type: Viewpoint
+    desc: Cliff shaped like an elephant's head.
+source: https://en.wikipedia.org/wiki/Mahabaleshwar
+verified: false

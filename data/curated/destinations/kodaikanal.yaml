@@ -1,0 +1,77 @@
+id: kodaikanal
+name: Kodaikanal
+state: TN
+lat: 10.24
+lng: 77.49
+cat:
+  - hills
+interests:
+  - relax
+  - trekking
+fit:
+  family: 5
+  friends: 4
+  couple: 5
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+peak:
+  - 4
+  - 5
+  - 6
+  - 12
+highlights: []
+closures: []
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 2130
+remote: 0.5
+airport:
+  code: IXM
+  name: Madurai
+  driveHours: 3.5
+railhead:
+  code: KQN
+  name: Kodai Road
+  driveHours: 2.5
+about: The 'Princess of Hill Stations' – a star-shaped lake, pine forests and cliff-side walks in the Palani Hills.
+places:
+  - name: Kodai Lake
+    type: Lake
+    desc: Star-shaped lake – go boating or cycle the 5 km lakeside loop.
+  - name: Coaker's Walk
+    type: Viewpoint
+    desc: 1 km paved path along the cliff with valley views.
+  - name: Pillar Rocks
+    type: Viewpoint
+    desc: Three 120 m granite pillars rising out of the valley.
+  - name: Guna Caves (Devil's Kitchen)
+    type: Nature
+    desc: Deep caves between boulders, made famous by films.
+  - name: Bryant Park
+    type: Garden
+    desc: Lakeside botanical park with a large glasshouse.
+  - name: Berijam Lake
+    type: Lake
+    desc: Quiet forest lake reached with a forest-department permit.
+  - name: Silver Cascade Falls
+    type: Waterfall
+    desc: 180 ft waterfall on the ghat road into town.
+  - name: Pine Forest
+    type: Nature
+    desc: Tall pine plantations, great for photos and short walks.
+source: https://en.wikipedia.org/wiki/Kodaikanal
+verified: false

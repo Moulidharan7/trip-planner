@@ -1,0 +1,83 @@
+id: ladakh
+name: Leh–Ladakh
+state: LA
+lat: 34.15
+lng: 77.58
+cat:
+  - hills
+interests:
+  - adventure
+  - heritage
+fit:
+  family: 3
+  friends: 5
+  couple: 4
+  solo: 5
+  kids: 1
+  seniors: 1
+best:
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+peak:
+  - 6
+  - 7
+  - 8
+highlights:
+  - months:
+      - 6
+      - 7
+    tag: festival
+    text: Hemis Festival at Hemis Monastery
+closures:
+  - months:
+      - 11
+      - 12
+      - 1
+      - 2
+      - 3
+      - 4
+    reason: Road passes closed; extreme cold
+    hard: true
+days:
+  - 6
+  - 8
+budget: 3
+stayAltitudeM: 3500
+remote: 1
+airport:
+  code: IXL
+  name: Leh
+  driveHours: 0.2
+about: High-altitude desert of monasteries, turquoise lakes and the world's highest motorable passes.
+note: Plan a full day of acclimatisation in Leh. Most passes close in winter (Nov–Apr).
+permits: Inner Line Permit needed for Nubra, Pangong and Tso Moriri (online).
+places:
+  - name: Shanti Stupa
+    type: Viewpoint
+    desc: White stupa with panoramic views over Leh.
+  - name: Leh Palace
+    type: Heritage
+    desc: 17th-century nine-storey royal palace.
+  - name: Pangong Tso
+    type: Lake
+    desc: 134 km long high-altitude lake that changes colour.
+  - name: Nubra Valley via Khardung La
+    type: Nature
+    desc: Sand dunes, Bactrian camels and Diskit Monastery.
+  - name: Thiksey Monastery
+    type: Culture
+    desc: Monastery resembling the Potala Palace.
+  - name: Magnetic Hill
+    type: Experience
+    desc: Optical-illusion slope on the Leh–Kargil road.
+  - name: Hemis Monastery
+    type: Culture
+    desc: Largest monastery in Ladakh.
+  - name: Tso Moriri
+    type: Lake
+    desc: Remote, pristine lake in the Changthang plateau.
+source: https://en.wikipedia.org/wiki/Leh
+verified: false

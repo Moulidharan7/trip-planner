@@ -1,0 +1,88 @@
+id: shillong
+name: Shillong & Cherrapunji
+state: ML
+lat: 25.57
+lng: 91.88
+cat:
+  - hills
+  - forest
+interests:
+  - waterfalls
+  - adventure
+  - relax
+fit:
+  family: 5
+  friends: 5
+  couple: 5
+  solo: 4
+  kids: 4
+  seniors: 3
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+peak:
+  - 10
+  - 11
+  - 12
+  - 4
+  - 5
+highlights:
+  - months:
+      - 6
+      - 7
+      - 8
+      - 9
+    tag: waterfalls
+    text: Cherrapunji falls at full power in the monsoon
+  - months:
+      - 11
+    tag: blooms
+    text: Cherry blossoms in Shillong
+closures: []
+days:
+  - 3
+  - 4
+budget: 2
+stayAltitudeM: 1500
+remote: 0.5
+airport:
+  code: GAU
+  name: Guwahati
+  driveHours: 3
+railhead:
+  code: GHY
+  name: Guwahati
+  driveHours: 3
+about: The 'Abode of Clouds' – living root bridges, crystal rivers and some of India's tallest waterfalls.
+places:
+  - name: Umiam Lake
+    type: Lake
+    desc: Huge reservoir with water sports on the way into Shillong.
+  - name: Shillong Peak
+    type: Viewpoint
+    desc: Highest point in Shillong with city views.
+  - name: Elephant Falls
+    type: Waterfall
+    desc: Three-tiered waterfall near the city.
+  - name: Double Decker Living Root Bridge
+    type: Nature
+    desc: Two-level bridge of rubber-tree roots in Nongriat (3,500 steps).
+  - name: Nohkalikai Falls
+    type: Waterfall
+    desc: India's tallest plunge waterfall, near Cherrapunji.
+  - name: Mawlynnong
+    type: Culture
+    desc: Often called the cleanest village in Asia.
+  - name: Dawki – Umngot River
+    type: Nature
+    desc: Boat on water so clear the boats seem to float.
+  - name: Mawsmai Cave
+    type: Nature
+    desc: Lit limestone cave with stalactites.
+source: https://en.wikipedia.org/wiki/Shillong
+verified: false

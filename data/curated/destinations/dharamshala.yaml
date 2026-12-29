@@ -1,0 +1,76 @@
+id: dharamshala
+name: Dharamshala & McLeod Ganj
+state: HP
+lat: 32.22
+lng: 76.32
+cat:
+  - hills
+  - forest
+interests:
+  - trekking
+  - heritage
+  - relax
+fit:
+  family: 4
+  friends: 5
+  couple: 4
+  solo: 5
+  kids: 4
+  seniors: 3
+best:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 9
+  - 10
+  - 11
+  - 12
+peak:
+  - 5
+  - 6
+  - 10
+highlights: []
+closures: []
+days:
+  - 2
+  - 4
+budget: 1
+stayAltitudeM: 2080
+remote: 0.5
+airport:
+  code: DHM
+  name: Gaggal (Kangra)
+  driveHours: 0.5
+railhead:
+  code: PTK
+  name: Pathankot
+  driveHours: 3
+about: "'Little Lhasa' – Tibetan culture, monasteries and Dhauladhar treks."
+places:
+  - name: Tsuglagkhang (Dalai Lama Temple)
+    type: Culture
+    desc: Main temple complex of the Dalai Lama.
+  - name: Bhagsu Falls & Temple
+    type: Waterfall
+    desc: Short walk to a waterfall past an old Shiva temple.
+  - name: Triund Trek
+    type: Adventure
+    desc: 9 km trek to a ridge facing the Dhauladhar range.
+  - name: Dharamkot
+    type: Culture
+    desc: Hippie village of cafés and yoga retreats.
+  - name: Naddi Viewpoint
+    type: Viewpoint
+    desc: Sunset over the Dhauladhar and Kangra valley.
+  - name: HPCA Stadium
+    type: Experience
+    desc: One of the world's most scenic cricket stadiums.
+  - name: Norbulingka Institute
+    type: Culture
+    desc: Tibetan art, crafts and Japanese-style gardens.
+  - name: Kangra Fort
+    type: Heritage
+    desc: One of India's oldest forts, about 20 km away.
+source: https://en.wikipedia.org/wiki/McLeod_Ganj
+verified: false

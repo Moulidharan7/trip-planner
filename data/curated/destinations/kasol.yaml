@@ -1,0 +1,69 @@
+id: kasol
+name: Kasol & Parvati Valley
+state: HP
+lat: 32.01
+lng: 77.31
+cat:
+  - hills
+  - forest
+interests:
+  - trekking
+  - relax
+  - nightlife
+fit:
+  family: 2
+  friends: 5
+  couple: 3
+  solo: 5
+  kids: 2
+  seniors: 1
+best:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 9
+  - 10
+  - 11
+peak:
+  - 5
+  - 6
+  - 10
+highlights: []
+closures: []
+days:
+  - 2
+  - 4
+budget: 1
+stayAltitudeM: 1580
+remote: 0.5
+airport:
+  code: KUU
+  name: Bhuntar (Kullu)
+  driveHours: 1
+railhead:
+  code: CDG
+  name: Chandigarh
+  driveHours: 7
+about: Backpacker favourite on the Parvati river – cafés, pine forests and classic Himalayan treks.
+places:
+  - name: Kasol Village
+    type: Culture
+    desc: Riverside cafés and a laid-back backpacker vibe.
+  - name: Manikaran Sahib
+    type: Temple
+    desc: Gurudwara and temple beside natural hot springs.
+  - name: Kheerganga Trek
+    type: Adventure
+    desc: 12 km trek to a meadow with a hot-spring pool.
+  - name: Tosh Village
+    type: Viewpoint
+    desc: Mountain village at the end of the valley with glacier views.
+  - name: Chalal Trek
+    type: Adventure
+    desc: Easy 30-minute forest walk along the river.
+  - name: Pulga & Fairy Forest
+    type: Nature
+    desc: Quiet village beside an enchanting pine forest.
+source: https://en.wikipedia.org/wiki/Kasol
+verified: false

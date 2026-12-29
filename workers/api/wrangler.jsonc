@@ -1,0 +1,12 @@
+{
+  // Live API: group votes (D1). Weather etc. can be added later. The site works without this Worker.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kahaan-chalein-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "vars": { "ALLOWED_ORIGINS": "https://kahaan-chalein.pages.dev,http://localhost:4321" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "kahaan-chalein", "database_id": "TO_BE_FILLED_BY_LEAD", "migrations_dir": "migrations" }
+  ]
+}

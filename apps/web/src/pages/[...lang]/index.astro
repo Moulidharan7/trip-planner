@@ -1,0 +1,12 @@
+---
+// Home page. The search island (3-tap finder) is added by the web-core worker.
+import Base from "../../layouts/Base.astro";
+import { langFromParam, langPaths, t } from "../../i18n";
+import { destinations } from "../../lib/data";
+export const getStaticPaths = langPaths;
+const lang = langFromParam(Astro.params.lang);
+---
+<Base lang={lang} path="/">
+  <h1 class="text-2xl font-bold">{t(lang, "app.tagline")}</h1>
+  <p class="mt-2 text-muted">{destinations.length} destinations</p>
+</Base>

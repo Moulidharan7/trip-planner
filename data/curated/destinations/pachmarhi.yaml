@@ -1,0 +1,80 @@
+id: pachmarhi
+name: Pachmarhi
+state: MP
+lat: 22.47
+lng: 78.43
+cat:
+  - hills
+  - forest
+interests:
+  - waterfalls
+  - wildlife
+  - trekking
+fit:
+  family: 5
+  friends: 4
+  couple: 4
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+peak:
+  - 5
+  - 6
+  - 12
+highlights: []
+closures:
+  - months:
+      - 7
+      - 8
+      - 9
+    reason: Satpura safari zones closed in the monsoon
+    hard: false
+days:
+  - 2
+  - 3
+budget: 1
+stayAltitudeM: 1070
+remote: 0.5
+airport:
+  code: BHO
+  name: Bhopal
+  driveHours: 5
+railhead:
+  code: PPI
+  name: Pipariya
+  driveHours: 1.5
+about: The 'Queen of Satpura' – waterfalls, caves and forest in central India's only hill station.
+places:
+  - name: Bee Falls
+    type: Waterfall
+    desc: Popular waterfall with natural pools.
+  - name: Pandav Caves
+    type: Heritage
+    desc: Five ancient rock-cut caves.
+  - name: Dhoopgarh
+    type: Viewpoint
+    desc: Highest point of the Satpura range – famous sunsets.
+  - name: Jata Shankar Caves
+    type: Temple
+    desc: Cave shrine with a natural Shivling.
+  - name: Apsara Vihar
+    type: Waterfall
+    desc: Shallow pool beneath a waterfall – family friendly.
+  - name: Satpura National Park Safari
+    type: Wildlife
+    desc: Jeep safari for leopards, bison and birds.
+  - name: Duchess Falls
+    type: Waterfall
+    desc: Trek through forest to a three-tiered fall.
+source: https://en.wikipedia.org/wiki/Pachmarhi
+verified: false

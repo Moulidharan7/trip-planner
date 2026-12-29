@@ -1,0 +1,79 @@
+id: darjeeling
+name: Darjeeling
+state: WB
+lat: 27.04
+lng: 88.26
+cat:
+  - hills
+interests:
+  - relax
+  - heritage
+  - food
+fit:
+  family: 5
+  friends: 4
+  couple: 5
+  solo: 4
+  kids: 5
+  seniors: 4
+best:
+  - 3
+  - 4
+  - 5
+  - 10
+  - 11
+  - 12
+peak:
+  - 4
+  - 5
+  - 10
+  - 11
+highlights:
+  - months:
+      - 10
+      - 11
+    tag: clear-views
+    text: Clearest Kanchenjunga views from Tiger Hill
+closures: []
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 2040
+remote: 0.5
+airport:
+  code: IXB
+  name: Bagdogra
+  driveHours: 3
+railhead:
+  code: NJP
+  name: New Jalpaiguri
+  driveHours: 3
+about: World-famous tea, the toy train and sunrise views of Kanchenjunga.
+places:
+  - name: Tiger Hill Sunrise
+    type: Viewpoint
+    desc: Sunrise over Kanchenjunga (and Everest on clear days).
+  - name: Darjeeling Himalayan Railway
+    type: Experience
+    desc: UNESCO heritage toy train joyride.
+  - name: Batasia Loop
+    type: Viewpoint
+    desc: Spiral railway loop with a war memorial and garden.
+  - name: Padmaja Naidu Zoo & HMI
+    type: Museum
+    desc: Red pandas, snow leopards and the Himalayan Mountaineering Institute.
+  - name: Happy Valley Tea Estate
+    type: Experience
+    desc: Tour a tea factory and taste Darjeeling tea.
+  - name: Peace Pagoda
+    type: Culture
+    desc: Japanese Buddhist stupa with valley views.
+  - name: Ghoom Monastery
+    type: Culture
+    desc: Monastery with a 15 ft Maitreya Buddha.
+  - name: Chowrasta & Mall
+    type: Shopping
+    desc: Town square for strolls, momos and shopping.
+source: https://en.wikipedia.org/wiki/Darjeeling
+verified: false

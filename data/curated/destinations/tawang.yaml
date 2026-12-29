@@ -1,0 +1,70 @@
+id: tawang
+name: Tawang
+state: AR
+lat: 27.59
+lng: 91.86
+cat:
+  - hills
+interests:
+  - snow
+  - heritage
+  - adventure
+fit:
+  family: 3
+  friends: 5
+  couple: 4
+  solo: 5
+  kids: 2
+  seniors: 2
+best:
+  - 3
+  - 4
+  - 5
+  - 9
+  - 10
+peak:
+  - 4
+  - 5
+  - 10
+highlights:
+  - months:
+      - 12
+      - 1
+      - 2
+    tag: snow
+    text: Snow at Sela Pass
+closures: []
+days:
+  - 4
+  - 6
+budget: 2
+stayAltitudeM: 3050
+remote: 1
+airport:
+  code: TEZ
+  name: Tezpur
+  driveHours: 9
+about: Remote Himalayan town with India's largest monastery and dramatic high passes.
+note: Indian nationals need an Inner Line Permit; Sela Pass can be snowbound in winter.
+permits: Inner Line Permit required for Indian nationals (online).
+places:
+  - name: Tawang Monastery
+    type: Culture
+    desc: Largest monastery in India, founded in 1680.
+  - name: Sela Pass
+    type: Viewpoint
+    desc: Pass at 4,170 m with a paradise lake.
+  - name: Madhuri (Sangetsar) Lake
+    type: Lake
+    desc: Lake formed by an earthquake, with dead tree trunks.
+  - name: Tawang War Memorial
+    type: Heritage
+    desc: Memorial to soldiers of the 1962 war.
+  - name: Bum La Pass
+    type: Viewpoint
+    desc: Indo-China border pass (special permit).
+  - name: Nuranang (Jang) Falls
+    type: Waterfall
+    desc: Powerful 100 m waterfall.
+source: https://en.wikipedia.org/wiki/Tawang
+verified: false

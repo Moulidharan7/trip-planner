@@ -1,0 +1,87 @@
+id: gangtok
+name: Gangtok & North Sikkim
+state: SK
+lat: 27.33
+lng: 88.61
+cat:
+  - hills
+interests:
+  - snow
+  - relax
+  - heritage
+fit:
+  family: 5
+  friends: 5
+  couple: 5
+  solo: 4
+  kids: 4
+  seniors: 3
+best:
+  - 3
+  - 4
+  - 5
+  - 10
+  - 11
+  - 12
+peak:
+  - 4
+  - 5
+  - 10
+  - 11
+highlights:
+  - months:
+      - 1
+      - 2
+      - 3
+    tag: snow
+    text: Snow at Tsomgo Lake and Nathu La
+  - months:
+      - 4
+      - 5
+    tag: blooms
+    text: Rhododendrons in Yumthang Valley
+closures: []
+days:
+  - 3
+  - 5
+budget: 2
+stayAltitudeM: 1650
+remote: 0.5
+airport:
+  code: IXB
+  name: Bagdogra
+  driveHours: 4
+railhead:
+  code: NJP
+  name: New Jalpaiguri
+  driveHours: 4
+about: Clean, vibrant capital of Sikkim with glacial lakes, monasteries and snowy North Sikkim valleys.
+note: Tsomgo Lake, Nathu La and North Sikkim need permits – book through a registered agent.
+permits: Tsomgo, Nathu La and North Sikkim need permits via a registered agent.
+places:
+  - name: MG Marg
+    type: Culture
+    desc: Pedestrian-only boulevard for food and shopping.
+  - name: Tsomgo (Changu) Lake
+    type: Lake
+    desc: Glacial lake at 3,753 m, often frozen in winter.
+  - name: Nathu La Pass
+    type: Viewpoint
+    desc: Indo-China border pass (permit, Indian nationals only).
+  - name: Rumtek Monastery
+    type: Culture
+    desc: Largest monastery in Sikkim.
+  - name: Banjhakri Falls
+    type: Waterfall
+    desc: Waterfall within a landscaped park.
+  - name: Hanuman Tok
+    type: Viewpoint
+    desc: Temple with clear views of Kanchenjunga.
+  - name: Lachung & Yumthang Valley
+    type: Nature
+    desc: "'Valley of Flowers' of North Sikkim; snow in winter."
+  - name: Enchey Monastery
+    type: Culture
+    desc: 200-year-old monastery in a pine forest.
+source: https://en.wikipedia.org/wiki/Gangtok
+verified: false

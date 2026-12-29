@@ -1,0 +1,76 @@
+id: spiti
+name: Spiti Valley
+state: HP
+lat: 32.23
+lng: 78.07
+cat:
+  - hills
+interests:
+  - adventure
+  - heritage
+fit:
+  family: 2
+  friends: 5
+  couple: 3
+  solo: 5
+  kids: 1
+  seniors: 1
+best:
+  - 6
+  - 7
+  - 8
+  - 9
+peak:
+  - 7
+  - 8
+highlights: []
+closures:
+  - months:
+      - 11
+      - 12
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+    reason: Kunzum Pass road closed
+    hard: true
+days:
+  - 6
+  - 8
+budget: 2
+stayAltitudeM: 3800
+remote: 1
+airport:
+  code: KUU
+  name: Bhuntar (Kullu)
+  driveHours: 8
+about: A cold mountain desert with ancient monasteries, fossil villages and moon-like landscapes.
+note: Roads via Kunzum Pass are typically open only June–October.
+places:
+  - name: Key Monastery
+    type: Culture
+    desc: Iconic 1,000-year-old hilltop monastery.
+  - name: Kibber
+    type: Culture
+    desc: One of the highest villages connected by road.
+  - name: Chandratal Lake
+    type: Lake
+    desc: Crescent-shaped 'Moon Lake' at 4,300 m.
+  - name: Dhankar Monastery
+    type: Heritage
+    desc: Cliff-top monastery over the Spiti–Pin confluence.
+  - name: Langza
+    type: Culture
+    desc: Fossil village with a giant Buddha statue.
+  - name: Hikkim
+    type: Experience
+    desc: Home to one of the world's highest post offices.
+  - name: Pin Valley National Park
+    type: Wildlife
+    desc: Habitat of snow leopards and ibex.
+  - name: Tabo Monastery
+    type: Heritage
+    desc: Monastery founded in 996 AD with ancient murals.
+source: https://en.wikipedia.org/wiki/Spiti_Valley
+verified: false

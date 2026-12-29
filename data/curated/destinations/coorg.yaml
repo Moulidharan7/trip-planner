@@ -1,0 +1,86 @@
+id: coorg
+name: Coorg (Kodagu)
+state: KA
+lat: 12.42
+lng: 75.74
+cat:
+  - hills
+  - forest
+interests:
+  - relax
+  - waterfalls
+  - food
+  - adventure
+fit:
+  family: 5
+  friends: 5
+  couple: 5
+  solo: 4
+  kids: 5
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+peak:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 4
+  - 5
+highlights:
+  - months:
+      - 7
+      - 8
+      - 9
+    tag: waterfalls
+    text: Abbey and Iruppu falls in full flow
+closures: []
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 1150
+remote: 0.5
+airport:
+  code: CNN
+  name: Kannur
+  driveHours: 2.5
+railhead:
+  code: MYS
+  name: Mysuru
+  driveHours: 3
+about: The 'Scotland of India' – coffee estates, misty hills, waterfalls and Kodava hospitality.
+places:
+  - name: Abbey Falls
+    type: Waterfall
+    desc: Waterfall tucked inside coffee and spice plantations.
+  - name: Raja's Seat
+    type: Viewpoint
+    desc: Garden viewpoint in Madikeri, best at sunset.
+  - name: Dubare Elephant Camp
+    type: Wildlife
+    desc: Watch elephants being bathed and fed on the Kaveri river bank.
+  - name: Namdroling Monastery, Bylakuppe
+    type: Culture
+    desc: The 'Golden Temple' – one of the largest Tibetan settlements in India.
+  - name: Talacauvery
+    type: Temple
+    desc: Origin of the River Kaveri on the Brahmagiri hills.
+  - name: Mandalpatti Peak
+    type: Adventure
+    desc: Jeep ride and short trek to a grassy peak above the clouds.
+  - name: Iruppu Falls
+    type: Waterfall
+    desc: Waterfall in the Brahmagiri range near Nagarhole.
+  - name: Coffee Plantation Walk
+    type: Experience
+    desc: Guided walk through a working coffee estate with tasting.
+source: https://en.wikipedia.org/wiki/Kodagu_district
+verified: false

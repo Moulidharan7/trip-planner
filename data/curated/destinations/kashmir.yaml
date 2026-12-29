@@ -1,0 +1,87 @@
+id: kashmir
+name: Kashmir (Srinagar, Gulmarg, Pahalgam)
+state: JK
+lat: 34.08
+lng: 74.8
+cat:
+  - hills
+interests:
+  - snow
+  - relax
+  - adventure
+fit:
+  family: 5
+  friends: 5
+  couple: 5
+  solo: 4
+  kids: 5
+  seniors: 4
+best:
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 12
+  - 1
+  - 2
+peak:
+  - 4
+  - 5
+  - 6
+  - 12
+  - 1
+highlights:
+  - months:
+      - 12
+      - 1
+      - 2
+    tag: snow
+    text: Snow and skiing in Gulmarg
+  - months:
+      - 4
+    tag: blooms
+    text: Tulip Garden in bloom
+closures: []
+days:
+  - 4
+  - 6
+budget: 3
+stayAltitudeM: 1585
+remote: 0.5
+airport:
+  code: SXR
+  name: Srinagar
+  driveHours: 0.5
+railhead:
+  code: SINA
+  name: Srinagar
+  driveHours: 0.5
+about: "'Paradise on Earth' – houseboats on Dal Lake, Mughal gardens and snowy meadows."
+note: December–February is snow season in Gulmarg; the Tulip Garden blooms in April.
+places:
+  - name: Dal Lake Shikara & Houseboat
+    type: Experience
+    desc: Shikara ride and a night on a cedar houseboat.
+  - name: Mughal Gardens
+    type: Garden
+    desc: Nishat, Shalimar and Chashme Shahi terraced gardens.
+  - name: Gulmarg Gondola
+    type: Adventure
+    desc: One of the highest cable cars in the world – skiing in winter.
+  - name: Pahalgam – Betaab & Aru Valley
+    type: Nature
+    desc: Riverside meadows and pine forests.
+  - name: Sonamarg – Thajiwas Glacier
+    type: Nature
+    desc: "'Meadow of Gold' with a glacier pony ride."
+  - name: Shankaracharya Temple
+    type: Temple
+    desc: Hilltop temple overlooking Srinagar.
+  - name: Indira Gandhi Tulip Garden
+    type: Garden
+    desc: Asia's largest tulip garden (April).
+source: https://en.wikipedia.org/wiki/Srinagar
+verified: false

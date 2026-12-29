@@ -1,0 +1,84 @@
+id: shimla
+name: Shimla & Kufri
+state: HP
+lat: 31.1
+lng: 77.17
+cat:
+  - hills
+interests:
+  - snow
+  - heritage
+  - relax
+fit:
+  family: 5
+  friends: 4
+  couple: 4
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+peak:
+  - 5
+  - 6
+  - 12
+  - 1
+highlights:
+  - months:
+      - 12
+      - 1
+      - 2
+    tag: snow
+    text: Snowfall likely in Shimla and Kufri
+closures: []
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 2200
+remote: 0
+airport:
+  code: IXC
+  name: Chandigarh
+  driveHours: 3.5
+railhead:
+  code: KLK
+  name: Kalka
+  driveHours: 3
+about: The former summer capital of British India – colonial architecture, pine forests and winter snow.
+note: Snowfall is likely between late December and February.
+places:
+  - name: The Ridge & Mall Road
+    type: Culture
+    desc: Shimla's heart – promenades, cafés and colonial buildings.
+  - name: Jakhoo Temple
+    type: Temple
+    desc: Hilltop Hanuman temple with a 108 ft statue.
+  - name: Christ Church
+    type: Heritage
+    desc: Neo-Gothic church from 1857, a Shimla landmark.
+  - name: Kufri
+    type: Adventure
+    desc: Snow activities in winter, yak rides and Himalayan views.
+  - name: Viceregal Lodge
+    type: Heritage
+    desc: Grand Scottish-baronial building, now an institute of advanced study.
+  - name: Kalka–Shimla Toy Train
+    type: Experience
+    desc: UNESCO heritage railway with 100+ tunnels.
+  - name: Chail
+    type: Viewpoint
+    desc: Pretty town with one of the world's highest cricket grounds.
+  - name: Mashobra & Naldehra
+    type: Nature
+    desc: Apple orchards, pine forests and a historic golf course.
+source: https://en.wikipedia.org/wiki/Shimla
+verified: false

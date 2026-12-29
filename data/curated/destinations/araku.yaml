@@ -1,0 +1,69 @@
+id: araku
+name: Araku Valley
+state: AP
+lat: 18.33
+lng: 82.87
+cat:
+  - hills
+  - forest
+interests:
+  - relax
+  - waterfalls
+fit:
+  family: 5
+  friends: 4
+  couple: 4
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 12
+  - 1
+highlights: []
+closures: []
+days:
+  - 1
+  - 2
+budget: 1
+stayAltitudeM: 910
+remote: 0.5
+airport:
+  code: VTZ
+  name: Visakhapatnam
+  driveHours: 3
+railhead:
+  code: ARK
+  name: Araku
+  driveHours: 0
+about: Coffee-scented valley in the Eastern Ghats reached by a spectacular train through 50+ tunnels.
+places:
+  - name: Borra Caves
+    type: Nature
+    desc: Million-year-old limestone caves with stalactites.
+  - name: Vizag–Araku Vistadome Train
+    type: Experience
+    desc: Glass-roof train through tunnels and bridges.
+  - name: Tribal Museum
+    type: Museum
+    desc: Life and culture of Eastern Ghats tribes.
+  - name: Araku Coffee Museum
+    type: Museum
+    desc: Taste the valley's award-winning coffee.
+  - name: Padmapuram Gardens
+    type: Garden
+    desc: Gardens with tree-top huts.
+  - name: Katiki Waterfalls
+    type: Waterfall
+    desc: Jeep ride and short hike to a waterfall.
+  - name: Ananthagiri Hills
+    type: Viewpoint
+    desc: Coffee plantations and valley views.
+source: https://en.wikipedia.org/wiki/Araku_Valley
+verified: false

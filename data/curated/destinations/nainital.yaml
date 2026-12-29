@@ -1,0 +1,70 @@
+id: nainital
+name: Nainital & Bhimtal
+state: UK
+lat: 29.38
+lng: 79.46
+cat:
+  - hills
+interests:
+  - relax
+fit:
+  family: 5
+  friends: 4
+  couple: 5
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 10
+  - 11
+  - 12
+peak:
+  - 5
+  - 6
+  - 10
+  - 12
+highlights: []
+closures: []
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 2080
+remote: 0
+airport:
+  code: PGH
+  name: Pantnagar
+  driveHours: 2
+railhead:
+  code: KGM
+  name: Kathgodam
+  driveHours: 1.25
+about: Lake district of the Kumaon hills – an emerald lake ringed by forested peaks.
+places:
+  - name: Naini Lake
+    type: Lake
+    desc: Boating on the eye-shaped lake at the centre of town.
+  - name: Naina Devi Temple
+    type: Temple
+    desc: Shakti peeth on the northern shore of the lake.
+  - name: Snow View Point
+    type: Viewpoint
+    desc: Cable car to views of Nanda Devi and Trishul.
+  - name: Tiffin Top
+    type: Viewpoint
+    desc: Short hike or pony ride to a panoramic point.
+  - name: Mall Road
+    type: Shopping
+    desc: Lakeside promenade lined with shops and cafés.
+  - name: Bhimtal & Sattal
+    type: Lake
+    desc: Quieter lakes with kayaking and bird-watching.
+  - name: Mukteshwar
+    type: Viewpoint
+    desc: Cliff-side temple and orchards with Himalayan views.
+source: https://en.wikipedia.org/wiki/Nainital
+verified: false

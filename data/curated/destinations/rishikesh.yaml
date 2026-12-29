@@ -1,0 +1,92 @@
+id: rishikesh
+name: Rishikesh & Haridwar
+state: UK
+lat: 30.09
+lng: 78.27
+cat:
+  - hills
+  - forest
+interests:
+  - adventure
+  - pilgrimage
+  - relax
+fit:
+  family: 4
+  friends: 5
+  couple: 4
+  solo: 5
+  kids: 4
+  seniors: 4
+best:
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+peak:
+  - 3
+  - 4
+  - 5
+  - 10
+  - 11
+highlights:
+  - months:
+      - 10
+      - 11
+      - 3
+      - 4
+      - 5
+    tag: rafting
+    text: White-water rafting season on the Ganga
+closures:
+  - months:
+      - 7
+      - 8
+    reason: Rafting suspended during the monsoon
+    hard: false
+days:
+  - 2
+  - 3
+budget: 1
+stayAltitudeM: 370
+remote: 0
+airport:
+  code: DED
+  name: Dehradun (Jolly Grant)
+  driveHours: 0.75
+railhead:
+  code: HW
+  name: Haridwar
+  driveHours: 0.75
+about: Yoga capital of the world on the Ganga – rafting, bridges, ashrams and evening aartis.
+places:
+  - name: Laxman Jhula & Ram Jhula
+    type: Culture
+    desc: Iconic suspension bridges over the Ganga.
+  - name: Triveni Ghat Ganga Aarti
+    type: Culture
+    desc: Evening river ceremony with lamps and chants.
+  - name: White-water Rafting, Shivpuri
+    type: Adventure
+    desc: Grade II–IV rapids – usually Sept to June.
+  - name: Beatles Ashram
+    type: Heritage
+    desc: Graffiti-covered ashram where the Beatles stayed in 1968.
+  - name: Parmarth Niketan
+    type: Culture
+    desc: Large ashram known for yoga and aarti.
+  - name: Neer Garh Waterfall
+    type: Waterfall
+    desc: Short hike to a multi-tier waterfall.
+  - name: Kunjapuri Temple Sunrise
+    type: Viewpoint
+    desc: Hilltop temple with a Himalayan sunrise.
+  - name: Har Ki Pauri, Haridwar
+    type: Temple
+    desc: Famous ghat with a grand Ganga aarti (25 km away).
+source: https://en.wikipedia.org/wiki/Rishikesh
+verified: false

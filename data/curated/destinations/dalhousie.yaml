@@ -1,0 +1,73 @@
+id: dalhousie
+name: Dalhousie & Khajjiar
+state: HP
+lat: 32.54
+lng: 75.97
+cat:
+  - hills
+  - forest
+interests:
+  - relax
+  - snow
+fit:
+  family: 5
+  friends: 4
+  couple: 5
+  solo: 3
+  kids: 5
+  seniors: 4
+best:
+  - 3
+  - 4
+  - 5
+  - 6
+  - 9
+  - 10
+  - 11
+  - 12
+peak:
+  - 5
+  - 6
+highlights:
+  - months:
+      - 1
+      - 2
+    tag: snow
+    text: Snow at Khajjiar and Dainkund
+closures: []
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 1970
+remote: 0.5
+airport:
+  code: DHM
+  name: Gaggal (Kangra)
+  driveHours: 3.5
+railhead:
+  code: PTK
+  name: Pathankot
+  driveHours: 2.5
+about: Colonial-era hill town and the meadow of Khajjiar, known as India's 'mini Switzerland'.
+places:
+  - name: Khajjiar
+    type: Nature
+    desc: Saucer-shaped meadow ringed by deodar forest.
+  - name: Kalatop Wildlife Sanctuary
+    type: Wildlife
+    desc: Forest trails with Himalayan birds.
+  - name: Dainkund Peak
+    type: Viewpoint
+    desc: Highest point near Dalhousie with 'singing hill' winds.
+  - name: St. John's Church
+    type: Heritage
+    desc: Oldest church in Dalhousie (1863).
+  - name: Panchpula
+    type: Waterfall
+    desc: Streams and a memorial to Sardar Ajit Singh.
+  - name: Chamera Lake, Chamba
+    type: Lake
+    desc: Reservoir with boating, near historic Chamba town.
+source: https://en.wikipedia.org/wiki/Dalhousie,_India
+verified: false
