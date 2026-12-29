@@ -13,7 +13,11 @@
     "run_worker_first": ["/api/*"],
     "not_found_handling": "404-page"
   },
-  "vars": { "ALLOWED_ORIGINS": "http://localhost:4321" },
+  // Comma-separated origins allowed for CORS (local dev only – in production site and API share one origin).
+  // Optional secret (never in this file): `wrangler secret put TURNSTILE_SECRET` enables Turnstile on poll creation.
+  "vars": { "ALLOWED_ORIGINS": "http://localhost:4321,http://127.0.0.1:4321" },
+  // Daily 03:00 UTC: delete expired polls (60 days) and old rate-limit rows.
+  "triggers": { "crons": ["0 3 * * *"] },
   "d1_databases": [
     { "binding": "DB", "database_name": "kahaan-chalein", "database_id": "3f30f1c7-d098-4aa9-8f04-d9ebd0ee1891", "migrations_dir": "migrations" }
   ]
