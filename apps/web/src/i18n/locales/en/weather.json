@@ -1,0 +1,22 @@
+{
+  "weather.title": "Weather – next 5 days",
+  "weather.today": "Today",
+  "weather.tomorrow": "Tomorrow",
+  "weather.highLow": "High {max}°, low {min}°",
+  "weather.rain": "{mm} mm",
+  "weather.dry": "Dry",
+  "weather.hint": "Live forecast. Weather can change – check again the day before you travel.",
+  "weather.credit": "Weather: MET Norway (CC BY 4.0)",
+  "weather.sym.clear": "Clear sky",
+  "weather.sym.fair": "Mostly sunny",
+  "weather.sym.partlycloudy": "Partly cloudy",
+  "weather.sym.cloudy": "Cloudy",
+  "weather.sym.fog": "Fog",
+  "weather.sym.showers": "Showers",
+  "weather.sym.lightrain": "Light rain",
+  "weather.sym.rain": "Rain",
+  "weather.sym.heavyrain": "Heavy rain",
+  "weather.sym.thunder": "Thunderstorm",
+  "weather.sym.sleet": "Sleet",
+  "weather.sym.snow": "Snow"
+}

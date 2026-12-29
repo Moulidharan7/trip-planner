@@ -9,6 +9,9 @@ import DestinationMap from "../../../components/map/DestinationMap";
 import AddToVote from "../../../components/vote/AddToVote";
 import TripPlan from "../../../islands/destination/TripPlan";
 import SaveButton from "../../../islands/destination/SaveButton";
+import Weather from "../../../islands/destination/Weather";
+import OgMeta from "../../../components/seo/OgMeta.astro";
+import { clip, listNames, monthRanges } from "../../../lib/seo";
 import { pickStrings } from "../../../components/ui/strings";
 import { LANGS, MONTHS, href, langFromParam, t } from "../../../i18n";
 import { cities, destinations, reportUrl } from "../../../lib/data";
@@ -26,7 +29,9 @@ const lang = langFromParam(Astro.params.lang);
 const path = `/d/${d.id}`;
 const stateName = STATE_NAMES[d.state] ?? d.state;
 const hero = thumbUrl(d.photo?.url, 960);
-const og = thumbUrl(d.photo?.url, 1280);
+// link-preview photo = the hero (960 px, a standard Commons size): WhatsApp skips images over ~300 KB and
+// 1280 px Commons JPEGs often exceed that (Coorg 354 KB, Munnar 416 KB vs 207/234 KB at 960 px).
+const og = hero;
 const planStrings = pickStrings(lang, ["destination", "results", "finder", "engine", "common"]);
 const saveStrings = Object.fromEntries(
   Object.entries(planStrings).filter(([k]) => k.startsWith("dest.") || k.startsWith("finder.group.") || k.startsWith("finder.kids") || k.startsWith("finder.seniors") || k.startsWith("common.day") || k.startsWith("month.")),
@@ -35,6 +40,16 @@ const cityNames = Object.fromEntries(cities.map((c) => [c.id, c.name]));
 const goodFor = GROUPS.filter((g) => d.fit[g] >= 4);
 const monthList = (ms: number[]) => ms.map((m) => MONTHS[lang][m - 1]).join(", ");
 const url = new URL(href(path, lang), Astro.site).toString();
+// link previews (WhatsApp/Telegram/X): "Coorg – best time, how to reach, 3-day plan · Trippick" + photo
+// month names follow the sentence language (seo strings are English-only for now; hi/ta fall back)
+const seoLang = t(lang, "seo.dest.desc") === t("en", "seo.dest.desc") ? "en" : lang;
+const seoTitle = t(lang, "seo.dest.title", { name: d.name, n: d.days[1] });
+const seoDesc = clip(t(lang, "seo.dest.desc", {
+  name: d.name,
+  n: d.days[1],
+  months: monthRanges(d.best, MONTHS[seoLang]) ?? t(lang, "seo.dest.allYear"),
+  places: listNames(d.places.map((p) => p.name)),
+}), 300);
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -50,7 +65,8 @@ const jsonLd = {
   isBasedOn: d.source,
 };
 ---
-<Base lang={lang} path={path} title={`${d.name}, ${stateName}`} description={d.about} image={og}>
+<Base lang={lang} path={path} title={seoTitle} description={seoDesc} image={og}>
+  <OgMeta slot="head" lang={lang} path={path} custom={!!og} imageAlt={og ? t(lang, "seo.dest.imageAlt", { name: d.name, state: stateName }) : undefined} />
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")} />
 
   <article class="space-y-6">
@@ -109,6 +125,7 @@ const jsonLd = {
     <section aria-labelledby="months-h">
       <h2 id="months-h" class="h-section">{t(lang, "dest.months")}</h2>
       <div class="mt-3"><MonthStrip lang={lang} best={d.best} peak={d.peak} highlights={d.highlights} closures={d.closures} /></div>
+      <Weather client:visible lang={lang} strings={pickStrings(lang, ["weather"])} lat={d.lat} lng={d.lng} alt={d.stayAltitudeM} />
       {d.highlights.length > 0 && (
         <>
           <h3 class="mt-4 font-semibold">{t(lang, "dest.highlights")}</h3>

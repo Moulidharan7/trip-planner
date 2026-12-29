@@ -6,6 +6,7 @@
  * optional holidays.
  */
 import Base from "../../layouts/Base.astro";
+import OgMeta from "../../components/seo/OgMeta.astro";
 import LongWeekendPlanner from "../../islands/longweekends/LongWeekendPlanner";
 import { holidayName, fmtDate, fmtRangeShort } from "../../islands/longweekends/util";
 import { findLongWeekends } from "@kc/engine";
@@ -48,6 +49,7 @@ const jsonLd = {
 const source = "https://www.staffnews.in/2026/07/list-of-holidays-2027-to-be-observed-in-central-government-offices.html";
 ---
 <Base lang={lang} path="/long-weekends" title={title} description={description}>
+  <OgMeta slot="head" lang={lang} path="/long-weekends" />
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
 
   <header class="mb-5">

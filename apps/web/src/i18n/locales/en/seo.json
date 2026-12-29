@@ -1,0 +1,11 @@
+{
+  "seo.dest.title": "{name} – best time, how to reach, {n}-day plan",
+  "seo.dest.desc": "Best time to visit {name}: {months}. Plan {n} days: {places}. Travel time from your city and a day-by-day plan – free, no booking push.",
+  "seo.dest.allYear": "all year",
+  "seo.dest.imageAlt": "{name}, {state}",
+  "seo.default.imageAlt": "Trippick – find where to go in India for your days, city and group",
+  "seo.vote.title": "Where should we go? Tap to vote",
+  "seo.vote.desc": "Help the group pick the next trip – vote 👍 or 👎 on each place. Takes 10 seconds, no sign-up.",
+  "seo.voteNew.desc": "Shortlist up to 5 places, share one link on WhatsApp and let your group vote. Free, no sign-up.",
+  "seo.saved.desc": "Your saved trips – they open even without internet."
+}

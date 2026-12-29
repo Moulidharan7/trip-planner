@@ -1,0 +1,36 @@
+---
+/**
+ * Extra link-preview tags that Base.astro does not emit yet (og:url, og:site_name, og:locale, image size/alt).
+ * Use inside a page as <OgMeta slot="head" … />. Base.astro still renders og:title/description/image.
+ * Omit `width`/`height` when the image size is unknown (e.g. Commons photos) – wrong sizes are worse than none.
+ */
+import { href, t, type Lang } from "../../i18n";
+
+interface Props {
+  lang: Lang;
+  path: string;
+  /** Alt text for the preview image; defaults to the generic Trippick card text. */
+  imageAlt?: string;
+  /** Pixel size of the og:image; defaults to the 1200×630 og-default card when no `custom` image is used. */
+  width?: number;
+  height?: number;
+  /** true when the page passes its own image to Base (size then unknown unless given). */
+  custom?: boolean;
+  /** Skip og:url on pages whose content lives in the query string (/vote?id=…, /results?…) – Facebook
+   *  would otherwise send everyone to the bare page. */
+  queryPage?: boolean;
+}
+const LOCALE: Record<Lang, string> = { en: "en_IN", hi: "hi_IN", ta: "ta_IN" };
+const { lang, path, imageAlt, custom = false, queryPage = false } = Astro.props;
+const width = Astro.props.width ?? (custom ? undefined : 1200);
+const height = Astro.props.height ?? (custom ? undefined : 630);
+const alt = imageAlt ?? t(lang, "seo.default.imageAlt");
+const url = new URL(href(path, lang), Astro.site).toString();
+---
+{!queryPage && <meta property="og:url" content={url} />}
+<meta property="og:site_name" content={t(lang, "app.name")} />
+<meta property="og:locale" content={LOCALE[lang]} />
+{width && height && <meta property="og:image:width" content={String(width)} />}
+{width && height && <meta property="og:image:height" content={String(height)} />}
+<meta property="og:image:alt" content={alt} />
+<meta name="twitter:image:alt" content={alt} />

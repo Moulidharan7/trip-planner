@@ -1,6 +1,7 @@
 ---
 // Saved trips – rendered from localStorage by the island, so it works offline.
 import Base from "../../layouts/Base.astro";
+import OgMeta from "../../components/seo/OgMeta.astro";
 import SavedList from "../../islands/destination/SavedList";
 import { langFromParam, langPaths, t } from "../../i18n";
 import { pickStrings } from "../../components/ui/strings";
@@ -8,7 +9,8 @@ export const getStaticPaths = langPaths;
 const lang = langFromParam(Astro.params.lang);
 const strings = Object.fromEntries(Object.entries(pickStrings(lang, ["destination"])).filter(([k]) => k.startsWith("saved.")));
 ---
-<Base lang={lang} path="/saved" title={t(lang, "saved.title")}>
+<Base lang={lang} path="/saved" title={t(lang, "saved.title")} description={t(lang, "seo.saved.desc")}>
+  <OgMeta slot="head" lang={lang} path="/saved" />
   <meta slot="head" name="robots" content="noindex, follow" />
   <h1 class="text-2xl font-bold">{t(lang, "saved.title")}</h1>
   <p class="mt-1 mb-4 text-sm text-muted">{t(lang, "saved.body")}</p>

@@ -1,12 +1,14 @@
 ---
 // /vote?id=… – one static page for every poll; the island fetches the poll from /api at runtime.
 import Base from "../../../layouts/Base.astro";
+import OgMeta from "../../../components/seo/OgMeta.astro";
 import VotePoll from "../../../components/vote/VotePoll";
 import { langFromParam, langPaths, t } from "../../../i18n";
 export const getStaticPaths = langPaths;
 const lang = langFromParam(Astro.params.lang);
 ---
-<Base lang={lang} path="/vote" title={t(lang, "vote.page.title")}>
+<Base lang={lang} path="/vote" title={t(lang, "seo.vote.title")} description={t(lang, "seo.vote.desc")}>
+  <OgMeta slot="head" lang={lang} path="/vote" queryPage />
   <meta slot="head" name="robots" content="noindex" />
   <VotePoll client:load lang={lang} />
   <noscript><p class="text-muted">{t(lang, "vote.noscript")}</p></noscript>
