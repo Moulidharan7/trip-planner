@@ -3,7 +3,7 @@
  */
 import type { DataBundle, Destination, Festival, HighlightTag, Interest, Month, Msg, Query, Result } from "@kc/schema";
 import { MONTHS_EN } from "./messages.ts";
-import { estimateTravel, travelOptions, type Origin } from "./travel.ts";
+import { estimateTravel, travelOptions, withRoads, type Origin } from "./travel.ts";
 
 /** Score weights (sum 100; hidden-gems mode doubles crowd, then the score is normalised). */
 export const WEIGHTS = {
@@ -54,7 +54,7 @@ function nearMetroIds(data: DataBundle): Set<string> {
     s = new Set();
     const metros = data.cities.filter((c) => c.metro);
     for (const d of data.destinations) {
-      if (metros.some((c) => (estimateTravel(c, d, "road", { overnightOK: false })?.hours ?? Infinity) <= LW_CROWD_HOURS)) {
+      if (metros.some((c) => (estimateTravel(withRoads(c, data), d, "road", { overnightOK: false })?.hours ?? Infinity) <= LW_CROWD_HOURS)) {
         s.add(d.id);
       }
     }
@@ -97,11 +97,11 @@ function festivalIndex(data: DataBundle): FestivalIndex {
   return idx;
 }
 
-/** Resolve the trip origin (GPS point overrides the city's coordinates, keeps its airport). */
+/** Resolve the trip origin (GPS point overrides the city's coordinates, keeps its airport) + its road legs. */
 export function resolveOrigin(query: Query, data: DataBundle): Origin | undefined {
   const city = data.cities.find((c) => c.id === query.originId);
-  if (query.originPoint) return { ...query.originPoint, airport: city?.airport };
-  return city;
+  if (query.originPoint) return withRoads({ ...query.originPoint, airport: city?.airport }, data);
+  return city && withRoads(city, data);
 }
 
 interface Ctx {

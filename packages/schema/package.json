@@ -11,7 +11,8 @@
     "build-data": "tsx src/build.ts",
     "typecheck": "tsc --noEmit -p .",
     "photos": "tsx src/fetch-photos.ts",
-    "places": "tsx src/build-places.ts"
+    "places": "tsx src/build-places.ts",
+    "roads": "tsx src/build-roads.ts"
   },
   "dependencies": {
     "zod": "^3.25.0"
