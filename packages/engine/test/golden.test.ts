@@ -45,8 +45,13 @@ describe("golden queries", () => {
   });
 
   it("Delhi · 10 days · friends · Jul → Ladakh or Spiti open and ranked", () => {
-    const ids = top(q("delhi", { days: 10, group: "friends", month: 7 }));
+    // Top 15, not 8: with real road data Spiti is a 2-day drive (≈790 km via Manali, ≈18 h) instead of the old
+    // straight-line guess of one 12.5 h night, so it no longer outranks the closer Himachal towns.
+    const ids = top(q("delhi", { days: 10, group: "friends", month: 7 }), 15);
     expect(countIn(ids, ["ladakh", "spiti"])).toBeGreaterThanOrEqual(1);
+    const all = rank(q("delhi", { days: 10, group: "friends", month: 7 }), data).map((r) => r.id);
+    expect(all).toContain("ladakh");
+    expect(all).toContain("spiti");
   });
 
   it("Delhi · Jan → Spiti and Ladakh excluded as closed", () => {

@@ -1,16 +1,29 @@
 /**
- * Approximate travel estimates (road / train / flight) – no routing engine, labelled "approx." in the UI.
- * Calibrated against real door-to-door times for 12 popular routes (see test/travel.test.ts).
+ * Travel estimates (road / train / flight), labelled "approx." in the UI.
+ * Road: precomputed OSM/OSRM road km + hours (DataBundle.roads, built by packages/schema/src/build-roads.ts)
+ * when the origin carries them (see `withRoads`); otherwise straight-line km × road factor, calibrated against
+ * real door-to-door times for 12 popular routes (see test/travel.test.ts).
  */
-import type { City, Destination, StateCode, TravelEstimate, TravelMode } from "@kc/schema";
+import type { City, DataBundle, Destination, StateCode, TravelEstimate, TravelMode } from "@kc/schema";
 
 export interface Point {
   lat: number;
   lng: number;
 }
 
-/** Where a trip starts: a city or a GPS point (optionally with the nearest airport code). */
-export type Origin = City | (Point & { airport?: string });
+/** Precomputed road legs from one curated city: destination id → [km, hours] (a DataBundle.roads row). */
+export type RoadRow = Readonly<Record<string, readonly [number, number]>>;
+
+/** A curated city's position and its precomputed road legs. */
+export interface RoadBase extends Point {
+  row: RoadRow;
+}
+
+/**
+ * Where a trip starts: a city or a GPS point (optionally with the nearest airport code).
+ * `roads` (nearest first) lets the road estimate use real road data – attach it with `withRoads`.
+ */
+export type Origin = (City | (Point & { airport?: string })) & { roads?: readonly RoadBase[] };
 
 /** Great-circle distance in km. */
 export function haversineKm(a: Point, b: Point): number {
@@ -44,6 +57,52 @@ export function overlandKm(from: Point, dest: Pick<Destination, "lat" | "lng" | 
     prev = p;
   }
   return km;
+}
+
+/** GPS/town starts borrow road legs from curated cities at most this far away (km), nearest first. */
+const ROAD_BASE_KM = 250;
+const ROAD_BASES = 3;
+/** Legs shorter than this (straight km) are too short to scale from – the ratio would be noise. */
+const MIN_SCALE_KM = 30;
+
+/**
+ * Attach the bundle's precomputed road legs to an origin. A curated city uses its own row; a GPS/town point
+ * gets the rows of up to 3 curated cities within 250 km (nearest first), scaled per trip in `tableRoad`.
+ */
+export function withRoads<T extends Origin>(origin: T, data: Pick<DataBundle, "cities" | "roads">): T & { roads?: readonly RoadBase[] } {
+  const roads = data.roads;
+  if (!roads) return origin;
+  const own = "id" in origin ? roads[origin.id] : undefined;
+  if (own) return { ...origin, roads: [{ lat: origin.lat, lng: origin.lng, row: own }] };
+  const bases = data.cities
+    .filter((c) => roads[c.id])
+    .map((c) => ({ c, km: haversineKm(origin, c) }))
+    .filter((x) => x.km <= ROAD_BASE_KM)
+    .sort((a, b) => a.km - b.km)
+    .slice(0, ROAD_BASES)
+    .map(({ c }): RoadBase => ({ lat: c.lat, lng: c.lng, row: roads[c.id]! }));
+  return bases.length ? { ...origin, roads: bases } : origin;
+}
+
+/**
+ * Road [km, hours] from the precomputed table, or undefined (→ straight-line estimate).
+ * From a city: its own leg. From a nearby point: the nearest base city's leg scaled by the straight-line
+ * (overland) ratio point→dest ÷ city→dest – keeps that route's real detour and speed (ghats, coast, gulfs).
+ * Skipped when the base leg is too short to scale or the point is farther from the city than the trip itself.
+ */
+export function tableRoad(from: Origin, dest: Destination): [number, number] | undefined {
+  for (const base of from.roads ?? []) {
+    const leg = base.row[dest.id];
+    if (!leg) continue;
+    const off = haversineKm(from, base);
+    if (off < 1) return [leg[0], leg[1]];
+    const baseKm = overlandKm(base, dest);
+    const hereKm = overlandKm(from, dest);
+    if (baseKm < MIN_SCALE_KM || off > Math.max(baseKm, hereKm)) continue;
+    const r = hereKm / baseKm;
+    return [leg[0] * r, leg[1] * r];
+  }
+  return undefined;
 }
 
 /** Islands – no road or train from the mainland. */
@@ -115,8 +174,9 @@ export function estimateTravel(
 
   if (mode === "road") {
     if (ISLANDS.has(dest.state)) return undefined;
-    const km = Math.round(overland * roadFactor(dest));
-    const hours = half(roadHours(km) + hillPenaltyHours(dest.stayAltitudeM));
+    const known = tableRoad(from, dest);
+    const km = Math.round(known ? known[0] : overland * roadFactor(dest));
+    const hours = half(known ? known[1] : roadHours(km) + hillPenaltyHours(dest.stayAltitudeM));
     const overnight = overnightOK && inRange(hours, ROAD_NIGHT);
     return { mode, km, hours, overnight, dayCost: overnight ? 0.25 : dayCostForHours(hours) };
   }
