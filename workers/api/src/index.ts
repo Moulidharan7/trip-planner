@@ -2,7 +2,7 @@
  * Worker entry. Static assets are served by Cloudflare before this code runs (except /api/*).
  *
  * Group-vote API (JSON only, errors as {error: {code, message}}):
- *   POST   /api/polls             create a poll → {id, adminToken}
+ *   POST   /api/polls             create a poll → {id, adminToken} (linked to the account when signed in)
  *   GET    /api/polls/:id         poll + tallies + voters (404 when missing or expired)
  *   POST   /api/polls/:id/votes   upsert one ballot per voter name → same body as GET
  *   DELETE /api/polls/:id         creator deletes the poll (Authorization: Bearer <adminToken>)
@@ -11,6 +11,7 @@
  * Optional accounts (/api/auth/*, /api/me*) and feedback (/api/feedback) live in src/auth/routes.ts.
  */
 import { Hono, type Context } from "hono";
+import { getCookie } from "hono/cookie";
 import { cors } from "hono/cors";
 import { bodyLimit } from "hono/body-limit";
 import type { ContentfulStatusCode } from "hono/utils/http-status";
@@ -34,7 +35,8 @@ import {
   zodMessage,
 } from "./logic";
 import { weather } from "./weather";
-import { auth, type AuthEnv } from "./auth/routes";
+import { TOKEN_RE } from "./auth/core";
+import { auth, sessionCookieName, type AuthEnv } from "./auth/routes";
 import { authCleanup } from "./auth/store";
 
 export interface Env extends AuthEnv {
@@ -206,6 +208,19 @@ export async function cleanup(db: D1Database, now = Date.now()) {
   return { votes: res[0]?.meta.changes ?? 0, polls: res[1]?.meta.changes ?? 0, rateLimits: res[2]?.meta.changes ?? 0 };
 }
 
+/**
+ * Signed-in user id for the request, or null. Read-only lookup (no sliding refresh – that, and its cookie
+ * update, stay with the /api/me routes), so creating a poll never changes the session.
+ */
+async function sessionUserId(c: C): Promise<string | null> {
+  const token = getCookie(c, sessionCookieName(new URL(c.req.url).protocol === "https:"));
+  if (!token || !TOKEN_RE.test(token)) return null;
+  const row = await c.env.DB.prepare("SELECT user_id FROM sessions WHERE token_hash = ?1 AND expires_at > ?2")
+    .bind(await sha256(token), Date.now())
+    .first<{ user_id: string }>();
+  return row?.user_id ?? null;
+}
+
 /* --------------------------------- routes --------------------------------- */
 
 app.get("/api/health", (c) => c.json({ ok: true, time: new Date().toISOString() }));
@@ -220,9 +235,11 @@ app.post("/api/polls", async (c) => {
   const id = randomId(10);
   const adminToken = newAdminToken();
   const now = Date.now();
+  // signed in → the poll is linked to the account right away (shows under /api/me/polls on every device)
+  const userId = await sessionUserId(c);
   await c.env.DB.prepare(
-    `INSERT INTO polls (id, title, creator_name, options, origin_id, days, month, admin_token_hash, created_at, expires_at)
-     VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10)`,
+    `INSERT INTO polls (id, title, creator_name, options, origin_id, days, month, admin_token_hash, created_at, expires_at, user_id)
+     VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)`,
   )
     .bind(
       id,
@@ -235,6 +252,7 @@ app.post("/api/polls", async (c) => {
       await sha256(adminToken),
       now,
       now + LIMITS.pollTtlDays * DAY_MS,
+      userId,
     )
     .run();
   return c.json({ id, adminToken, expiresAt: new Date(now + LIMITS.pollTtlDays * DAY_MS).toISOString() }, 201);
