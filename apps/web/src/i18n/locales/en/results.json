@@ -43,5 +43,12 @@
   "results.share.heading": "Share with your group",
   "results.share.title": "Trip ideas from {city}",
   "results.share.intro": "Where shall we go? ({summary})",
-  "results.share.footer": "Vote or see more:"
+  "results.share.footer": "Vote or see more:",
+  "results.compare.toggle": "Compare",
+  "results.compare.aria": "Compare {name}",
+  "results.compare.full": "You can compare up to {max} places. Remove one first.",
+  "results.compare.bar": "Places to compare",
+  "results.compare.needMore": "Pick 1 more place to compare",
+  "results.compare.clear": "Clear",
+  "results.compare.cta": "Compare ({n})"
 }

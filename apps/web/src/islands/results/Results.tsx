@@ -27,6 +27,8 @@ import {
 import { loadBundle, readQuery, withRememberedOrigin, writeQuery, type OriginPlace } from "../../lib/query";
 import ShareBar from "../../components/share/ShareBar";
 import AddToVote from "../../components/vote/AddToVote";
+import { useShortlist } from "../../components/vote/store";
+import { compareSearch, getCompare, MAX_COMPARE, setCompare, toggleId } from "../compare/store";
 import type { WeekendMapProps } from "../../components/map/WeekendMap";
 
 export interface ResultsProps {
@@ -48,6 +50,22 @@ export default function Results({ lang, strings }: ResultsProps) {
   const [view, setView] = useState<"list" | "map">("list");
   const [shown, setShown] = useState(PAGE);
   const [MapView, setMapView] = useState<ComponentType<WeekendMapProps> | null>(null);
+  const [compare, setCompareIds] = useState<string[]>([]);
+  const [compareFull, setCompareFull] = useState(false);
+  const shortlist = useShortlist();
+  useEffect(() => setCompareIds(getCompare()), []);
+  useEffect(() => {
+    if (!compareFull) return;
+    const timer = setTimeout(() => setCompareFull(false), 4000);
+    return () => clearTimeout(timer);
+  }, [compareFull]);
+  function toggleCompare(id: string) {
+    const next = toggleId(compare, id);
+    if (!next) return setCompareFull(true);
+    setCompareFull(false);
+    setCompareIds(next);
+    setCompare(next);
+  }
 
   function load() {
     setState({ kind: "loading" });
@@ -96,6 +114,9 @@ export default function Results({ lang, strings }: ResultsProps) {
   const from = originName(city.name, place); // "Whitefield" / "Whitefield, Bengaluru" / "Bengaluru"
   const dests = new Map(data.destinations.map((d) => [d.id, d]));
   const qs = writeQuery(query, undefined, place);
+  // share the full query (incl. at/n/me when the start came from kc.place, not the URL) so friends see the same start
+  const shareUrl = `${location.origin}${location.pathname}?${qs}`;
+  const picked = compare.filter((id) => dests.has(id));
   const summary = querySummary(t, query, originText(t, city.name, place));
 
   function select(id: string) {
@@ -167,7 +188,17 @@ export default function Results({ lang, strings }: ResultsProps) {
           ) : (
             <ol class="mt-3 space-y-3">
               {results.slice(0, shown).map((r) => (
-                <Card key={r.id} r={r} d={dests.get(r.id)!} t={t} lang={lang} strings={strings} qs={qs} />
+                <Card
+                  key={r.id}
+                  r={r}
+                  d={dests.get(r.id)!}
+                  t={t}
+                  lang={lang}
+                  strings={strings}
+                  qs={qs}
+                  comparing={picked.includes(r.id)}
+                  onCompare={() => toggleCompare(r.id)}
+                />
               ))}
             </ol>
           )}
@@ -190,7 +221,7 @@ export default function Results({ lang, strings }: ResultsProps) {
               lang={lang}
               title={t("results.share.title", { city: from })}
               text={shareText}
-              url={location.href}
+              url={shareUrl}
               card={{
                 title: t("results.share.title", { city: from }),
                 subtitle: top5.map((r) => dests.get(r.id)?.name).join(" · "),
@@ -203,11 +234,69 @@ export default function Results({ lang, strings }: ResultsProps) {
       )}
 
       <WhyNot t={t} lang={lang} strings={strings} data={data} query={query} results={results} />
+
+      <p role="status" class={compareFull ? "fixed inset-x-4 bottom-36 z-40 mx-auto max-w-sm rounded-xl bg-ink px-4 py-3 text-center text-sm text-white shadow-lg" : "sr-only"}>
+        {compareFull ? t("results.compare.full", { max: MAX_COMPARE }) : ""}
+      </p>
+      {picked.length > 0 && (
+        <>
+          <div class="h-20" aria-hidden="true" />
+          <CompareBar
+            t={t}
+            n={picked.length}
+            href={`${langHref("/compare", lang)}?${compareSearch(picked, qs)}`}
+            names={picked.map((id) => dests.get(id)!.name)}
+            raised={shortlist.length > 0}
+            onClear={() => {
+              setCompareIds([]);
+              setCompare([]);
+            }}
+          />
+        </>
+      )}
     </div>
   );
 }
 
-function Card({ r, d, t, lang, strings, qs }: { r: Result; d: Destination; t: Tr; lang: Lang; strings: Dict; qs: string }) {
+/** Sticky "Compare (n)" bar; sits above the group-vote bar when that one is showing. */
+function CompareBar(props: { t: Tr; n: number; href: string; names: string[]; raised: boolean; onClear: () => void }) {
+  const { t, n, href, names, raised, onClear } = props;
+  return (
+    <div
+      role="region"
+      aria-label={t("results.compare.bar")}
+      class={`fixed inset-x-0 z-30 px-3 ${raised ? "bottom-[4.25rem]" : "bottom-0"}`}
+      style={raised ? undefined : { paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))" }}
+    >
+      <div class="card mx-auto flex max-w-3xl items-center gap-2 p-2 pl-4 shadow-lg">
+        <p class="min-w-0 flex-1 truncate text-sm">
+          <span class="font-semibold">⇄ {names.join(" · ")}</span>
+          {n < 2 && <span class="block text-xs text-muted">{t("results.compare.needMore")}</span>}
+        </p>
+        <button type="button" class="btn btn-ghost shrink-0 px-3 text-sm" onClick={onClear}>
+          {t("results.compare.clear")}
+        </button>
+        {n >= 2 && (
+          <a href={href} class="btn btn-primary shrink-0 px-4 text-sm">
+            {t("results.compare.cta", { n })}
+          </a>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function Card(props: {
+  r: Result;
+  d: Destination;
+  t: Tr;
+  lang: Lang;
+  strings: Dict;
+  qs: string;
+  comparing: boolean;
+  onCompare: () => void;
+}) {
+  const { r, d, t, lang, strings, qs, comparing, onCompare } = props;
   const link = `${langHref(`/d/${d.id}`, lang)}?${qs}`;
   return (
     <li id={`r-${d.id}`} class="scroll-mt-20 overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-stone-200">
@@ -237,9 +326,24 @@ function Card({ r, d, t, lang, strings, qs }: { r: Result; d: Destination; t: Tr
               </h3>
               <p class="text-xs text-muted">{STATE_NAMES[d.state] ?? d.state}</p>
             </div>
-            <span class="shrink-0 rounded-full bg-leaf/10 px-2 py-0.5 text-sm font-bold text-leaf">
-              {t("results.match", { n: r.score })}
-            </span>
+            <div class="flex shrink-0 flex-col items-end">
+              <span class="rounded-full bg-leaf/10 px-2 py-0.5 text-sm font-bold text-leaf">{t("results.match", { n: r.score })}</span>
+              <button
+                type="button"
+                aria-pressed={comparing}
+                aria-label={t("results.compare.aria", { name: d.name })}
+                onClick={onCompare}
+                class={`-mr-1 inline-flex min-h-11 items-center gap-1.5 px-1 text-xs font-semibold ${comparing ? "text-brand" : "text-muted hover:text-brand"}`}
+              >
+                <span
+                  aria-hidden="true"
+                  class={`grid size-4 place-items-center rounded border text-[0.65rem] leading-none ${comparing ? "border-brand bg-brand text-white" : "border-stone-300 bg-white"}`}
+                >
+                  {comparing ? "✓" : ""}
+                </span>
+                {t("results.compare.toggle")}
+              </button>
+            </div>
           </div>
           <p class="mt-1 text-sm">
             {MODE_EMOJI[r.travel.mode]} {travelLine(t, r)} · {t(r.daysThere === 1 ? "results.dayThere" : "results.daysThere", { n: fmtDays(r.daysThere) })}
