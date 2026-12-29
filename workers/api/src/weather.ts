@@ -1,5 +1,6 @@
 /**
- * GET /api/weather?lat=&lng= – live 5-day forecast for a place in India.
+ * GET /api/weather?lat=&lng=[&alt=] – live 5-day forecast for a place in India.
+ * `alt` (metres, optional) corrects temperatures for hill stations the weather model's terrain smooths out.
  *
  * Proxies MET Norway Locationforecast 2.0 "compact" (free, CC BY 4.0) and returns a small daily summary:
  *   { lat, lng, updatedAt, days: [{ date, min, max, rainMm, symbol }], credit }
@@ -65,6 +66,13 @@ export interface MetResponse {
 
 /** Round to 2 decimals (MET asks for ≤4; 2 keeps cache keys few). */
 export const round2 = (n: number) => Math.round(n * 100) / 100;
+
+/** Parse optional ?alt= (metres above sea level, 0–9000) → rounded to 10 m; undefined when absent/invalid. */
+export function parseAlt(alt: string | undefined): number | undefined {
+  if (!alt || !/^\d{1,4}$/.test(alt)) return undefined;
+  const n = Number(alt);
+  return n <= 9000 ? Math.round(n / 10) * 10 : undefined;
+}
 
 /** Parse and validate ?lat=&lng=. Returns rounded coordinates or null. */
 export function parseCoords(lat: string | undefined, lng: string | undefined): { lat: number; lng: number } | null {
@@ -207,8 +215,9 @@ export function weatherApp(opts: WeatherOptions = {}) {
     }
   }
 
-  async function load(lat: number, lng: number): Promise<Outcome> {
-    const key = `${CACHE_PREFIX}?lat=${lat}&lng=${lng}`;
+  async function load(lat: number, lng: number, alt: number | undefined): Promise<Outcome> {
+    const altQ = alt === undefined ? "" : `&altitude=${alt}`;
+    const key = `${CACHE_PREFIX}?lat=${lat}&lng=${lng}${altQ}`;
     const t = now();
     const cached = await readCache(key);
     const usable = cached && t - cached.storedAt < MAX_STALE_MS ? cached : undefined;
@@ -216,7 +225,7 @@ export function weatherApp(opts: WeatherOptions = {}) {
 
     let res: Response;
     try {
-      res = await doFetch(`${MET_URL}?lat=${lat}&lon=${lng}`, {
+      res = await doFetch(`${MET_URL}?lat=${lat}&lon=${lng}${altQ}`, {
         headers: {
           "User-Agent": USER_AGENT,
           Accept: "application/json",
@@ -270,7 +279,7 @@ export function weatherApp(opts: WeatherOptions = {}) {
   app.get("/", async (c) => {
     const coords = parseCoords(c.req.query("lat"), c.req.query("lng"));
     if (!coords) return fail(c, 400, "invalid", "lat and lng must be numbers inside India");
-    const out = await load(coords.lat, coords.lng);
+    const out = await load(coords.lat, coords.lng, parseAlt(c.req.query("alt")));
     if ("error" in out) return fail(c, 502, "upstream", "Weather is unavailable right now");
     const { entry, source } = out;
     // browsers may reuse the answer until the forecast is due for refresh (1–30 min)

@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { CREDIT, MET_URL, USER_AGENT, freshUntil, parseCoords, summarise, weatherApp, type MetResponse } from "../src/weather";
+import { CREDIT, MET_URL, USER_AGENT, freshUntil, parseAlt, parseCoords, summarise, weatherApp, type MetResponse } from "../src/weather";
 
 const H = 3_600_000;
 // 29 Dec 2026 00:00 UTC = 05:30 IST
@@ -66,6 +66,17 @@ describe("parseCoords", () => {
     ["12", "120"],
   ])("rejects lat=%s lng=%s", (lat, lng) => {
     expect(parseCoords(lat, lng)).toBeNull();
+  });
+});
+
+describe("parseAlt", () => {
+  it("rounds to 10 m and ignores bad values", () => {
+    expect(parseAlt("2054")).toBe(2050);
+    expect(parseAlt("0")).toBe(0);
+    expect(parseAlt(undefined)).toBeUndefined();
+    expect(parseAlt("-5")).toBeUndefined();
+    expect(parseAlt("1e3")).toBeUndefined();
+    expect(parseAlt("9999")).toBeUndefined();
   });
 });
 
@@ -191,6 +202,17 @@ describe("GET /api/weather (mocked MET)", () => {
   it("returns 502 on a malformed MET body", async () => {
     const app = weatherApp({ fetch: vi.fn(async () => new Response("<html>", { status: 200 })), now: () => START, cache: null });
     expect((await app.request(url)).status).toBe(502);
+  });
+
+  it("passes altitude to MET and caches per altitude", async () => {
+    const fetchMock = vi.fn(async () => metResponse(metFixture()));
+    const app = weatherApp({ fetch: fetchMock, now: () => START, cache: null });
+    await app.request(`${url}&alt=2054`);
+    await app.request(`${url}&alt=2050`);
+    await app.request(url);
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect((fetchMock.mock.calls[0] as unknown as [string])[0]).toBe(`${MET_URL}?lat=12.42&lon=75.74&altitude=2050`);
+    expect((fetchMock.mock.calls[1] as unknown as [string])[0]).toBe(`${MET_URL}?lat=12.42&lon=75.74`);
   });
 
   it("rejects bad coordinates without calling MET", async () => {
