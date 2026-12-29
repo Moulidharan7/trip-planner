@@ -1,0 +1,50 @@
+id: simlipal
+name: Similipal National Park
+state: OR
+lat: 21.83
+lng: 86.33
+cat: [ forest ]
+interests: [ wildlife, waterfalls ]
+fit: { family: 4, friends: 4, couple: 4, solo: 4, kids: 3, seniors: 3 }
+best: [ 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - { months: [ 11, 12 ], tag: waterfalls, text: "Barehipani and Joranda falls still strong after the monsoon" }
+  - { months: [ 1, 2, 3 ], tag: wildlife, text: "Elephants, gaur, sambar and birds in the sal forest" }
+closures:
+  - { months: [ 7, 8, 9, 10 ], reason: "Park closed to tourists in the monsoon (usually mid-June to end of October)", hard: true }
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 500
+remote: 0.5
+airport: { code: BBI, name: Bhubaneswar, driveHours: 5 }
+railhead: { code: BPO, name: Baripada, driveHours: 1.5 }
+about: Vast sal-forest tiger reserve on the Mayurbhanj plateau, home to rare black (melanistic) tigers and two of Odisha's highest waterfalls.
+note: Entry is by online permit with a daily vehicle limit – book ahead. Stays are forest cottages and nature camps; tiger sightings are rare.
+permits: Online entry permit from the Similipal ecotourism website; vehicles enter via Pithabata (Baripada side) or Kaliani (Jashipur side) gates.
+places:
+  - name: Barehipani Falls
+    type: Waterfall
+    desc: Two-tiered waterfall of around 400 m, among the highest in India.
+  - name: Joranda Falls
+    type: Waterfall
+    desc: Single-drop waterfall plunging into a forest gorge.
+  - name: Gurguria
+    type: Nature
+    desc: Forest camp area with an orchid house and a small tribal museum.
+  - name: Chahala
+    type: Wildlife
+    desc: Old hunting-lodge clearing with a watchtower where elephants come to the salt lick.
+  - name: Ramatirtha Crocodile Centre
+    type: Wildlife
+    desc: Breeding centre for mugger crocodiles near Jashipur.
+  - name: Jungle safari
+    type: Wildlife
+    desc: Day-time jeep drives through the core forest roads.
+source: https://en.wikipedia.org/wiki/Simlipal_National_Park
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Simlipal_tiger_reserve.jpg/1280px-Simlipal_tiger_reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Simlipal_tiger_reserve.jpg
+  author: Sreejeetmaity1998
+  licence: CC BY-SA 4.0

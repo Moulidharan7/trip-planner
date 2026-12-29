@@ -1,0 +1,53 @@
+id: kohima
+name: Kohima & Dzükou Valley
+state: NL
+lat: 25.67
+lng: 94.11
+cat: [ hills ]
+interests: [ heritage, trekking, food, adventure ]
+fit: { family: 4, friends: 5, couple: 4, solo: 5, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 3, 4, 5 ]
+peak: [ 12 ]
+highlights:
+  - { months: [ 12 ], tag: festival, text: "Hornbill Festival (1–10 December) at Kisama with all Naga tribes" }
+  - { months: [ 6, 7 ], tag: blooms, text: "Dzükou lilies flower across the valley's grassy slopes" }
+closures:
+  - { months: [ 7, 8 ], reason: "Heavy monsoon rain and landslides on the Dimapur road; the Dzükou trail turns slippery", hard: false }
+days: [ 2, 4 ]
+budget: 2
+stayAltitudeM: 1300
+remote: 1
+airport: { code: DMU, name: Dimapur, driveHours: 2.5 }
+railhead: { code: DMV, name: Dimapur, driveHours: 2.5 }
+about: Nagaland's hill capital – WWII memorials, the Hornbill Festival, smoky Naga food, the green village of Khonoma and treks into the rolling Dzükou Valley.
+note: Book stays months ahead for the Hornbill Festival. Dzükou is a steep 3–5 hour hike from Viswema or Zakhama with a basic dormitory at the top.
+permits: Inner Line Permit (ILP) required for Indian nationals from outside Nagaland – apply online; foreign nationals register on arrival.
+places:
+  - name: Kohima War Cemetery
+    type: Heritage
+    desc: Beautifully kept WWII cemetery on the site of the 1944 Battle of Kohima.
+  - name: Naga Heritage Village, Kisama
+    type: Culture
+    desc: Open-air village of traditional tribal houses and the venue of the Hornbill Festival.
+  - name: Khonoma Green Village
+    type: Culture
+    desc: Angami village with terraced fields and community forest conservation, 20 km away.
+  - name: Dzükou Valley
+    type: Nature
+    desc: High grassland valley of streams and bamboo-covered hills, famous for its lilies.
+  - name: Japfu Peak
+    type: Adventure
+    desc: Nagaland's second-highest peak, a long day hike with sunrise views.
+  - name: Nagaland State Museum
+    type: Museum
+    desc: Displays of Naga tribal costumes, ornaments and a traditional log drum.
+  - name: Mary Help of Christians Cathedral
+    type: Heritage
+    desc: Large hilltop cathedral with a carved wooden crucifix.
+source: https://en.wikipedia.org/wiki/Kohima
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Kohima_skyline_from_Bara_Basti_%282024%29.jpg/1280px-Kohima_skyline_from_Bara_Basti_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Kohima_skyline_from_Bara_Basti_(2024).jpg
+  author: Ly.n0m
+  licence: CC BY-SA 4.0

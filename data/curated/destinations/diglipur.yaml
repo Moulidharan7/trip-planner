@@ -1,0 +1,44 @@
+id: diglipur
+name: Diglipur
+state: AN
+lat: 13.27
+lng: 92.98
+cat: [ beach, forest ]
+interests: [ beach, trekking, wildlife, relax ]
+fit: { family: 3, friends: 5, couple: 5, solo: 5, kids: 3, seniors: 2 }
+best: [ 11, 12, 1, 2, 3, 4 ]
+peak: [ 12, 1 ]
+highlights:
+  - { months: [ 12, 1, 2, 3 ], tag: wildlife, text: "Sea turtles nest on Kalipur beach" }
+  - { months: [ 11, 12, 1, 2, 3, 4 ], tag: beach-season, text: "Calm seas for the Ross and Smith sandbar" }
+closures:
+  - { months: [ 6, 7, 8, 9 ], reason: "Monsoon – rough seas, cancelled boats and leeches on the Saddle Peak trail", hard: false }
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 10
+remote: 2
+airport: { code: IXZ, name: Sri Vijaya Puram (Port Blair), driveHours: 11 }
+about: The far north of the Andaman Islands – twin islands joined by a white sandbar, turtle-nesting beaches and the islands' highest peak.
+note: About 11 hours by road (Andaman Trunk Road) or an overnight ferry from Sri Vijaya Puram. Few stays and patchy mobile signal.
+permits: The road crosses the Jarawa Tribal Reserve in escorted convoys – no stopping, photography or contact. Ross & Smith and Saddle Peak need forest permits from the Diglipur range office.
+places:
+  - name: Ross and Smith Islands
+    type: Island
+    desc: Two islands connected by a narrow white sandbar with clear water.
+  - name: Saddle Peak National Park
+    type: Adventure
+    desc: Day trek through rainforest to the top of the Andamans' highest peak (732 m).
+  - name: Kalipur Beach
+    type: Beach
+    desc: Grey-sand beach where olive ridley, green, hawksbill and leatherback turtles nest.
+  - name: Lamiya Bay
+    type: Beach
+    desc: Rocky cove at the foot of Saddle Peak, good for sunsets.
+  - name: Ramnagar Beach
+    type: Beach
+    desc: Quiet beach with shallow water south of Diglipur.
+  - name: Shyamnagar mud volcano
+    type: Nature
+    desc: Small bubbling mud volcano in the countryside.
+source: https://en.wikipedia.org/wiki/Diglipur
+verified: false

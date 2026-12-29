@@ -1,0 +1,49 @@
+id: namdapha
+name: Namdapha National Park
+state: AR
+lat: 27.50
+lng: 96.39
+cat: [ forest ]
+interests: [ wildlife, trekking, adventure ]
+fit: { family: 2, friends: 4, couple: 3, solo: 5, kids: 2, seniors: 1 }
+best: [ 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - { months: [ 11, 12, 1, 2, 3 ], tag: wildlife, text: "Hoolock gibbons, hornbills and hundreds of bird species in the dry season" }
+closures:
+  - { months: [ 6, 7, 8, 9 ], reason: "Monsoon rains make forest trails, river crossings and the road to Deban largely unusable", hard: false }
+days: [ 3, 4 ]
+budget: 2
+stayAltitudeM: 350
+remote: 1.5
+airport: { code: DIB, name: Dibrugarh, driveHours: 5 }
+railhead: { code: TSK, name: Tinsukia, driveHours: 4 }
+about: One of India's largest and wildest rainforest parks, rising from river plains to snow peaks, and the only park with four big cat species.
+note: Big cats are very rarely seen – come for the forest, gibbons and birds. Stays are basic (Deban forest rest house, Miao lodges); trekking needs a guide.
+permits: Inner Line Permit (ILP) for Indian nationals plus a park entry permit at Miao; foreign nationals need a Protected Area Permit.
+places:
+  - name: Deban forest camp
+    type: Nature
+    desc: Forest rest house on the Noa-Dihing river, the main base inside the park.
+  - name: Noa-Dihing river
+    type: Nature
+    desc: Wide jungle river crossed by boat at Deban, with sandbanks and birdlife.
+  - name: Haldibari and Firmbase trek
+    type: Adventure
+    desc: Multi-day guided trek deeper into the rainforest from Deban.
+  - name: Moti Jheel
+    type: Lake
+    desc: Forest pool on a short trail from Deban where animals come to drink.
+  - name: Miao museum and mini zoo
+    type: Museum
+    desc: Small museum and rescue zoo in Miao introducing the park's wildlife.
+  - name: Tibetan settlement, Choephelling
+    type: Culture
+    desc: Tibetan refugee village near Miao known for its handwoven carpets.
+source: https://en.wikipedia.org/wiki/Namdapha_National_Park
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Forest_snow_Namdapha_IMG_3373_04.jpg/1280px-Forest_snow_Namdapha_IMG_3373_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Forest_snow_Namdapha_IMG_3373_04.jpg
+  author: Rohit Naniwadekar
+  licence: CC BY-SA 4.0

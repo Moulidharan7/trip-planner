@@ -1,0 +1,53 @@
+id: dirang
+name: Dirang & Bomdila
+state: AR
+lat: 27.36
+lng: 92.24
+cat: [ hills ]
+interests: [ heritage, relax, trekking ]
+fit: { family: 4, friends: 4, couple: 4, solo: 4, kids: 3, seniors: 3 }
+best: [ 3, 4, 5, 10, 11 ]
+peak: [ 10, 11 ]
+highlights:
+  - { months: [ 11, 12, 1, 2 ], tag: wildlife, text: "Black-necked cranes winter in the Sangti Valley near Dirang" }
+  - { months: [ 3, 4 ], tag: blooms, text: "Rhododendrons and orchards blossom along the valley roads" }
+closures:
+  - { months: [ 6, 7, 8 ], reason: "Monsoon landslides often block the Bhalukpong–Bomdila road for hours", hard: false }
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 1560
+remote: 1.5
+airport: { code: TEZ, name: Tezpur, driveHours: 6 }
+railhead: { code: RPAN, name: Rangapara North, driveHours: 6 }
+about: Apple and kiwi orchards, hot springs and old Monpa villages in a river valley on the road to Tawang, with Bomdila's monasteries an hour above.
+note: A natural overnight halt on the Guwahati–Tawang drive; pair the two for a 6–7 day trip. Carry warm clothes from October to March.
+permits: Inner Line Permit (ILP) required for Indian nationals – apply online (eILP); foreign nationals need a Protected Area Permit.
+places:
+  - name: Dirang Dzong
+    type: Heritage
+    desc: Old fortified Monpa village of stone houses above the Dirang river.
+  - name: Sangti Valley
+    type: Nature
+    desc: Wide riverside valley of farms and fruit orchards, winter home of black-necked cranes.
+  - name: Dirang hot springs
+    type: Experience
+    desc: Natural sulphur springs by the river, a short walk from town.
+  - name: Yak Research Centre, Nyukmadung
+    type: Experience
+    desc: National research farm on the high road towards Sela where you can see yaks up close.
+  - name: Gontse Gaden Rabgyel Ling Monastery, Bomdila
+    type: Temple
+    desc: Large Gelugpa monastery in Bomdila with prayer halls and views of the Himalaya.
+  - name: Thembang village
+    type: Culture
+    desc: Ancient walled Monpa village with a community-run homestay programme.
+  - name: Kiwi and apple orchards
+    type: Experience
+    desc: Fruit farms around Dirang, busiest at harvest in autumn.
+source: https://en.wikipedia.org/wiki/Dirang
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Dirang_Valley.jpg/1280px-Dirang_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Dirang_Valley.jpg
+  author: Itrajib
+  licence: CC BY-SA 4.0

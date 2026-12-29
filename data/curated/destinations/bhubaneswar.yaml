@@ -1,0 +1,45 @@
+id: bhubaneswar
+name: Bhubaneswar
+state: OR
+lat: 20.27
+lng: 85.84
+cat: [ plains ]
+interests: [ heritage, pilgrimage, food ]
+fit: { family: 4, friends: 4, couple: 4, solo: 4, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - { months: [ 1 ], tag: festival, text: "Mukteswar Dance Festival of Odissi dance at the Mukteshwar Temple" }
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 45
+remote: 0
+airport: { code: BBI, name: Bhubaneswar, driveHours: 0.25 }
+railhead: { code: BBS, name: Bhubaneswar, driveHours: 0.1 }
+about: Odisha's 'Temple City', with finely carved Kalinga-style temples, 2,000-year-old Jain caves and the Dhauli peace pagoda where Ashoka renounced war.
+note: Summers (April–June) are very hot. Non-Hindus cannot enter the Lingaraj Temple but can view it from a platform outside. Puri and Konark are 1–1.5 h away.
+places:
+  - name: Lingaraj Temple
+    type: Temple
+    desc: The city's grandest 11th-century temple to Shiva, with a towering spire.
+  - name: Mukteshwar Temple
+    type: Temple
+    desc: Small 10th-century temple famous for its carved stone gateway arch.
+  - name: Rajarani Temple
+    type: Temple
+    desc: Elegant temple in reddish-gold sandstone set in a landscaped lawn.
+  - name: Udayagiri and Khandagiri Caves
+    type: Cave
+    desc: Rock-cut Jain monastery caves from the 2nd century BCE on twin hills.
+  - name: Dhauli Shanti Stupa
+    type: Heritage
+    desc: White peace pagoda above the Kalinga battlefield, near Ashoka's rock edicts.
+  - name: Nandankanan Zoological Park
+    type: Wildlife
+    desc: Large zoo and botanical garden known for its white tigers and lion safari.
+  - name: Odisha State Museum
+    type: Museum
+    desc: Palm-leaf manuscripts, sculpture and tribal galleries.
+source: https://en.wikipedia.org/wiki/Bhubaneswar
+verified: false

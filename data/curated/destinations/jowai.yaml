@@ -1,0 +1,49 @@
+id: jowai
+name: Jaintia Hills (Jowai)
+state: ML
+lat: 25.45
+lng: 92.20
+cat: [ hills ]
+interests: [ waterfalls, heritage, relax ]
+fit: { family: 4, friends: 5, couple: 5, solo: 4, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3, 4 ]
+peak: [ 10, 12 ]
+highlights:
+  - { months: [ 7 ], tag: festival, text: "Behdienkhlam, the Pnar community's festival to drive away disease, in Jowai" }
+  - { months: [ 9, 10 ], tag: waterfalls, text: "Krang Suri and Phe Phe falls in full flow after the rains" }
+closures:
+  - { months: [ 6, 7, 8 ], reason: "Heavy monsoon; Krang Suri's pool is sometimes closed to swimmers for safety", hard: false }
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 1380
+remote: 0.5
+airport: { code: SHL, name: Shillong (Umroi), driveHours: 2 }
+railhead: { code: GHY, name: Guwahati, driveHours: 3.5 }
+about: Quieter eastern Meghalaya of rolling hills, the turquoise pool of Krang Suri falls, stone monoliths and the old Jaintia kingdom's temples.
+note: About 1.5 h from Shillong; an easy add-on to a Shillong and Dawki trip. Meghalaya registers tourists online but needs no permit.
+places:
+  - name: Krang Suri Falls
+    type: Waterfall
+    desc: Waterfall dropping into a clear blue pool where you can swim with a life jacket.
+  - name: Nartiang Monoliths
+    type: Heritage
+    desc: One of the largest groups of standing stones in the world, raised by Jaintia rulers.
+  - name: Nartiang Durga Temple
+    type: Temple
+    desc: Old shrine of the Jaintia kings, considered a Shakti Peetha.
+  - name: Thadlaskein Lake
+    type: Lake
+    desc: Historic lake said to have been dug by a Jaintia chief's followers, with boating.
+  - name: Phe Phe Falls
+    type: Waterfall
+    desc: Cascade over rock ledges into a series of pools near Jowai.
+  - name: Syntu Ksiar
+    type: Nature
+    desc: Riverside spot on the Myntdu river by Jowai, popular for picnics.
+source: https://en.wikipedia.org/wiki/Jowai
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Panoramic_Thadlaskein.jpg/1280px-Panoramic_Thadlaskein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Panoramic_Thadlaskein.jpg
+  author: Arindam Das
+  licence: CC BY-SA 4.0

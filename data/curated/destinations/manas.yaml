@@ -1,0 +1,48 @@
+id: manas
+name: Manas National Park
+state: AS
+lat: 26.72
+lng: 90.97
+cat: [ forest ]
+interests: [ wildlife, relax ]
+fit: { family: 4, friends: 4, couple: 4, solo: 4, kids: 4, seniors: 3 }
+best: [ 11, 12, 1, 2, 3, 4 ]
+peak: [ 12, 1 ]
+highlights:
+  - { months: [ 11, 12, 1, 2, 3, 4 ], tag: wildlife, text: "Jeep safaris for elephants, wild buffalo, golden langur and the rare Bengal florican" }
+closures:
+  - { months: [ 6, 7, 8, 9 ], reason: "Park closed to tourists during the monsoon", hard: true }
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 100
+remote: 0.5
+airport: { code: GAU, name: Guwahati, driveHours: 3.5 }
+railhead: { code: BPRD, name: Barpeta Road, driveHours: 0.75 }
+about: UNESCO-listed tiger and elephant reserve in the Himalayan foothills on the Bhutan border, with grasslands, forest and the Manas river.
+note: Usually closed from June to September (dates set each year by the forest department). Fewer crowds than Kaziranga.
+places:
+  - name: Bansbari Range
+    type: Wildlife
+    desc: Main tourist range with jeep safaris through grassland and sal forest.
+  - name: Mathanguri
+    type: Viewpoint
+    desc: Forest lodge on the Manas river facing the hills of Bhutan.
+  - name: Manas river boating
+    type: Experience
+    desc: Boat trips along the clear Manas river at the Bhutan border.
+  - name: Bhuyanpara Range
+    type: Wildlife
+    desc: Quieter eastern range known for elephants and grassland birds.
+  - name: Panbari forest
+    type: Nature
+    desc: Patch of tall forest near Bansbari good for hornbills and langurs.
+  - name: Bodo village visits
+    type: Culture
+    desc: Community-run visits to Bodo villages for weaving, food and dance.
+source: https://en.wikipedia.org/wiki/Manas_National_Park
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Manas_landscape_rhino.jpg/1280px-Manas_landscape_rhino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Manas_landscape_rhino.jpg
+  author: AmAnand
+  licence: CC0

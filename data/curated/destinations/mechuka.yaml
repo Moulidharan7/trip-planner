@@ -1,0 +1,49 @@
+id: mechuka
+name: Mechuka
+state: AR
+lat: 28.60
+lng: 94.13
+cat: [ hills ]
+interests: [ adventure, relax, trekking, heritage ]
+fit: { family: 2, friends: 5, couple: 4, solo: 5, kids: 2, seniors: 1 }
+best: [ 3, 4, 5, 10, 11 ]
+peak: [ 10, 11 ]
+highlights:
+  - { months: [ 12, 1, 2 ], tag: snow, text: "Snowfall on the valley rim and surrounding ridges in midwinter" }
+closures:
+  - { months: [ 6, 7, 8 ], reason: "Monsoon landslides frequently cut the long road via Aalo", hard: false }
+days: [ 3, 4 ]
+budget: 2
+stayAltitudeM: 1830
+remote: 2.5
+airport: { code: DIB, name: Dibrugarh, driveHours: 15 }
+railhead: { code: DBRG, name: Dibrugarh, driveHours: 15 }
+about: A remote Memba valley close to the China border, with a 400-year-old monastery, a fast blue river and grassy meadows ringed by snow peaks.
+note: Usually reached in two days by road via Aalo (overnight there). Phone signal and ATMs are limited – carry cash.
+permits: Inner Line Permit (ILP) required for Indian nationals – apply online (eILP); foreign nationals need a Protected Area Permit.
+places:
+  - name: Samten Yongcha Monastery
+    type: Temple
+    desc: Hilltop Mahayana monastery said to be around 400 years old, overlooking the valley.
+  - name: Yargyap Chu river
+    type: Nature
+    desc: Clear, fast river winding through the valley floor – good for riverside walks and camps.
+  - name: Guru Nanak Taposthan
+    type: Temple
+    desc: Gurudwara at a spot associated with Guru Nanak's travels, looked after by the army.
+  - name: Hanuman Point
+    type: Viewpoint
+    desc: Lookout with a sweeping view of the whole Mechuka valley.
+  - name: Siko Dido Falls
+    type: Waterfall
+    desc: Waterfall on the approach road a short drive from town.
+  - name: Memba villages
+    type: Culture
+    desc: Wooden houses, prayer flags and farm life of the Memba community, with homestays.
+source: https://en.wikipedia.org/wiki/Mechuka
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Mechuka_overview_2.jpg/1280px-Mechuka_overview_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Mechuka_overview_2.jpg
+  author: Quentin Talon & Mario Geiger
+  licence: CC BY-SA 3.0
