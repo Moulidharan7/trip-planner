@@ -1,0 +1,74 @@
+id: warangal
+name: Warangal
+state: TG
+lat: 17.97
+lng: 79.59
+cat:
+  - plains
+interests:
+  - heritage
+  - pilgrimage
+fit:
+  family: 4
+  friends: 4
+  couple: 4
+  solo: 4
+  kids: 3
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+peak:
+  - 12
+  - 1
+highlights:
+  - months:
+      - 9
+      - 10
+    tag: festival
+    text: Bathukamma flower festival celebrated across Telangana
+days:
+  - 1
+  - 2
+budget: 1
+stayAltitudeM: 270
+remote: 0
+airport:
+  code: HYD
+  name: Hyderabad
+  driveHours: 3
+railhead:
+  code: WL
+  name: Warangal
+  driveHours: 0.25
+about: Old Kakatiya capital with carved stone gateways, star-shaped temples and the UNESCO-listed Ramappa temple nearby.
+note: Ramappa Temple and Laknavaram Lake are each about 1.5–2 hours from the city – combine them in one day.
+places:
+  - name: Warangal Fort
+    type: Fort
+    desc: Ruined Kakatiya fort famous for its four ornate stone gateways (Kakatiya Kala Thoranam).
+  - name: Thousand Pillar Temple, Hanamkonda
+    type: Temple
+    desc: 12th-century Kakatiya temple with finely carved pillars and a large Nandi.
+  - name: Ramappa Temple
+    type: Heritage
+    desc: UNESCO World Heritage temple at Palampet, known for its sculptures and light bricks.
+  - name: Bhadrakali Temple
+    type: Temple
+    desc: Hillside temple to the goddess Bhadrakali beside a lake.
+  - name: Laknavaram Lake
+    type: Lake
+    desc: Forest-fringed lake with a hanging bridge and small islands.
+  - name: Pakhal Lake
+    type: Lake
+    desc: Kakatiya-era lake inside a wildlife sanctuary.
+source: https://en.wikipedia.org/wiki/Warangal
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/1000pillar_temple_warangal.jpg/1280px-1000pillar_temple_warangal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:1000pillar_temple_warangal.jpg
+  author: Nikhil B
+  licence: CC BY 3.0

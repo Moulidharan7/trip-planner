@@ -1,0 +1,102 @@
+id: south-goa
+name: South Goa
+state: GA
+lat: 15.27
+lng: 73.96
+cat:
+  - beach
+interests:
+  - beach
+  - relax
+  - food
+  - waterfalls
+  - heritage
+fit:
+  family: 5
+  friends: 4
+  couple: 5
+  solo: 4
+  kids: 5
+  seniors: 4
+best:
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 11
+  - 12
+  - 1
+highlights:
+  - months:
+      - 11
+      - 12
+      - 1
+      - 2
+      - 3
+    tag: beach-season
+    text: Calm water for swimming and kayaking in quiet coves
+  - months:
+      - 7
+      - 8
+      - 9
+    tag: waterfalls
+    text: Dudhsagar Falls at full force, seen from trains on the Madgaon–Londa line
+closures:
+  - months:
+      - 6
+      - 7
+      - 8
+      - 9
+    reason: Beach shacks, water sports and the Dudhsagar jeep safari pause in the monsoon
+    hard: false
+days:
+  - 2
+  - 4
+budget: 2
+stayAltitudeM: 10
+remote: 0
+airport:
+  code: GOI
+  name: Goa (Dabolim)
+  driveHours: 0.75
+railhead:
+  code: MAO
+  name: Madgaon
+  driveHours: 0.5
+about: Goa's calmer side – wide, uncrowded beaches, palm-fringed coves, old Portuguese mansions and forest waterfalls inland.
+note: Palolem and Agonda are about 1–1.5 hours south of Madgaon. Trekking along the railway track to Dudhsagar is prohibited.
+places:
+  - name: Palolem Beach
+    type: Beach
+    desc: Crescent-shaped bay with gentle water, kayaks and beach huts.
+  - name: Colva & Benaulim Beaches
+    type: Beach
+    desc: Long sandy stretch near Madgaon, easy for families.
+  - name: Agonda Beach
+    type: Beach
+    desc: Quiet beach where olive ridley turtles nest in season.
+  - name: Butterfly Beach
+    type: Beach
+    desc: Small cove near Palolem usually reached by boat.
+  - name: Cabo de Rama Fort
+    type: Fort
+    desc: Clifftop fort ruins with a small chapel and sea views.
+  - name: Dudhsagar Falls
+    type: Waterfall
+    desc: Tall four-tiered waterfall on the Karnataka border, reached by jeep safari from Collem.
+  - name: Cotigao Wildlife Sanctuary
+    type: Wildlife
+    desc: Forested sanctuary in the far south with tree-top watchtowers.
+  - name: Menezes Braganza House, Chandor
+    type: Heritage
+    desc: Grand Portuguese-era family mansion open for guided visits.
+source: https://en.wikipedia.org/wiki/South_Goa_district
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Palolem_Beach%2C_South_Goa.jpg/1280px-Palolem_Beach%2C_South_Goa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Palolem_Beach,_South_Goa.jpg
+  author: iMahesh
+  licence: CC BY-SA 4.0

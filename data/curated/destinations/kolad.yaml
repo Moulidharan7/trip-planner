@@ -1,0 +1,89 @@
+id: kolad
+name: Kolad
+state: MH
+lat: 18.42
+lng: 73.25
+cat:
+  - forest
+  - hills
+interests:
+  - adventure
+  - waterfalls
+  - relax
+fit:
+  family: 3
+  friends: 5
+  couple: 4
+  solo: 3
+  kids: 2
+  seniors: 1
+best:
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+peak:
+  - 7
+  - 8
+  - 9
+highlights:
+  - months:
+      - 6
+      - 7
+      - 8
+      - 9
+    tag: rafting
+    text: White-water rafting on the Kundalika, liveliest in the monsoon
+  - months:
+      - 7
+      - 8
+      - 9
+    tag: waterfalls
+    text: Devkund and Tamhini Ghat waterfalls in full flow
+days:
+  - 1
+  - 2
+budget: 1
+stayAltitudeM: 20
+remote: 0
+airport:
+  code: PNQ
+  name: Pune
+  driveHours: 3
+railhead:
+  code: KOL
+  name: Kolad
+  driveHours: 0.5
+about: Riverside adventure base on the Kundalika – rafting on dam-released water, jungle waterfalls and camps, a short drive from Mumbai and Pune.
+note: Rafting depends on water released from the upstream dam, so runs are usually in the morning – book ahead and check age limits with the operator. Mumbai is also about 3 hours by road.
+places:
+  - name: Kundalika River Rafting
+    type: Adventure
+    desc: Guided rafting runs with small rapids on one of Maharashtra's few rafting rivers.
+  - name: Devkund Waterfall
+    type: Waterfall
+    desc: Forest walk from Bhira village to a waterfall plunging into a deep pool.
+  - name: Bhira Dam
+    type: Dam
+    desc: Reservoir upstream of Kolad whose releases keep the river runnable.
+  - name: Tamhini Ghat
+    type: Viewpoint
+    desc: Mountain pass towards Pune, full of roadside waterfalls in the monsoon.
+  - name: Plus Valley
+    type: Adventure
+    desc: Rocky ravine trek near Tamhini Ghat, best after the heaviest rains ease.
+  - name: Riverside camps
+    type: Experience
+    desc: Tents and cottages along the Kundalika with kayaking, zip-lines and river crossing.
+source: https://en.wikipedia.org/wiki/Kolad
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/5/57/Kundalika.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Kundalika.jpg
+  author: Samy293
+  licence: CC BY-SA 3.0

@@ -1,0 +1,90 @@
+id: tirupati
+name: Tirupati & Tirumala
+state: AP
+lat: 13.64
+lng: 79.42
+cat:
+  - hills
+interests:
+  - pilgrimage
+  - heritage
+fit:
+  family: 5
+  friends: 3
+  couple: 3
+  solo: 3
+  kids: 4
+  seniors: 4
+best:
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+peak:
+  - 5
+  - 6
+  - 9
+  - 10
+  - 12
+  - 1
+highlights:
+  - months:
+      - 9
+      - 10
+    tag: festival
+    text: Annual Brahmotsavam with grand processions at Tirumala
+  - months:
+      - 12
+      - 1
+    tag: festival
+    text: Vaikuntha Ekadasi, one of the busiest days of the year at the temple
+days:
+  - 1
+  - 2
+budget: 1
+stayAltitudeM: 980
+remote: 0
+airport:
+  code: TIR
+  name: Tirupati
+  driveHours: 0.5
+railhead:
+  code: TPTY
+  name: Tirupati
+  driveHours: 0
+about: One of the world's most visited shrines – the Venkateswara temple on the Tirumala hills, with old temples and forest waterfalls around Tirupati.
+note: Book darshan slots and rooms early on the official TTD website. A traditional dress code applies for darshan, and queues can take many hours at peak times.
+places:
+  - name: Sri Venkateswara Temple, Tirumala
+    type: Temple
+    desc: Hilltop temple to Lord Venkateswara, among the most visited shrines in the world.
+  - name: Alipiri footpath
+    type: Experience
+    desc: Covered stepped path climbing thousands of steps from Tirupati to Tirumala.
+  - name: Sri Padmavathi Ammavari Temple, Tiruchanur
+    type: Temple
+    desc: Temple to the goddess Padmavathi, traditionally visited along with Tirumala.
+  - name: Sri Govindaraja Swamy Temple
+    type: Temple
+    desc: Large temple with a tall gopuram in the heart of Tirupati town.
+  - name: Silathoranam
+    type: Nature
+    desc: Rare natural rock arch on the Tirumala hills.
+  - name: Sri Kalahasti Temple
+    type: Temple
+    desc: Shiva temple revered as the Vayu (air) linga, about an hour from Tirupati.
+  - name: Talakona Waterfall
+    type: Waterfall
+    desc: Tall waterfall in the forests of Sri Venkateswara National Park.
+  - name: Chandragiri Fort
+    type: Fort
+    desc: Vijayanagara-era fort with the Raja Mahal palace museum.
+source: https://en.wikipedia.org/wiki/Tirupati
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/1280px-Tirumala_090615.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Tirumala_090615.jpg
+  author: Nikhilb239
+  licence: CC BY-SA 4.0

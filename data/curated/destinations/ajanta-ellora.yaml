@@ -1,0 +1,87 @@
+id: ajanta-ellora
+name: Ajanta & Ellora
+state: MH
+lat: 19.88
+lng: 75.34
+cat:
+  - plains
+interests:
+  - heritage
+  - pilgrimage
+fit:
+  family: 4
+  friends: 4
+  couple: 4
+  solo: 4
+  kids: 3
+  seniors: 3
+best:
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 1
+  - 2
+  - 3
+peak:
+  - 10
+  - 11
+  - 12
+  - 1
+highlights:
+  - months:
+      - 7
+      - 8
+      - 9
+    tag: monsoon
+    text: The horseshoe gorge at Ajanta turns green, with waterfalls in the ravine
+days:
+  - 2
+  - 3
+budget: 2
+stayAltitudeM: 570
+remote: 0
+airport:
+  code: IXU
+  name: Aurangabad (Chhatrapati Sambhajinagar)
+  driveHours: 1
+railhead:
+  code: CPSN
+  name: Chhatrapati Sambhajinagar (Aurangabad)
+  driveHours: 1
+about: Two UNESCO cave sites from Aurangabad – Ajanta's ancient Buddhist murals and Ellora's rock-cut Kailasa temple carved from a single cliff.
+note: Ajanta is usually closed on Mondays and Ellora on Tuesdays. Ajanta is about 100 km from the city, so plan it as a separate day. Expect a lot of walking and steps.
+places:
+  - name: Ajanta Caves
+    type: Cave
+    desc: Around 30 Buddhist rock-cut caves with some of India's finest ancient wall paintings.
+  - name: Ellora Caves
+    type: Cave
+    desc: Buddhist, Hindu and Jain caves carved side by side along a basalt cliff.
+  - name: Kailasa Temple (Ellora Cave 16)
+    type: Temple
+    desc: Enormous temple cut top-down out of one rock – Ellora's centrepiece.
+  - name: Grishneshwar Temple
+    type: Temple
+    desc: One of the twelve Jyotirlinga shrines, just down the road from Ellora.
+  - name: Daulatabad Fort
+    type: Fort
+    desc: Hilltop citadel of Devagiri with moats and a pitch-dark tunnel to climb through.
+  - name: Bibi Ka Maqbara
+    type: Heritage
+    desc: Mughal-era mausoleum modelled on the Taj Mahal, in the city.
+  - name: Aurangabad Caves
+    type: Cave
+    desc: Smaller, quieter Buddhist caves on the hills at the city's edge.
+  - name: Panchakki
+    type: Heritage
+    desc: Old water mill driven by water channelled from the hills.
+source: https://en.wikipedia.org/wiki/Ajanta_Caves
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Ajanta_%2863%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Ajanta_(63).jpg
+  author: Soman
+  licence: CC BY 2.5
