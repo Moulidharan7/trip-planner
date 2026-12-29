@@ -51,8 +51,8 @@ const source = "https://www.staffnews.in/2026/07/list-of-holidays-2027-to-be-obs
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
 
   <header class="mb-5">
-    <p class="text-sm font-semibold text-brand-dark">🗓️ {t(lang, "lw.kicker", { year })}</p>
-    <h1 class="mt-1 text-2xl font-extrabold leading-tight sm:text-3xl">{title}</h1>
+    <p class="eyebrow">🗓️ {t(lang, "lw.kicker", { year })}</p>
+    <h1 class="mt-2 text-[1.75rem] font-extrabold leading-tight sm:text-4xl">{title}</h1>
     <p class="mt-2 text-base text-stone-700">
       {t(lang, "lw.intro", { natural: natural.length, hacks: hacks.length, maxDays })}
     </p>
@@ -69,9 +69,9 @@ const source = "https://www.staffnews.in/2026/07/list-of-holidays-2027-to-be-obs
   <LongWeekendPlanner client:idle lang={lang} year={year} holidays={holidays} cities={cityOptions} site={site} />
 
   <section class="mt-8" aria-labelledby="hol-h">
-    <h2 id="hol-h" class="text-xl font-bold">{t(lang, "lw.allTitle", { year })}</h2>
+    <h2 id="hol-h" class="h-section">{t(lang, "lw.allTitle", { year })}</h2>
     <p class="mt-1 text-sm text-muted">{t(lang, "lw.allSub", { n: gazetted.length, onWeekend })}</p>
-    <table class="mt-3 w-full overflow-hidden rounded-2xl border border-stone-200 bg-white text-sm">
+    <table class="mt-3 w-full overflow-hidden rounded-2xl border border-line bg-surface text-sm shadow-sm">
       <thead class="bg-stone-50 text-left">
         <tr>
           <th scope="col" class="px-3 py-2 font-semibold">{t(lang, "lw.col.date")}</th>
@@ -90,7 +90,7 @@ const source = "https://www.staffnews.in/2026/07/list-of-holidays-2027-to-be-obs
         ))}
       </tbody>
     </table>
-    <details class="mt-3 rounded-2xl border border-stone-200 bg-white p-3">
+    <details class="mt-3 rounded-2xl border border-line bg-surface p-3 shadow-xs">
       <summary class="min-h-11 cursor-pointer py-2 text-sm font-semibold">{t(lang, "lw.optionalTitle", { n: restricted.length })}</summary>
       <ul class="mt-1 space-y-1 text-sm">
         {restricted.map((h) => (
@@ -104,10 +104,10 @@ const source = "https://www.staffnews.in/2026/07/list-of-holidays-2027-to-be-obs
   </section>
 
   <section class="mt-8 mb-4" aria-labelledby="faq-h">
-    <h2 id="faq-h" class="text-xl font-bold">{t(lang, "lw.faqTitle")}</h2>
+    <h2 id="faq-h" class="h-section">{t(lang, "lw.faqTitle")}</h2>
     <div class="mt-3 space-y-2">
       {faqs.map((f) => (
-        <details class="rounded-2xl border border-stone-200 bg-white p-3">
+        <details class="rounded-2xl border border-line bg-surface p-3 shadow-xs">
           <summary class="min-h-11 cursor-pointer py-2 font-semibold">{f.q}</summary>
           <p class="mt-1 text-sm text-stone-700">{f.a}</p>
         </details>

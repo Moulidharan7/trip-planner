@@ -2,7 +2,10 @@
 import Base from "../layouts/Base.astro";
 ---
 <Base lang="en" title="Offline" path="/offline">
-  <h1 class="text-xl font-bold">You're offline</h1>
-  <p class="mt-2">Saved trips still work. Reconnect to search for new places.</p>
-  <a class="underline" href="/saved">Open saved trips</a>
+  <div class="card mx-auto mt-6 max-w-md p-6 text-center">
+    <img src="/icons/icon.svg" alt="" width="56" height="56" class="mx-auto size-14 drop-shadow-md" />
+    <h1 class="mt-4 text-2xl font-extrabold">You're offline</h1>
+    <p class="mt-2 text-muted">Saved trips still work. Reconnect to search for new places.</p>
+    <a class="btn btn-primary mt-5" href="/saved">Open saved trips</a>
+  </div>
 </Base>

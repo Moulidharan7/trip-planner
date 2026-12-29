@@ -175,7 +175,7 @@ export default function CityPicker({ t, cities, value, place, onChange, id, labe
         aria-invalid={!!error}
         autocomplete="off"
         placeholder={t("finder.city.placeholder")}
-        class={`w-full min-h-12 rounded-xl border bg-white px-4 text-base ${error ? "border-red-600" : "border-stone-300"}`}
+        class={`w-full min-h-12 rounded-xl border bg-surface px-4 text-base shadow-xs placeholder:text-muted/80 ${error ? "border-red-600" : "border-line"}`}
         value={text ?? shown}
         onFocus={(e) => {
           (e.currentTarget as HTMLInputElement).select();
@@ -196,11 +196,11 @@ export default function CityPicker({ t, cities, value, place, onChange, id, labe
           id={listId}
           role="listbox"
           aria-label={label}
-          class="absolute z-30 mt-1 max-h-72 w-full overflow-auto rounded-xl border border-stone-200 bg-white shadow-lg"
+          class="absolute z-30 mt-1.5 max-h-72 w-full overflow-auto rounded-2xl border border-line bg-surface py-1 shadow-lg"
         >
           {opts.map((o, i) => [
             i === firstPlace && (
-              <li key="towns-h" aria-hidden="true" class="border-t border-stone-100 px-4 pb-1 pt-2 text-xs font-semibold text-muted">
+              <li key="towns-h" aria-hidden="true" class="mt-1 border-t border-line px-4 pb-1 pt-2.5 first:mt-0 first:border-t-0 text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-brand">
                 {t("finder.city.towns")}
               </li>
             ),
@@ -209,11 +209,11 @@ export default function CityPicker({ t, cities, value, place, onChange, id, labe
               id={optId(o)}
               role="option"
               aria-selected={isSelected(o)}
-              class={`flex min-h-11 cursor-pointer items-center justify-between gap-3 px-4 ${i === active ? "bg-orange-50" : ""}`}
+              class={`flex min-h-11 cursor-pointer items-center justify-between gap-3 px-4 ${i === active ? "bg-brand-50 text-brand-dark" : ""}`}
               onMouseDown={(e) => e.preventDefault()}
               onClick={() => pick(o)}
             >
-              <span class="min-w-0 [overflow-wrap:anywhere]">{o.city ? o.city.name : o.place.name}</span>
+              <span class="min-w-0 font-medium [overflow-wrap:anywhere]">{o.city ? o.city.name : o.place.name}</span>
               <span class="shrink-0 text-right text-xs text-muted">{o.city ? o.city.state : placeContext(o.place)}</span>
             </li>,
           ])}
@@ -229,7 +229,7 @@ export default function CityPicker({ t, cities, value, place, onChange, id, labe
       <div class="mt-2 flex flex-wrap items-center gap-2 text-sm">
         <button
           type="button"
-          class="inline-flex min-h-11 items-center gap-1 rounded-full px-3 text-sky underline-offset-2 hover:underline"
+          class="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-brand-50 px-3.5 font-semibold text-brand-dark transition-colors hover:bg-brand-100 disabled:opacity-60"
           onClick={locate}
           disabled={loc === "busy"}
         >
