@@ -1,6 +1,7 @@
 /**
  * Results island: reads the query from the URL, loads the bundle, ranks with the engine and shows
  * a list ⇄ Weekend Map, "Why not X?" and a share bar (WhatsApp text of the top 5).
+ * The start can be a curated city, a town/suburb or a rounded GPS point (`at`/`n`/`me` params, see lib/query).
  */
 import { useEffect, useMemo, useState } from "preact/hooks";
 import type { ComponentType } from "preact";
@@ -12,6 +13,8 @@ import {
   langHref,
   makeT,
   msgText,
+  originName,
+  originText,
   querySummary,
   STATE_NAMES,
   thumbUrl,
@@ -21,7 +24,7 @@ import {
   type Lang,
   type Tr,
 } from "../../lib/format";
-import { loadBundle, readQuery, rememberedCity, writeQuery } from "../../lib/query";
+import { loadBundle, readQuery, withRememberedOrigin, writeQuery, type OriginPlace } from "../../lib/query";
 import ShareBar from "../../components/share/ShareBar";
 import AddToVote from "../../components/vote/AddToVote";
 import type { WeekendMapProps } from "../../components/map/WeekendMap";
@@ -35,7 +38,7 @@ type State =
   | { kind: "loading" }
   | { kind: "error" }
   | { kind: "nocity" }
-  | { kind: "ready"; data: DataBundle; query: Query; results: Result[] };
+  | { kind: "ready"; data: DataBundle; query: Query; place?: OriginPlace; results: Result[] };
 
 const PAGE = 20;
 
@@ -51,13 +54,9 @@ export default function Results({ lang, strings }: ResultsProps) {
     loadBundle()
       .then((data) => {
         const ids = data.cities.map((c) => c.id);
-        const { query, hasCity } = readQuery(location.search, ids);
-        if (!hasCity) {
-          const saved = rememberedCity();
-          if (!saved || !ids.includes(saved)) return setState({ kind: "nocity" });
-          query.originId = saved;
-        }
-        setState({ kind: "ready", data, query, results: rank(query, data) });
+        const { query, hasCity, place } = withRememberedOrigin(readQuery(location.search, ids), ids);
+        if (!hasCity) return setState({ kind: "nocity" });
+        setState({ kind: "ready", data, query, place, results: rank(query, data) });
       })
       .catch(() => setState({ kind: "error" }));
   }
@@ -92,11 +91,12 @@ export default function Results({ lang, strings }: ResultsProps) {
       </div>
     );
 
-  const { data, query, results } = state;
+  const { data, query, place, results } = state;
   const city = data.cities.find((c) => c.id === query.originId)!;
+  const from = originName(city.name, place); // "Whitefield" / "Whitefield, Bengaluru" / "Bengaluru"
   const dests = new Map(data.destinations.map((d) => [d.id, d]));
-  const qs = writeQuery(query);
-  const summary = querySummary(t, query, city.name);
+  const qs = writeQuery(query, undefined, place);
+  const summary = querySummary(t, query, originText(t, city.name, place));
 
   function select(id: string) {
     const i = results.findIndex((r) => r.id === id);
@@ -107,7 +107,7 @@ export default function Results({ lang, strings }: ResultsProps) {
 
   const top5 = results.slice(0, 5);
   const shareText = [
-    `*${t("results.share.title", { city: city.name })}*`,
+    `*${t("results.share.title", { city: from })}*`,
     t("results.share.intro", { summary }),
     "",
     ...top5.map((r, i) => `${i + 1}. *${dests.get(r.id)?.name}* – ${t("results.match", { n: r.score })} · ${travelLine(t, r)}`),
@@ -148,12 +148,12 @@ export default function Results({ lang, strings }: ResultsProps) {
           </div>
 
           {view === "map" ? (
-            <section class="mt-3" aria-label={t("results.mapTitle", { city: city.name })}>
-              <h3 class="mb-2 text-sm font-semibold">{t("results.mapTitle", { city: city.name })}</h3>
+            <section class="mt-3" aria-label={t("results.mapTitle", { city: from })}>
+              <h3 class="mb-2 text-sm font-semibold">{t("results.mapTitle", { city: from })}</h3>
               {MapView ? (
                 <MapView
                   lang={lang}
-                  origin={{ name: city.name, lat: city.lat, lng: city.lng }}
+                  origin={{ name: from, lat: place?.lat ?? city.lat, lng: place?.lng ?? city.lng }}
                   points={results.map((r) => {
                     const d = dests.get(r.id)!;
                     return { id: r.id, name: d.name, lat: d.lat, lng: d.lng, band: travelBand(r), score: r.score };
@@ -188,11 +188,11 @@ export default function Results({ lang, strings }: ResultsProps) {
             </h2>
             <ShareBar
               lang={lang}
-              title={t("results.share.title", { city: city.name })}
+              title={t("results.share.title", { city: from })}
               text={shareText}
               url={location.href}
               card={{
-                title: t("results.share.title", { city: city.name }),
+                title: t("results.share.title", { city: from }),
                 subtitle: top5.map((r) => dests.get(r.id)?.name).join(" · "),
                 badge: summary,
                 photoUrl: thumbUrl(first?.photo?.url, 960),

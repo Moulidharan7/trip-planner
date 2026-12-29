@@ -1,6 +1,6 @@
 /** "Save offline" toggle for a destination page (kc.saved + SW page cache). */
 import { useEffect, useState } from "preact/hooks";
-import { langHref, makeT, querySummary, type Dict, type Lang } from "../../lib/format";
+import { langHref, makeT, originText, querySummary, type Dict, type Lang } from "../../lib/format";
 import { readQuery } from "../../lib/query";
 import { isSaved, removeTrip, saveTrip } from "../../lib/saved";
 
@@ -26,14 +26,15 @@ export default function SaveButton({ lang, strings, id, name, state, photo, city
       return setStatus("idle");
     }
     setStatus("saving");
-    const { query, hasCity } = readQuery(location.search, Object.keys(cityNames));
+    const { query, hasCity, place } = readQuery(location.search, Object.keys(cityNames));
     await saveTrip(
       {
         id,
         name,
         state,
         url: location.pathname + location.search,
-        summary: hasCity ? querySummary(t, query, cityNames[query.originId]!) : undefined,
+        // "📍 Near Whitefield, Bengaluru · 3 days · Jan · Family" for a GPS start, the town or city name otherwise
+        summary: hasCity ? querySummary(t, query, originText(t, cityNames[query.originId]!, place, "dest.near")) : undefined,
         photo,
         savedAt: Date.now(),
       },
