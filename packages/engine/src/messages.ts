@@ -13,6 +13,7 @@ export const ENGINE_MESSAGES_EN: Record<string, string> = {
   // reasons
   "reason.season.best": "Great time to visit in {month}",
   "reason.highlight": "{text}",
+  "reason.festival": "{name} happens in {month}",
   "reason.group.family": "Great for families",
   "reason.group.friends": "Great for friends",
   "reason.group.couple": "Great for couples",

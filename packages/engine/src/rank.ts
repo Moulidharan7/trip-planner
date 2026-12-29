@@ -1,7 +1,7 @@
 /**
  * Ranking: hard filters → excluded Msg, then a weighted 0–100 score with reasons and warnings.
  */
-import type { DataBundle, Destination, HighlightTag, Interest, Month, Msg, Query, Result } from "@kc/schema";
+import type { DataBundle, Destination, Festival, HighlightTag, Interest, Month, Msg, Query, Result } from "@kc/schema";
 import { MONTHS_EN } from "./messages.ts";
 import { estimateTravel, travelOptions, type Origin } from "./travel.ts";
 
@@ -39,6 +39,8 @@ const HOUR_BURDEN = 0.027;
 const ONE_NIGHT_HOURS = 12;
 const hoursBurden = (hours: number, days: number) => HOUR_BURDEN * hours * Math.min(1.5, 3 / Math.max(2, days));
 const MAX_REASONS = 5;
+/** Season bonus when a festival at the destination falls in the travel month (≤ the smallest highlight bonus). */
+export const FESTIVAL_BONUS = 0.1;
 
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
 const monthName = (m: number) => MONTHS_EN[(m - 1 + 12) % 12]!;
@@ -61,6 +63,40 @@ function nearMetroIds(data: DataBundle): Set<string> {
   return s;
 }
 
+/** Months (1–12) a festival touches from start to end, in calendar order (wraps the year; at most 12). */
+export function festivalMonths(f: Pick<Festival, "start" | "end">): Month[] {
+  let y = Number(f.start.slice(0, 4));
+  let m = Number(f.start.slice(5, 7));
+  const endY = Number(f.end.slice(0, 4));
+  const endM = Number(f.end.slice(5, 7));
+  const out: Month[] = [];
+  while ((y < endY || (y === endY && m <= endM)) && out.length < 12) {
+    if (!out.includes(m as Month)) out.push(m as Month);
+    if (++m > 12) (m = 1), y++;
+  }
+  return out;
+}
+
+type FestivalIndex = Map<string, { festival: Festival; months: Month[] }[]>;
+/** Festivals per destination id – cached per bundle. */
+const festivalCache = new WeakMap<DataBundle, FestivalIndex>();
+function festivalIndex(data: DataBundle): FestivalIndex {
+  let idx = festivalCache.get(data);
+  if (!idx) {
+    idx = new Map();
+    for (const festival of data.festivals ?? []) {
+      const months = festivalMonths(festival);
+      for (const id of festival.destinations) {
+        const list = idx.get(id) ?? [];
+        list.push({ festival, months });
+        idx.set(id, list);
+      }
+    }
+    festivalCache.set(data, idx);
+  }
+  return idx;
+}
+
 /** Resolve the trip origin (GPS point overrides the city's coordinates, keeps its airport). */
 export function resolveOrigin(query: Query, data: DataBundle): Origin | undefined {
   const city = data.cities.find((c) => c.id === query.originId);
@@ -71,6 +107,8 @@ export function resolveOrigin(query: Query, data: DataBundle): Origin | undefine
 interface Ctx {
   origin: Origin;
   nearMetro: Set<string>;
+  /** Festivals per destination id (optional – bundles without festivals simply get no festival reason). */
+  festivals?: FestivalIndex;
 }
 
 /** Score one destination for a query (always returns a Result; `excluded` set if a hard filter fails). */
@@ -116,6 +154,10 @@ export function scoreDestination(q: Query, d: Destination, ctx: Ctx): Result {
   const highlights = d.highlights.filter((h) => h.months.includes(m));
   let season = inBest ? 0.9 : shoulder ? 0.55 : 0.3;
   if (highlights.length) season += inBest ? 0.1 : 0.3;
+  // a festival in the travel month: small bonus, unless a festival highlight already counted for this month
+  const festival = ctx.festivals?.get(d.id)?.find((x) => x.months.includes(m))?.festival;
+  const festivalHighlight = highlights.some((h) => h.tag === "festival");
+  if (festival && !festivalHighlight) season += FESTIVAL_BONUS;
   const soft = d.closures.find((c) => !c.hard && c.months.includes(m));
   if (soft) season -= 0.3;
   season = clamp01(season);
@@ -182,7 +224,10 @@ export function scoreDestination(q: Query, d: Destination, ctx: Ctx): Result {
 
   /* ---- reasons (most persuasive first) ---- */
   if (inBest) reasons.push({ code: "reason.season.best", params: mp });
-  for (const h of highlights.slice(0, 1)) reasons.push({ code: "reason.highlight", params: { text: h.text } });
+  // the named festival replaces a generic festival highlight ("Pushkar Camel Fair happens in Nov")
+  if (festival) reasons.push({ code: "reason.festival", params: { name: festival.name, ...mp } });
+  for (const h of highlights.filter((h) => !(festival && h.tag === "festival")).slice(0, 1))
+    reasons.push({ code: "reason.highlight", params: { text: h.text } });
   if (d.fit[q.group] >= 4) reasons.push({ code: `reason.group.${q.group}` });
   if (q.kids && d.fit.kids >= 4) reasons.push({ code: "reason.kids" });
   if (q.seniors && d.fit.seniors >= 4) reasons.push({ code: "reason.seniors" });
@@ -234,7 +279,7 @@ const byRank = (a: Result, b: Result) =>
 export function rankAll(query: Query, data: DataBundle, opts: { includeExcluded?: boolean } = {}): Result[] {
   const origin = resolveOrigin(query, data);
   if (!origin) return [];
-  const ctx: Ctx = { origin, nearMetro: query.longWeekend ? nearMetroIds(data) : new Set() };
+  const ctx: Ctx = { origin, nearMetro: query.longWeekend ? nearMetroIds(data) : new Set(), festivals: festivalIndex(data) };
   const out: Result[] = [];
   for (const d of data.destinations) {
     const r = scoreDestination(query, d, ctx);
@@ -248,5 +293,9 @@ export function explainOne(query: Query, data: DataBundle, destinationId: string
   const d = data.destinations.find((x) => x.id === destinationId);
   const origin = resolveOrigin(query, data);
   if (!d || !origin) return undefined;
-  return scoreDestination(query, d, { origin, nearMetro: query.longWeekend ? nearMetroIds(data) : new Set() });
+  return scoreDestination(query, d, {
+    origin,
+    nearMetro: query.longWeekend ? nearMetroIds(data) : new Set(),
+    festivals: festivalIndex(data),
+  });
 }
