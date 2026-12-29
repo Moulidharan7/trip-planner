@@ -1,0 +1,55 @@
+id: athirappilly
+name: Athirappilly & Valparai
+state: KL
+lat: 10.28
+lng: 76.57
+cat: [ forest, hills ]
+interests: [ waterfalls, wildlife, relax ]
+fit: { family: 5, friends: 5, couple: 5, solo: 4, kids: 4, seniors: 3 }
+best: [ 6, 7, 8, 9, 10, 11, 12, 1 ]
+peak: [ 8, 12 ]
+highlights:
+  - months: [ 6, 7, 8, 9 ]
+    tag: waterfalls
+    text: Athirappilly falls at its thundering monsoon best
+  - months: [ 6, 7, 8, 9 ]
+    tag: monsoon
+    text: Rainforest drive to Valparai through mist and streams
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 150
+remote: 0.5
+airport: { code: COK, name: Kochi, driveHours: 1.5 }
+railhead: { code: CKI, name: Chalakudy, driveHours: 1 }
+about: Kerala's largest waterfall in thick rainforest, with a forest road climbing to the tea estates of Valparai across the Tamil Nadu border.
+note: The forest road between Athirappilly and Valparai is closed to vehicles at night (check-post timings apply), and access to the falls can close in very heavy rain.
+places:
+  - name: Athirappilly Falls
+    type: Waterfall
+    desc: Wide waterfall on the Chalakudy river, seen from the top and via a path to the base.
+  - name: Vazhachal Falls
+    type: Waterfall
+    desc: Gentler cascades a few kilometres upstream, surrounded by forest.
+  - name: Charpa Falls
+    type: Waterfall
+    desc: Roadside waterfall between Athirappilly and Vazhachal, best in the monsoon.
+  - name: Sholayar Dam
+    type: Dam
+    desc: Dam set in forest on the way up to Valparai.
+  - name: Valparai tea estates
+    type: Nature
+    desc: Rolling tea gardens and forest fragments in the Anamalai hills.
+  - name: Lion-tailed macaques, Puthuthottam
+    type: Wildlife
+    desc: Rainforest patch near Valparai where the endangered macaques are often seen.
+  - name: Aliyar Dam & hairpin road
+    type: Dam
+    desc: Reservoir at the foot of the steep 40-hairpin road down from Valparai.
+source: https://en.wikipedia.org/wiki/Athirappilly_Falls
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/The_View_of_the_Athirapally_Falls_during_the_onset_of_Monsoon.jpg/1280px-The_View_of_the_Athirapally_Falls_during_the_onset_of_Monsoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:The_View_of_the_Athirapally_Falls_during_the_onset_of_Monsoon.jpg
+  author: Jan Joseph George
+  licence: CC BY-SA 4.0

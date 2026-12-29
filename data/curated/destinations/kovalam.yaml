@@ -1,0 +1,61 @@
+id: kovalam
+name: Kovalam
+state: KL
+lat: 8.40
+lng: 76.98
+cat: [ beach ]
+interests: [ beach, relax, food ]
+fit: { family: 5, friends: 4, couple: 5, solo: 4, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 11, 12, 1, 2, 3 ]
+    tag: beach-season
+    text: Calm, sunny beach weather
+  - months: [ 6, 7, 8 ]
+    tag: monsoon
+    text: Traditional season for Ayurveda treatments, with off-season rates
+closures:
+  - months: [ 6, 7 ]
+    reason: Rough monsoon sea – swimming is unsafe
+    hard: false
+days: [ 2, 3 ]
+budget: 2
+stayAltitudeM: 10
+remote: 0
+airport: { code: TRV, name: Thiruvananthapuram, driveHours: 0.5 }
+railhead: { code: TVC, name: Thiruvananthapuram Central, driveHours: 0.5 }
+about: Crescent beaches with a red-and-white lighthouse, Ayurveda resorts and easy access to Thiruvananthapuram.
+note: Sree Padmanabhaswamy Temple admits only Hindus and has a strict traditional dress code.
+places:
+  - name: Lighthouse Beach
+    type: Beach
+    desc: Busiest of the beaches, lined with cafés and lifeguard-watched swimming areas.
+  - name: Vizhinjam Lighthouse
+    type: Viewpoint
+    desc: Lighthouse on a rocky headland with views over the bays.
+  - name: Hawa Beach
+    type: Beach
+    desc: Small cove next to the headland, good for sunsets.
+  - name: Poovar backwaters
+    type: Nature
+    desc: Boat ride through mangroves to a sand bar where the river meets the sea.
+  - name: Sree Padmanabhaswamy Temple
+    type: Temple
+    desc: Famous Vishnu temple in Thiruvananthapuram (Hindus only; dress code).
+  - name: Napier Museum
+    type: Museum
+    desc: Indo-Saracenic museum building with art and artefacts, set in the city zoo gardens.
+  - name: Vizhinjam Rock-Cut Cave Temple
+    type: Heritage
+    desc: Small early-medieval cave shrine with rock carvings.
+  - name: Ayurveda massage
+    type: Experience
+    desc: Traditional treatments at the many Ayurveda centres.
+source: https://en.wikipedia.org/wiki/Kovalam
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kovalam_beach_trivandrum_kerala.jpg/1280px-Kovalam_beach_trivandrum_kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Kovalam_beach_trivandrum_kerala.jpg
+  author: Georgeumartin
+  licence: CC BY-SA 4.0

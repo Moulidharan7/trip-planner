@@ -1,0 +1,57 @@
+id: andaman
+name: Andaman Islands
+state: AN
+lat: 11.62
+lng: 92.73
+cat: [ beach, forest ]
+interests: [ beach, adventure, heritage, relax ]
+fit: { family: 5, friends: 5, couple: 5, solo: 4, kids: 4, seniors: 3 }
+best: [ 11, 12, 1, 2, 3, 4 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 11, 12, 1, 2, 3, 4 ]
+    tag: beach-season
+    text: Calm seas and clear water for snorkelling and diving
+closures:
+  - months: [ 6, 7, 8, 9 ]
+    reason: Monsoon seas – ferries can be cancelled and water sports are limited
+    hard: false
+days: [ 4, 6 ]
+budget: 3
+stayAltitudeM: 10
+remote: 1
+airport: { code: IXZ, name: Sri Vijaya Puram (Port Blair), driveHours: 0.25 }
+about: Remote tropical islands with white-sand beaches, coral reefs and colonial-era history, based around Sri Vijaya Puram (Port Blair), Swaraj Dweep and Shaheed Dweep.
+note: Inter-island trips are by ferry – book early in peak season and keep a spare day for weather delays. Tribal reserve areas are strictly off-limits.
+places:
+  - name: Cellular Jail
+    type: Heritage
+    desc: Colonial prison for freedom fighters, now a national memorial with an evening light-and-sound show.
+  - name: Radhanagar Beach, Swaraj Dweep
+    type: Beach
+    desc: Long white-sand beach backed by forest, famous for sunsets.
+  - name: Elephant Beach
+    type: Beach
+    desc: Reef beach on Swaraj Dweep for snorkelling and sea walks.
+  - name: Shaheed Dweep (Neil Island)
+    type: Island
+    desc: Quiet, small island with a natural rock bridge and calm beaches.
+  - name: Ross Island
+    type: Island
+    desc: Former British headquarters with ruins overgrown by trees, short boat ride from the capital.
+  - name: North Bay Island
+    type: Island
+    desc: Coral reef day trip with glass-bottom boats and snorkelling.
+  - name: Scuba diving
+    type: Adventure
+    desc: Beginner and certified dives at Swaraj Dweep and other sites.
+  - name: Chidiya Tapu
+    type: Viewpoint
+    desc: Forested southern tip of South Andaman known for sunsets and birds.
+source: https://en.wikipedia.org/wiki/Andaman_Islands
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Radha_Nagar_beach%2C_Havelock_Island%2C_Andamn%2C_India-_Sun_set_view.jpg/1280px-Radha_Nagar_beach%2C_Havelock_Island%2C_Andamn%2C_India-_Sun_set_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Radha_Nagar_beach,_Havelock_Island,_Andamn,_India-_Sun_set_view.jpg
+  author: Harvinder Chandigarh
+  licence: CC BY-SA 4.0

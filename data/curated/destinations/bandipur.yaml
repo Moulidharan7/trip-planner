@@ -1,0 +1,49 @@
+id: bandipur
+name: Bandipur
+state: KA
+lat: 11.66
+lng: 76.63
+cat: [ forest ]
+interests: [ wildlife, relax ]
+fit: { family: 5, friends: 4, couple: 4, solo: 3, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3, 4, 5 ]
+peak: [ 12, 4, 5 ]
+highlights:
+  - months: [ 3, 4, 5 ]
+    tag: wildlife
+    text: Dry forest makes elephants, gaur and big cats easier to spot near waterholes
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 900
+remote: 0.5
+airport: { code: BLR, name: Bengaluru (Kempegowda), driveHours: 5 }
+railhead: { code: MYS, name: Mysuru Junction, driveHours: 2 }
+about: One of India's best-known tiger reserves on the Mysuru–Ooty road, with forest-department safaris and the misty Gopalaswamy hill temple.
+note: The highway through the reserve is closed to most vehicles at night (about 9 pm–6 am); plan to cross in daylight.
+places:
+  - name: Bandipur Safari
+    type: Wildlife
+    desc: Forest-department jeep and bus safaris from the reception centre.
+  - name: Himavad Gopalaswamy Betta
+    type: Temple
+    desc: Hilltop Krishna temple at the park's highest point, often wrapped in mist (reached by department bus).
+  - name: Mudumalai Tiger Reserve
+    type: Wildlife
+    desc: Adjoining Tamil Nadu reserve with its own safaris, just across the state border.
+  - name: Theppakadu Elephant Camp
+    type: Wildlife
+    desc: Long-running camp in Mudumalai where you can watch elephants being fed.
+  - name: Masinagudi
+    type: Nature
+    desc: Village on the Mudumalai fringe with forest resorts and wildlife drives.
+  - name: Gundlupet flower fields
+    type: Nature
+    desc: Seasonal sunflower and marigold fields along the highway near Gundlupet.
+source: https://en.wikipedia.org/wiki/Bandipur_National_Park
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Prince_in_the_Jungle_crop.jpg/1280px-Prince_in_the_Jungle_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Prince_in_the_Jungle_crop.jpg
+  author: User:Prasadchangarath
+  licence: CC BY-SA 4.0

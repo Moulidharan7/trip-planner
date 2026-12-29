@@ -1,0 +1,52 @@
+id: hogenakkal
+name: Hogenakkal
+state: TN
+lat: 12.12
+lng: 77.77
+cat: [ forest ]
+interests: [ waterfalls, adventure, food ]
+fit: { family: 4, friends: 5, couple: 3, solo: 3, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2 ]
+peak: []
+highlights:
+  - months: [ 8, 9, 10 ]
+    tag: waterfalls
+    text: The Kaveri is at its fullest and the falls roar through the gorge
+closures:
+  - months: [ 7, 8, 9 ]
+    reason: Coracle rides and bathing are often suspended when the Kaveri runs high
+    hard: false
+days: [ 1, 1 ]
+budget: 1
+stayAltitudeM: 300
+remote: 0.5
+airport: { code: BLR, name: Bengaluru (Kempegowda), driveHours: 4 }
+railhead: { code: DPJ, name: Dharmapuri, driveHours: 1.5 }
+about: The Kaveri crashes through a rocky gorge on the Tamil Nadu–Karnataka border – famous for coracle rides between the falls and riverside fish fry.
+note: The river has strong currents – bathe only at permitted spots and wear the life jacket on coracles.
+places:
+  - name: Hogenakkal Falls
+    type: Waterfall
+    desc: Series of falls where the Kaveri splits and tumbles over carbonatite rocks.
+  - name: Coracle Ride
+    type: Experience
+    desc: Round basket-boat ride right up to the base of the falls.
+  - name: Watch Tower
+    type: Viewpoint
+    desc: Viewing tower with a panorama of the gorge and the cascades.
+  - name: Suspension Bridge
+    type: Viewpoint
+    desc: Footbridge across the river with close views of the falls.
+  - name: Riverside fish fry
+    type: Food
+    desc: Freshly caught river fish fried to order at stalls along the bank.
+  - name: Oil massage on the rocks
+    type: Experience
+    desc: Traditional oil massage by local masseurs before a river bath.
+source: https://en.wikipedia.org/wiki/Hogenakkal_Falls
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Hogenakkal_Falls_Close.jpg/1280px-Hogenakkal_Falls_Close.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Hogenakkal_Falls_Close.jpg
+  author: Mithun Kundu
+  licence: CC BY-SA 3.0

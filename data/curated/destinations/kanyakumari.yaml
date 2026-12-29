@@ -1,0 +1,55 @@
+id: kanyakumari
+name: Kanyakumari
+state: TN
+lat: 8.09
+lng: 77.54
+cat: [ beach ]
+interests: [ pilgrimage, heritage, beach ]
+fit: { family: 5, friends: 4, couple: 4, solo: 4, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3 ]
+peak: [ 11, 12, 1 ]
+highlights:
+  - months: [ 4 ]
+    tag: clear-views
+    text: On the Chitra Pournami full moon you can see the sunset and moonrise together
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 30
+remote: 0.5
+airport: { code: TRV, name: Thiruvananthapuram, driveHours: 2.5 }
+railhead: { code: CAPE, name: Kanniyakumari, driveHours: 0.25 }
+about: India's southern tip, where three seas meet – sunrise and sunset over the water, the Vivekananda Rock Memorial and the Thiruvalluvar statue.
+note: Ferries to the rock memorials stop in rough weather; queues are long in the Sabarimala pilgrim season (Nov–Jan).
+places:
+  - name: Vivekananda Rock Memorial
+    type: Heritage
+    desc: Memorial on a rock islet where Swami Vivekananda meditated, reached by ferry.
+  - name: Thiruvalluvar Statue
+    type: Heritage
+    desc: 133-foot statue of the Tamil poet on the neighbouring rock, linked by a glass-floored footbridge.
+  - name: Kumari Amman Temple
+    type: Temple
+    desc: Ancient seashore temple of the virgin goddess Kanyakumari.
+  - name: Sunrise point
+    type: Viewpoint
+    desc: Seafront where crowds gather to watch the sun rise out of the sea.
+  - name: Gandhi Mandapam
+    type: Heritage
+    desc: Memorial where Gandhi's ashes were kept before immersion.
+  - name: Padmanabhapuram Palace
+    type: Palace
+    desc: Large wooden palace of the Travancore kings, about an hour away (closed on Mondays).
+  - name: Vattakottai Fort
+    type: Fort
+    desc: Small seaside granite fort with views of the coast.
+  - name: Suchindram Temple
+    type: Temple
+    desc: Temple with musical pillars and a towering Hanuman statue.
+source: https://en.wikipedia.org/wiki/Kanyakumari
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Vivekananda_Rock_Memorial%2C_Kanyakumari.jpg/1280px-Vivekananda_Rock_Memorial%2C_Kanyakumari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Vivekananda_Rock_Memorial,_Kanyakumari.jpg
+  author: Ravivg5
+  licence: CC BY-SA 3.0

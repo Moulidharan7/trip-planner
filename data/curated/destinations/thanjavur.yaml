@@ -1,0 +1,51 @@
+id: thanjavur
+name: Thanjavur
+state: TN
+lat: 10.79
+lng: 79.14
+cat: [ plains ]
+interests: [ heritage, pilgrimage, food ]
+fit: { family: 5, friends: 3, couple: 4, solo: 4, kids: 3, seniors: 4 }
+best: [ 11, 12, 1, 2 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 1 ]
+    tag: festival
+    text: Thyagaraja Aradhana Carnatic music festival at nearby Thiruvaiyaru
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 60
+remote: 0
+airport: { code: TRZ, name: Tiruchirappalli, driveHours: 1.25 }
+railhead: { code: TJ, name: Thanjavur Junction, driveHours: 0.25 }
+about: Heart of the Chola empire – the colossal 11th-century Brihadeeswarar temple, bronze art and the Kaveri delta's temple towns.
+places:
+  - name: Brihadeeswarar Temple
+    type: Temple
+    desc: UNESCO-listed Chola temple built under Rajaraja I, with a soaring granite tower.
+  - name: Thanjavur Maratha Palace
+    type: Palace
+    desc: Palace complex with an art gallery of Chola bronzes and a bell tower.
+  - name: Saraswathi Mahal Library
+    type: Museum
+    desc: Historic library inside the palace with rare palm-leaf manuscripts.
+  - name: Airavatesvara Temple, Darasuram
+    type: Heritage
+    desc: Exquisitely carved Chola temple near Kumbakonam, also UNESCO-listed.
+  - name: Gangaikonda Cholapuram
+    type: Heritage
+    desc: Grand temple of Rajendra Chola, the third of the 'Great Living Chola Temples'.
+  - name: Thiruvaiyaru
+    type: Culture
+    desc: Riverside town with the memorial of the saint-composer Thyagaraja.
+  - name: Thanjavur crafts
+    type: Shopping
+    desc: Gold-leaf Thanjavur paintings, art plates and the bobble-headed dancing dolls.
+source: https://en.wikipedia.org/wiki/Thanjavur
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Thanjavur_2.jpg/1280px-Thanjavur_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Thanjavur_2.jpg
+  author: Arun2117dts 5
+  licence: CC BY-SA 4.0

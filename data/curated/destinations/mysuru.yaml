@@ -1,0 +1,55 @@
+id: mysuru
+name: Mysuru
+state: KA
+lat: 12.31
+lng: 76.65
+cat: [ plains ]
+interests: [ heritage, food, pilgrimage ]
+fit: { family: 5, friends: 4, couple: 4, solo: 4, kids: 5, seniors: 5 }
+best: [ 10, 11, 12, 1, 2 ]
+peak: [ 10, 12 ]
+highlights:
+  - months: [ 9, 10 ]
+    tag: festival
+    text: Mysuru Dasara – the palace is lit up and a grand procession closes the festival
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 770
+remote: 0
+airport: { code: BLR, name: Bengaluru (Kempegowda), driveHours: 3.5 }
+railhead: { code: MYS, name: Mysuru Junction, driveHours: 0.25 }
+about: Former royal capital of the Wodeyars – a grand palace, wide boulevards, silk, sandalwood and Mysore pak.
+note: The palace is illuminated with thousands of bulbs on Sunday and public-holiday evenings for a short time – check the current timings.
+places:
+  - name: Mysore Palace
+    type: Palace
+    desc: Indo-Saracenic royal palace with ornate halls; spectacular when lit at night.
+  - name: Chamundi Hills
+    type: Temple
+    desc: Hilltop Chamundeshwari temple and a giant stone Nandi on the way up.
+  - name: Brindavan Gardens
+    type: Garden
+    desc: Terraced gardens below the KRS dam with an evening musical fountain.
+  - name: Srirangapatna
+    type: Heritage
+    desc: Island town on the Kaveri with Tipu Sultan's summer palace and the Ranganathaswamy temple.
+  - name: Mysuru Zoo
+    type: Wildlife
+    desc: One of India's oldest zoos, well kept and good for children.
+  - name: St. Philomena's Church
+    type: Heritage
+    desc: Neo-Gothic church with tall twin spires and stained glass.
+  - name: Devaraja Market
+    type: Shopping
+    desc: Old bustling market for flowers, incense, spices and kumkum.
+  - name: Ranganathittu Bird Sanctuary
+    type: Wildlife
+    desc: River islets with nesting water birds and crocodiles, seen by boat.
+source: https://en.wikipedia.org/wiki/Mysore
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/5/56/Mysuru_Montage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:Mysuru_Montage.jpg
+  author: Sathyaprakash01
+  licence: CC BY-SA 4.0

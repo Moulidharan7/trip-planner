@@ -1,0 +1,54 @@
+id: mahabalipuram
+name: Mahabalipuram
+state: TN
+lat: 12.62
+lng: 80.19
+cat: [ beach ]
+interests: [ heritage, beach, food, relax ]
+fit: { family: 5, friends: 4, couple: 5, solo: 4, kids: 4, seniors: 4 }
+best: [ 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 12, 1 ]
+    tag: festival
+    text: Mamallapuram Dance Festival with classical performances against the rock carvings
+closures: []
+days: [ 1, 2 ]
+budget: 2
+stayAltitudeM: 10
+remote: 0
+airport: { code: MAA, name: Chennai, driveHours: 1.5 }
+railhead: { code: CGL, name: Chengalpattu Junction, driveHours: 0.75 }
+about: Seaside town of 7th–8th century Pallava rock-cut temples and carvings – a UNESCO World Heritage Site – an easy trip from Chennai.
+places:
+  - name: Shore Temple
+    type: Heritage
+    desc: Granite temple right on the sea, one of the oldest structural temples in South India.
+  - name: Pancha Rathas
+    type: Heritage
+    desc: Five monolithic temples, each carved from a single rock.
+  - name: Arjuna's Penance
+    type: Heritage
+    desc: Enormous open-air rock relief crowded with gods, people and animals.
+  - name: Krishna's Butterball
+    type: Heritage
+    desc: Giant boulder balanced on a slope – a favourite photo stop.
+  - name: Mahabalipuram Lighthouse
+    type: Viewpoint
+    desc: Climb for views over the town, carvings and coast.
+  - name: Tiger Cave
+    type: Heritage
+    desc: Rock-cut shrine framed by carved lion heads, a short drive north.
+  - name: Madras Crocodile Bank
+    type: Wildlife
+    desc: Reptile park and conservation centre on the East Coast Road.
+  - name: DakshinaChitra
+    type: Museum
+    desc: Living museum of South Indian homes, crafts and folk arts.
+source: https://en.wikipedia.org/wiki/Mamallapuram
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg/1280px-Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg
+  author: Swarna1311
+  licence: CC BY-SA 4.0

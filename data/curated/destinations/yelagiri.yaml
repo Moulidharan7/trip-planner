@@ -1,0 +1,49 @@
+id: yelagiri
+name: Yelagiri
+state: TN
+lat: 12.58
+lng: 78.64
+cat: [ hills ]
+interests: [ relax, trekking, waterfalls ]
+fit: { family: 5, friends: 4, couple: 4, solo: 3, kids: 5, seniors: 4 }
+best: [ 9, 10, 11, 12, 1, 2, 3 ]
+peak: [ 4, 5, 12 ]
+highlights:
+  - months: [ 10, 11, 12 ]
+    tag: waterfalls
+    text: Jalagamparai Falls flows best after the rains
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 1100
+remote: 0.5
+airport: { code: BLR, name: Bengaluru (Kempegowda), driveHours: 3.5 }
+railhead: { code: JTJ, name: Jolarpettai Junction, driveHours: 0.75 }
+about: Small, unhurried hill station in the Eastern Ghats with a lake, orchards and easy treks – an easy weekend from Bengaluru or Chennai.
+note: The ghat road up has 14 hairpin bends.
+places:
+  - name: Punganoor Lake
+    type: Lake
+    desc: Central lake with boating and a park around it.
+  - name: Swamimalai Hill
+    type: Adventure
+    desc: The highest point of Yelagiri, reached by a forest trek with views from the top.
+  - name: Jalagamparai Falls
+    type: Waterfall
+    desc: Seasonal waterfall reached by a walk through the forest.
+  - name: Nature Park
+    type: Garden
+    desc: Landscaped park with an aquarium and an evening musical fountain.
+  - name: Velavan Temple
+    type: Temple
+    desc: Hilltop Murugan temple with a wide view over the hamlets.
+  - name: Hairpin bend drive
+    type: Experience
+    desc: Scenic ghat road climbing from Ponneri, with viewpoints along the bends.
+source: https://en.wikipedia.org/wiki/Yelagiri
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/01Yelagiri_Hills.jpg/1280px-01Yelagiri_Hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:01Yelagiri_Hills.jpg
+  author: mckaysavage
+  licence: CC BY 2.0

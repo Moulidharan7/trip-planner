@@ -1,0 +1,52 @@
+id: thekkady
+name: Thekkady (Periyar)
+state: KL
+lat: 9.60
+lng: 77.16
+cat: [ forest, hills ]
+interests: [ wildlife, trekking, food, relax ]
+fit: { family: 5, friends: 5, couple: 5, solo: 4, kids: 4, seniors: 4 }
+best: [ 10, 11, 12, 1, 2, 3, 4 ]
+peak: [ 12, 1, 4, 5 ]
+highlights:
+  - months: [ 3, 4, 5 ]
+    tag: wildlife
+    text: Animals come to the lake edge more often in the dry months
+closures: []
+days: [ 2, 2 ]
+budget: 2
+stayAltitudeM: 880
+remote: 0.5
+airport: { code: IXM, name: Madurai, driveHours: 3.5 }
+railhead: { code: KTYM, name: Kottayam, driveHours: 3.5 }
+about: Gateway to Periyar Tiger Reserve – a boat cruise on the forest lake, guided eco-walks and fragrant spice plantations around Kumily.
+note: Boat-cruise and eco-tourism tickets are limited – book through the official Periyar portal in advance.
+places:
+  - name: Periyar Lake boat cruise
+    type: Wildlife
+    desc: Cruise on the reservoir past drowned trees, often with elephants, gaur and birds on the banks.
+  - name: Bamboo Rafting
+    type: Adventure
+    desc: Full-day guided forest trek and raft trip run by the reserve's eco-tourism programme.
+  - name: Guided nature walk
+    type: Nature
+    desc: Short morning walk inside the reserve with a trained local guide.
+  - name: Spice plantation tour
+    type: Experience
+    desc: Walk among cardamom, pepper and clove plants with tasting.
+  - name: Kalaripayattu and Kathakali shows
+    type: Culture
+    desc: Evening performances of Kerala's martial art and dance-drama in Kumily.
+  - name: Chellarkovil Viewpoint
+    type: Viewpoint
+    desc: Edge of the hills looking down over Tamil Nadu's plains.
+  - name: Kumily spice market
+    type: Shopping
+    desc: Shops selling fresh cardamom, pepper, tea and coffee.
+source: https://en.wikipedia.org/wiki/Thekkady
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Thekkady.jpg/1280px-Thekkady.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Thekkady.jpg
+  author: Jigyasu
+  licence: CC BY-SA 4.0

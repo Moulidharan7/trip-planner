@@ -1,0 +1,55 @@
+id: lakshadweep
+name: Lakshadweep
+state: LD
+lat: 10.85
+lng: 72.19
+cat: [ beach ]
+interests: [ beach, adventure, relax ]
+fit: { family: 4, friends: 4, couple: 5, solo: 3, kids: 3, seniors: 3 }
+best: [ 10, 11, 12, 1, 2, 3, 4 ]
+peak: [ 12, 1 ]
+highlights:
+  - months: [ 11, 12, 1, 2, 3, 4 ]
+    tag: beach-season
+    text: Calm turquoise lagoons and good visibility for diving
+closures:
+  - months: [ 6, 7, 8 ]
+    reason: Monsoon seas – ship services and water sports are largely suspended
+    hard: false
+days: [ 3, 5 ]
+budget: 3
+stayAltitudeM: 2
+remote: 1.5
+airport: { code: AGX, name: Agatti, driveHours: 0.25 }
+about: Tiny coral atolls in the Arabian Sea with shallow lagoons, white sand and excellent snorkelling – India's least-visited islands.
+permits: Every visitor, including Indian citizens, needs an entry permit from the Lakshadweep Administration (apply online); foreign nationals may visit only designated islands.
+note: Access is by limited flights from Kochi to Agatti or by ship from Kochi. Stays are few and basic medical facilities only – book everything ahead.
+places:
+  - name: Agatti Island
+    type: Island
+    desc: Island with the only airport, a long lagoon and beach stays.
+  - name: Bangaram Island
+    type: Island
+    desc: Uninhabited tear-drop island ringed by a lagoon, reached by boat from Agatti.
+  - name: Kavaratti
+    type: Island
+    desc: Administrative capital with mosques and a clear lagoon for water sports.
+  - name: Kadmat Island
+    type: Island
+    desc: Long, narrow island known for diving and water sports.
+  - name: Snorkelling and scuba
+    type: Adventure
+    desc: Coral gardens with reef fish and turtles in shallow lagoons.
+  - name: Thinnakara Island
+    type: Island
+    desc: Small island near Bangaram with tented stays.
+  - name: Minicoy Lighthouse
+    type: Heritage
+    desc: Tall 19th-century lighthouse on the southernmost island.
+source: https://en.wikipedia.org/wiki/Lakshadweep
+verified: false
+photo:
+  url: https://upload.wikimedia.org/wikipedia/commons/7/72/A_beach_side_resort_at_Kadmat_Island%2C_Lakshadweep.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+  page: https://commons.wikimedia.org/wiki/File:A_beach_side_resort_at_Kadmat_Island,_Lakshadweep.jpg
+  author: Manvendra Bhangui from Chennai, India
+  licence: CC BY-SA 2.0

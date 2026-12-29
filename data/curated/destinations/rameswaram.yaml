@@ -1,0 +1,49 @@
+id: rameswaram
+name: Rameswaram
+state: TN
+lat: 9.29
+lng: 79.31
+cat: [ beach ]
+interests: [ pilgrimage, heritage, beach ]
+fit: { family: 5, friends: 3, couple: 3, solo: 4, kids: 3, seniors: 4 }
+best: [ 12, 1, 2, 3 ]
+peak: [ 12, 1 ]
+highlights: []
+closures: []
+days: [ 1, 2 ]
+budget: 1
+stayAltitudeM: 10
+remote: 0.5
+airport: { code: IXM, name: Madurai, driveHours: 3.5 }
+railhead: { code: RMM, name: Rameswaram, driveHours: 0.25 }
+about: Island pilgrimage town and one of the Char Dham, reached over the Pamban bridges, with the ghost town of Dhanushkodi at the tip of India's south-east.
+note: Visit Dhanushkodi in daylight – access is restricted after dark, and the sea there is not safe for swimming. Expect big crowds on new-moon days.
+places:
+  - name: Ramanathaswamy Temple
+    type: Temple
+    desc: Jyotirlinga temple famed for its very long pillared corridors and 22 holy wells.
+  - name: Agni Theertham
+    type: Beach
+    desc: Sacred stretch of sea in front of the temple where pilgrims take a dip.
+  - name: Pamban Bridge
+    type: Experience
+    desc: Road and rail bridges across the sea linking the island to the mainland.
+  - name: Dhanushkodi
+    type: Heritage
+    desc: Ruins of a town destroyed by the 1964 cyclone, between the Bay of Bengal and the Indian Ocean.
+  - name: Arichal Munai
+    type: Viewpoint
+    desc: Road's end at the island's tip, where the two seas meet.
+  - name: Dr. A.P.J. Abdul Kalam Memorial
+    type: Museum
+    desc: Memorial to the former President at Pei Karumbu, near his hometown.
+  - name: Kothandaramaswamy Temple
+    type: Temple
+    desc: Temple on the Dhanushkodi road associated with the Ramayana.
+source: https://en.wikipedia.org/wiki/Rameswaram
+verified: false
+photo:
+  url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rameswaram_Morning.jpg/1280px-Rameswaram_Morning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+  page: https://commons.wikimedia.org/wiki/File:Rameswaram_Morning.jpg
+  author: Prasanth C7
+  licence: CC0
