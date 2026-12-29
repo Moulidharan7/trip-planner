@@ -7,6 +7,8 @@
  *   POST   /api/polls/:id/votes   upsert one ballot per voter name → same body as GET
  *   DELETE /api/polls/:id         creator deletes the poll (Authorization: Bearer <adminToken>)
  * A daily cron deletes expired polls and old rate-limit rows.
+ *
+ * Optional accounts (/api/auth/*, /api/me*) and feedback (/api/feedback) live in src/auth/routes.ts.
  */
 import { Hono, type Context } from "hono";
 import { cors } from "hono/cors";
@@ -32,8 +34,10 @@ import {
   zodMessage,
 } from "./logic";
 import { weather } from "./weather";
+import { auth, type AuthEnv } from "./auth/routes";
+import { authCleanup } from "./auth/store";
 
-export interface Env {
+export interface Env extends AuthEnv {
   DB: D1Database;
   ASSETS: Fetcher;
   ALLOWED_ORIGINS: string;
@@ -56,8 +60,9 @@ app.use(
   "/api/*",
   cors({
     origin: (origin, c: C) => allowOrigin(origin, parseOrigins(c.env.ALLOWED_ORIGINS)),
-    allowMethods: ["GET", "POST", "DELETE", "OPTIONS"],
+    allowMethods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
     allowHeaders: ["Content-Type", "Authorization"],
+    credentials: true, // dev only: session cookie from :8787 while the site runs on :4321
     maxAge: 600,
   }),
 );
@@ -66,10 +71,17 @@ app.use("/api/*", async (c, next) => {
   c.header("Cache-Control", "no-store");
   c.header("X-Content-Type-Options", "nosniff");
 });
-app.use(
-  "/api/*",
-  bodyLimit({ maxSize: LIMITS.bodyBytes, onError: (c) => fail(c as C, 413, "too_large", "Request body is too large") }),
-);
+const tooLarge = (c: Context) => fail(c as C, 413, "too_large", "Request body is too large");
+const smallBody = bodyLimit({ maxSize: LIMITS.bodyBytes, onError: tooLarge });
+// Synced saved trips (≤64 KB) and WebAuthn responses need more room than poll/vote bodies.
+const syncBody = bodyLimit({ maxSize: 64 * 1024 + 1024, onError: tooLarge });
+const passkeyBody = bodyLimit({ maxSize: 32 * 1024, onError: tooLarge });
+app.use("/api/*", (c, next) => {
+  const p = c.req.path;
+  if (p.startsWith("/api/me/data/")) return syncBody(c, next);
+  if (p.startsWith("/api/auth/passkey/")) return passkeyBody(c, next);
+  return smallBody(c, next);
+});
 
 /* -------------------------------- helpers -------------------------------- */
 
@@ -290,6 +302,9 @@ app.delete("/api/polls/:id", async (c) => {
   return c.body(null, 204);
 });
 
+// Optional accounts + feedback.
+app.route("/", auth);
+
 app.all("/api/*", (c) => fail(c, 404, "not_found", "Unknown API route"));
 
 app.onError((err, c) => {
@@ -302,8 +317,9 @@ app.all("*", (c) => c.env.ASSETS.fetch(c.req.raw));
 
 export default {
   fetch: app.fetch,
-  /** Daily cron ("0 3 * * *"): delete expired polls – we keep group data no longer than needed. */
+  /** Daily cron ("0 3 * * *"): delete expired polls, sessions, sign-in links – we keep data no longer than needed. */
   async scheduled(_event, env, ctx) {
     ctx.waitUntil(cleanup(env.DB).then((r) => console.log("cleanup", JSON.stringify(r))));
+    ctx.waitUntil(authCleanup(env.DB).then((r) => console.log("auth cleanup", JSON.stringify(r))));
   },
 } satisfies ExportedHandler<Env>;

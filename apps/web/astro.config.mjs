@@ -18,17 +18,24 @@ export default defineConfig({
       registerType: "autoUpdate",
       manifest: false, // we ship public/manifest.webmanifest ourselves
       workbox: {
-        navigateFallback: "/offline",
-        globPatterns: ["**/*.{css,js,svg,png,webp,woff2,json}"],
-        // the 1 MB MapLibre chunk is only useful online (tiles need network) – load it on demand
+        // No navigateFallback (that would serve one HTML for every navigation, SPA-style). Pages are
+        // NetworkFirst; when offline and not cached, the precached /offline page is shown instead.
+        navigateFallback: null,
+        globPatterns: ["**/*.{css,js,svg,png,webp,woff2,json}", "offline/index.html"],
         // MapLibre (1 MB) and the town list (~240 KB gz) load on demand, not on service-worker install
         globIgnores: ["**/maplibre-gl*.{js,css}", "**/data/places.json"],
         runtimeCaching: [
           {
             // destination & other HTML pages: network first, fall back to cache (offline saved trips)
-            urlPattern: ({ request }) => request.mode === "navigate",
+            // (never /api/* – sign-in callbacks and magic links must always hit the network)
+            urlPattern: ({ request, url }) => request.mode === "navigate" && !url.pathname.startsWith("/api/"),
             handler: "NetworkFirst",
-            options: { cacheName: "pages", expiration: { maxEntries: 200 } },
+            options: {
+              cacheName: "pages",
+              networkTimeoutSeconds: 6,
+              expiration: { maxEntries: 200 },
+              precacheFallback: { fallbackURL: "offline" },
+            },
           },
           {
             urlPattern: ({ url }) => url.pathname === "/data/places.json",

@@ -1,7 +1,10 @@
 /**
  * Saved trips (offline). Stored in localStorage "kc.saved"; the page itself is put into the service
  * worker's "pages" cache so it opens without network.
+ * Signed-in users: every save/remove also syncs to the account (lib/accountSync.ts, loaded on demand).
+ * Signed out, behaviour is unchanged apart from a "kc:saved" window event after each change.
  */
+import { authHint } from "./account";
 export interface SavedTrip {
   /** destination id */
   id: string;
@@ -40,11 +43,29 @@ export const isSaved = (id: string) => listSaved().some((s) => s.id === id);
 /** Save (or replace) a trip and cache its page for offline use. */
 export async function saveTrip(trip: SavedTrip, extraUrls: string[] = []): Promise<void> {
   write([trip, ...listSaved().filter((s) => s.id !== trip.id)]);
+  changed();
   await cacheForOffline([trip.url, trip.url.split("?")[0]!, ...extraUrls], trip.photo);
 }
 
 export function removeTrip(id: string): void {
   write(listSaved().filter((s) => s.id !== id));
+  changed(id);
+}
+
+/** Notify islands; for signed-in users push the change to the account (debounced). */
+function changed(removedId?: string) {
+  try {
+    window.dispatchEvent(new CustomEvent("kc:saved"));
+  } catch {
+    /* not in a browser */
+  }
+  if (!authHint()) return;
+  import("./accountSync")
+    .then((m) => {
+      if (removedId) m.recordRemoval(removedId);
+      m.schedulePush();
+    })
+    .catch(() => undefined);
 }
 
 /**

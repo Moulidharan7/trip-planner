@@ -17,5 +17,16 @@ export function loadBundle(): Promise<DataBundle> {
 
 /** API base URL; empty = same origin (production: one Worker serves site + /api). */
 export const API_URL: string = import.meta.env.PUBLIC_API_URL ?? "";
+/** @deprecated Do not link the source code in the UI (owner decision). Kept until Base/attribution drop it. */
 export const REPO_URL = "https://github.com/Moulidharan7/trip-planner";
-export const reportUrl = (title: string) => `${REPO_URL}/issues/new?labels=data&title=${encodeURIComponent(title)}`;
+/**
+ * "Report a problem" link → the in-app feedback form (never GitHub). `title` prefills the message;
+ * pass `page` (site path) and `lang` when known – otherwise the form uses the referring page.
+ */
+export function reportUrl(title: string, opts: { page?: string; lang?: "en" | "hi" | "ta" } = {}): string {
+  const q = new URLSearchParams({ kind: "data" });
+  if (title) q.set("subject", title);
+  if (opts.page) q.set("page", opts.page);
+  const base = opts.lang && opts.lang !== "en" ? `/${opts.lang}/feedback` : "/feedback";
+  return `${base}?${q}`;
+}
