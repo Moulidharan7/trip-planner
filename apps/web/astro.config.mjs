@@ -13,13 +13,15 @@ export default defineConfig({
   trailingSlash: "ignore",
   integrations: [
     preact(),
-    sitemap(),
+    sitemap({ filter: (page) => !page.includes("/dev/") }),
     AstroPWA({
       registerType: "autoUpdate",
       manifest: false, // we ship public/manifest.webmanifest ourselves
       workbox: {
         navigateFallback: "/offline",
         globPatterns: ["**/*.{css,js,svg,png,webp,woff2,json}"],
+        // the 1 MB MapLibre chunk is only useful online (tiles need network) – load it on demand
+        globIgnores: ["**/maplibre-gl*.{js,css}"],
         runtimeCaching: [
           {
             // destination & other HTML pages: network first, fall back to cache (offline saved trips)

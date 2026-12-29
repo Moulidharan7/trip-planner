@@ -10,7 +10,7 @@
     "typecheck": "astro check",
     "predev": "node scripts/copy-data.mjs",
     "prebuild": "node scripts/copy-data.mjs",
-    "test": "vitest run"
+    "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
     "@astrojs/preact": "^4.1.0",

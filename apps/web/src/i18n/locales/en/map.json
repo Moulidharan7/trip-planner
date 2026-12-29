@@ -1,0 +1,15 @@
+{
+  "map.weekend.title": "Weekend Map of {city}",
+  "map.weekend.aria": "Map of getaways from {city}, coloured by approximate travel time",
+  "map.weekend.legend": "Approx. travel time from {city}",
+  "map.weekend.empty": "No places to show yet",
+  "map.band.4h": "Up to 4 h",
+  "map.band.8h": "4–8 h",
+  "map.band.overnight": "Overnight",
+  "map.band.far": "Far",
+  "map.dot": "{name}, {band}",
+  "map.origin": "Start: {city}",
+  "map.dest.aria": "Map of {name}",
+  "map.dest.loading": "Loading map…",
+  "map.dest.offline": "Simple map – live map unavailable"
+}

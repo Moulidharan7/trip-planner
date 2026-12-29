@@ -14,6 +14,7 @@
 html { -webkit-text-size-adjust: 100%; }
 body { @apply bg-paper text-ink font-sans antialiased; }
 :focus-visible { outline: 3px solid var(--color-sky); outline-offset: 2px; }
+svg :focus-visible { outline: none; } /* map dots draw their own focus ring */
 /* large-text mode for seniors (toggled by adding .text-lg-mode on <html>) */
 html.text-lg-mode { font-size: 118%; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
