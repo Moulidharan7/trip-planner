@@ -48,9 +48,8 @@ closures:
       - 8
     reason: Rafting suspended for the monsoon (about 1 July–15 September)
     hard: false
-days:
-  - 2
-  - 3
+# engine-tuning: common 1-night weekend from Delhi (ghats, aarti, rafting)
+days: [ 1, 3 ]
 budget: 1
 stayAltitudeM: 370
 remote: 0

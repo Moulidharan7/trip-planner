@@ -27,13 +27,8 @@ best:
   - 3
   - 4
   - 5
-peak:
-  - 10
-  - 11
-  - 12
-  - 1
-  - 4
-  - 5
+# engine-tuning: peaks are Dasara, Christmas–New Year and summer holidays; Nov/Jan are busy weekends, not peak
+peak: [ 10, 12, 4, 5 ]
 highlights: []
 closures: []
 days:

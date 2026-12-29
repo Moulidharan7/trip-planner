@@ -33,9 +33,8 @@ highlights:
     tag: wildlife
     text: Crocodiles basking on mudbanks and winter birds along the creeks
 closures: []
-days:
-  - 2
-  - 2
+# engine-tuning: standard 2-day/1-night boat trip from Kolkata
+days: [ 1, 2 ]
 budget: 2
 stayAltitudeM: 3
 remote: 0.5
