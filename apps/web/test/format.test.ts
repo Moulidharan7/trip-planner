@@ -4,6 +4,7 @@ import { fmtHours, langHref, makeT, msgText, thumbUrl, travelBand, travelLine } 
 
 const road = (hours: number, overnight = false): TravelEstimate => ({ mode: "road", hours, km: hours * 50, overnight, dayCost: 1 });
 const train = (hours: number, overnight = true): TravelEstimate => ({ mode: "train", hours, km: hours * 60, overnight, dayCost: 0.25 });
+const flight = (hours: number): TravelEstimate => ({ mode: "flight", hours, km: hours * 300, overnight: false, dayCost: 0.5 });
 const r = (travel: TravelEstimate, options = [travel]): Pick<Result, "travel" | "options"> => ({ travel, options });
 
 describe("thumbUrl", () => {
@@ -26,6 +27,13 @@ describe("travel", () => {
     expect(travelBand(r(road(7)))).toBe("8h");
     expect(travelBand(r(train(11)))).toBe("overnight");
     expect(travelBand(r(road(14), [road(14), train(13, false)]))).toBe("far");
+  });
+  it("gives flights their own band, whatever the hours", () => {
+    expect(travelBand(r(flight(6), [flight(6), road(20)]))).toBe("flight");
+    expect(travelBand(r(flight(3.5)))).toBe("flight");
+    expect(travelBand(r(flight(9), [flight(9), train(14)]))).toBe("flight");
+    // a flight that is only an alternative does not change the band
+    expect(travelBand(r(road(6), [road(6), flight(4)]))).toBe("8h");
   });
   it("formats a travel line with an overnight alternative", () => {
     const t = makeT({

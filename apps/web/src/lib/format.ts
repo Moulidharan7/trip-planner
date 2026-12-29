@@ -68,8 +68,9 @@ export function fmtHours(h: number): string {
   return String(r);
 }
 
-/** Weekend-map band from the best travel option. */
+/** Weekend-map band from the best travel option. A flight gets its own band (never "4–8 h" with drives). */
 export function travelBand(r: Pick<Result, "travel" | "options">): TravelBand {
+  if (r.travel.mode === "flight") return "flight";
   if (r.travel.hours <= 4) return "4h";
   if (r.travel.hours <= 8) return "8h";
   if (r.travel.overnight || r.options.some((o) => o.overnight)) return "overnight";

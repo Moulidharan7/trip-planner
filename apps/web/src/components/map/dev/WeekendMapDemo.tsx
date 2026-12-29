@@ -34,7 +34,7 @@ export default function WeekendMapDemo({ lang, cities, destinations }: WeekendMa
     () =>
       destinations.map((d) => {
         const h = (km(origin, d) * 1.35) / 50;
-        const band: TravelBand = h <= 4 ? "4h" : h <= 8 ? "8h" : h <= 16 ? "overnight" : "far";
+        const band: TravelBand = h <= 4 ? "4h" : h <= 8 ? "8h" : h <= 16 ? "overnight" : h <= 40 ? "flight" : "far";
         return { id: d.id, name: d.name, lat: d.lat, lng: d.lng, band, score: Math.max(5, Math.round(100 - h * 3)) };
       }),
     [origin, destinations],

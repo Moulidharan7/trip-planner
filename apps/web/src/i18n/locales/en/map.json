@@ -6,6 +6,7 @@
   "map.band.4h": "Up to 4 h",
   "map.band.8h": "4–8 h",
   "map.band.overnight": "Overnight",
+  "map.band.flight": "By flight",
   "map.band.far": "Far",
   "map.dot": "{name}, {band}",
   "map.origin": "Start: {city}",

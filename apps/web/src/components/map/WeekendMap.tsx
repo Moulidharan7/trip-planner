@@ -9,7 +9,8 @@ import { BAND_COLORS, BAND_ORDER, buildScene, MAP_COLORS, MAP_FONT, sceneHeight,
 
 export { drawWeekendMap, type DrawWeekendMapOptions } from "./weekendCanvas";
 
-export type TravelBand = "4h" | "8h" | "overnight" | "far";
+/** Map colour band: by road/train hours, or "flight" when the best option is a flight. */
+export type TravelBand = "4h" | "8h" | "overnight" | "flight" | "far";
 export interface WeekendMapPoint {
   id: string;
   name: string;
@@ -49,7 +50,7 @@ export default function WeekendMap(props: WeekendMapProps) {
   }, [outline, origin, points]);
 
   const counts = useMemo(() => {
-    const c: Record<TravelBand, number> = { "4h": 0, "8h": 0, overnight: 0, far: 0 };
+    const c: Record<TravelBand, number> = { "4h": 0, "8h": 0, overnight: 0, flight: 0, far: 0 };
     for (const p of points) c[p.band]++;
     return c;
   }, [points]);

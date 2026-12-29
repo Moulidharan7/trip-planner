@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import type { LayerSpecification, StyleSpecification } from "maplibre-gl";
 import { fitProjection, INDIA_BBOX, outlinePath, outlinePolygons, type OutlineGeoJSON } from "./geo";
 import { isBoundaryLayer, KASHMIR_ZONE, OUTLINE_LAYER, OUTLINE_SOURCE, prepareStyle, STATE_BORDER_LAYER } from "./mapStyle";
-import { BAND_COLORS, buildScene, textWidth, viewBBox } from "./weekendScene";
+import { BAND_COLORS, BAND_ORDER, buildScene, textWidth, viewBBox } from "./weekendScene";
 
 const readOutline = (file: string) =>
   JSON.parse(readFileSync(new URL(`../../../public/geo/${file}`, import.meta.url), "utf8")) as OutlineGeoJSON;
@@ -154,6 +154,11 @@ describe("Weekend Map scene", () => {
     expect(s.dots.at(-1)!.r).toBeGreaterThan(s.dots[0]!.r);
     expect(s.outlineD.startsWith("M")).toBe(true);
     expect(s.labels[0]).toMatchObject({ text: "Bengaluru", bold: true });
+  });
+
+  it("gives every band (incl. flight) its own colour and legend slot", () => {
+    expect(BAND_ORDER).toContain("flight");
+    expect(new Set(BAND_ORDER.map((b) => BAND_COLORS[b])).size).toBe(BAND_ORDER.length);
   });
 
   it("places labels without overlaps", () => {

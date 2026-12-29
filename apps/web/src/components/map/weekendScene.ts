@@ -6,19 +6,21 @@
 import { fitProjection, INDIA_BBOX, outlinePath, starPath, type BBox, type OutlineGeoJSON } from "./geo";
 import type { TravelBand, WeekendMapProps } from "./WeekendMap";
 
-export const BAND_ORDER: readonly TravelBand[] = ["4h", "8h", "overnight", "far"];
+export const BAND_ORDER: readonly TravelBand[] = ["4h", "8h", "overnight", "flight", "far"];
 
 /** Band colours – checked with a colour-vision-deficiency validator against the land colour
- * (blue/orange/purple pass protan/deutan/tritan separation and 3:1 contrast; "far" is neutral grey). */
+ * (blue/orange/purple/crimson pass protan/deutan/tritan separation and 3:1 contrast; "far" is neutral grey).
+ * Flight crimson: worst simulated ΔE vs the others ≈ 24 (tritan, vs orange) – above the weakest existing pair. */
 export const BAND_COLORS: Record<TravelBand, string> = {
   "4h": "#1c7ed6",
   "8h": "#e8590c",
   overnight: "#9c36b5",
+  flight: "#a61e4d",
   far: "#868e96",
 };
 
 export const MAP_COLORS = {
-  paper: "#fffbf5",
+  paper: "#f8f5ef", // = --color-paper in global.css
   land: "#f2ece2",
   border: "#8c837c",
   ink: "#1c1917",
