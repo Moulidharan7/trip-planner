@@ -57,7 +57,7 @@ railhead:
   driveHours: 4
 about: Clean, vibrant capital of Sikkim with glacial lakes, monasteries and snowy North Sikkim valleys.
 note: Tsomgo Lake, Nathu La and North Sikkim need permits – book through a registered agent.
-permits: Tsomgo, Nathu La and North Sikkim need permits via a registered agent.
+permits: Foreigners need a free Sikkim Restricted Area Permit before entry; Tsomgo, Nathu La (Indians only) and North Sikkim need permits via a registered agent.
 places:
   - name: MG Marg
     type: Culture
@@ -67,7 +67,7 @@ places:
     desc: Glacial lake at 3,753 m, often frozen in winter.
   - name: Nathu La Pass
     type: Viewpoint
-    desc: Indo-China border pass (permit, Indian nationals only).
+    desc: Indo-China border pass at 4,310 m (permit, Indian nationals only; closed Mon–Tue).
   - name: Rumtek Monastery
     type: Culture
     desc: Largest monastery in Sikkim.
@@ -82,9 +82,10 @@ places:
     desc: "'Valley of Flowers' of North Sikkim; snow in winter."
   - name: Enchey Monastery
     type: Culture
-    desc: 200-year-old monastery in a pine forest.
+    desc: Monastery founded in 1840 (rebuilt 1909) among conifers above town.
 source: https://en.wikipedia.org/wiki/Gangtok
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kangch-Goechala.jpg/1280px-Kangch-Goechala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Kangch-Goechala.jpg

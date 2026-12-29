@@ -59,6 +59,7 @@ railhead:
   name: Lonavala
   driveHours: 0
 about: Classic weekend escape from Mumbai and Pune – forts, caves, lakes and chikki.
+note: In the monsoon, authorities close risky spots at Bhushi Dam, waterfalls and forts – stay out of fast-flowing water and away from cliff edges.
 places:
   - name: Tiger's Leap
     type: Viewpoint
@@ -68,7 +69,7 @@ places:
     desc: Water flowing over steps – popular in the monsoon.
   - name: Karla & Bhaja Caves
     type: Heritage
-    desc: 2nd-century BC Buddhist rock-cut caves.
+    desc: Buddhist rock-cut caves begun in the 2nd century BC.
   - name: Lohagad Fort
     type: Adventure
     desc: Easy fort trek with sweeping views.
@@ -79,7 +80,8 @@ places:
     type: Adventure
     desc: Trek to twin forts and a fireflies hotspot (May–June).
 source: https://en.wikipedia.org/wiki/Lonavala
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Tiger_Valley_Bridge_view_3.jpg/1280px-Tiger_Valley_Bridge_view_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Tiger_Valley_Bridge_view_3.jpg

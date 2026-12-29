@@ -41,7 +41,7 @@ closures:
       - 6
       - 7
       - 8
-    reason: Mumbai–Mandwa passenger ferries are suspended in the monsoon; go by road
+    reason: Gateway–Mandwa passenger ferries stop in the monsoon (late May–August); take the RoRo ferry or go by road
     hard: false
 days:
   - 1
@@ -50,9 +50,9 @@ budget: 2
 stayAltitudeM: 5
 remote: 0
 airport:
-  code: BOM
-  name: Mumbai
-  driveHours: 3
+  code: NMI
+  name: Navi Mumbai
+  driveHours: 2
 railhead:
   code: PEN
   name: Pen
@@ -82,7 +82,8 @@ places:
     type: Temple
     desc: Hilltop Shiva temple reached by a long flight of stone steps through the forest.
 source: https://en.wikipedia.org/wiki/Alibag
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://upload.wikimedia.org/wikipedia/commons/1/1d/Alibag_Sea_beach_3%2C_Maharashtra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
   page: https://commons.wikimedia.org/wiki/File:Alibag_Sea_beach_3,_Maharashtra.JPG

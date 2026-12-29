@@ -53,7 +53,8 @@ places:
     type: Nature
     desc: Towering black karst rock outcrops in the forest, reached by a short walk.
 source: https://en.wikipedia.org/wiki/Gokarna,_Karnataka
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://upload.wikimedia.org/wikipedia/commons/d/dd/Delight_india.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
   page: https://commons.wikimedia.org/wiki/File:Delight_india.jpg

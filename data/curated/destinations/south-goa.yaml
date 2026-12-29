@@ -94,7 +94,8 @@ places:
     type: Heritage
     desc: Grand Portuguese-era family mansion open for guided visits.
 source: https://en.wikipedia.org/wiki/South_Goa_district
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Palolem_Beach%2C_South_Goa.jpg/1280px-Palolem_Beach%2C_South_Goa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Palolem_Beach,_South_Goa.jpg

@@ -78,15 +78,16 @@ places:
     desc: Clean beach near Konark, popular for sunrise.
   - name: Raghurajpur
     type: Culture
-    desc: Heritage village where every home paints pattachitra scrolls.
+    desc: Heritage crafts village of mural-painted homes, famous for pattachitra scrolls.
   - name: Gundicha Temple
     type: Temple
     desc: Destination temple of the Rath Yatra, set in a walled garden.
   - name: Pipili
     type: Shopping
     desc: Village known for colourful appliqué lanterns and wall hangings.
-source: https://en.wikipedia.org/wiki/Puri
-verified: false
+source: https://en.wikipedia.org/wiki/Puri,_Odisha
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Shri_Jagannath_temple.jpg/1280px-Shri_Jagannath_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Shri_Jagannath_temple.jpg

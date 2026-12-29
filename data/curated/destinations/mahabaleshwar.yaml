@@ -56,9 +56,9 @@ airport:
   name: Pune
   driveHours: 3
 railhead:
-  code: PUNE
-  name: Pune
-  driveHours: 3
+  code: STR
+  name: Satara
+  driveHours: 1.5
 about: Strawberry farms, valley viewpoints and Maratha forts in the Sahyadris.
 places:
   - name: Venna Lake
@@ -75,7 +75,7 @@ places:
     desc: Fort of Shivaji Maharaj's famous battle.
   - name: Table Land, Panchgani
     type: Viewpoint
-    desc: Second-longest volcanic plateau in Asia.
+    desc: Vast laterite-topped plateau, billed as Asia's second-longest.
   - name: Lingmala Falls
     type: Waterfall
     desc: 600 ft waterfall, best after the monsoon.
@@ -83,7 +83,8 @@ places:
     type: Viewpoint
     desc: Cliff shaped like an elephant's head.
 source: https://en.wikipedia.org/wiki/Mahabaleshwar
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/MAHABALESWAR_LANDSCAPE.jpg/1280px-MAHABALESWAR_LANDSCAPE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:MAHABALESWAR_LANDSCAPE.jpg

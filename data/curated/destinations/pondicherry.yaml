@@ -47,7 +47,8 @@ places:
     type: Food
     desc: Bakeries, Creole-style seafood and filter coffee across the old town.
 source: https://en.wikipedia.org/wiki/Pondicherry
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Pondicherry-Rock_beach_aerial_view.jpg/1280px-Pondicherry-Rock_beach_aerial_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Pondicherry-Rock_beach_aerial_view.jpg

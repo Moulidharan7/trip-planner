@@ -49,7 +49,8 @@ places:
     type: Temple
     desc: Carved 17th-century Vishnu temple near the City Palace.
 source: https://en.wikipedia.org/wiki/Udaipur
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Evening_view%2C_City_Palace%2C_Udaipur.jpg/1280px-Evening_view%2C_City_Palace%2C_Udaipur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Evening_view,_City_Palace,_Udaipur.jpg

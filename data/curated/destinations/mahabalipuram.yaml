@@ -38,7 +38,7 @@ places:
     desc: Climb for views over the town, carvings and coast.
   - name: Tiger Cave
     type: Heritage
-    desc: Rock-cut shrine framed by carved lion heads, a short drive north.
+    desc: Rock-cut shrine framed by carved tiger-like yali heads, about 5 km north.
   - name: Madras Crocodile Bank
     type: Wildlife
     desc: Reptile park and conservation centre on the East Coast Road.
@@ -46,7 +46,8 @@ places:
     type: Museum
     desc: Living museum of South Indian homes, crafts and folk arts.
 source: https://en.wikipedia.org/wiki/Mamallapuram
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg/1280px-Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg

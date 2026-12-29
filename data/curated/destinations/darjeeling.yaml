@@ -76,7 +76,8 @@ places:
     type: Shopping
     desc: Town square for strolls, momos and shopping.
 source: https://en.wikipedia.org/wiki/Darjeeling
-verified: false
+verified: true
+checkedOn: "2026-12-29"
 photo:
   url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/DarjeelingTrainFruitshop_%282%29.jpg/1280px-DarjeelingTrainFruitshop_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
   page: https://commons.wikimedia.org/wiki/File:DarjeelingTrainFruitshop_(2).jpg
