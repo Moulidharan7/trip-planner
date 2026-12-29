@@ -4,16 +4,21 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "wrangler dev",
+    "dev": "wrangler dev --test-scheduled",
     "deploy": "wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply kahaan-chalein --local",
+    "smoke": "bash scripts/smoke.sh",
     "test": "vitest run --passWithNoTests",
     "typecheck": "tsc --noEmit -p ."
   },
-  "dependencies": { "hono": "^4.10.0" },
+  "dependencies": {
+    "hono": "^4.10.0",
+    "zod": "^3.25.76"
+  },
   "devDependencies": {
-    "wrangler": "^4.50.0",
     "@cloudflare/workers-types": "^4.20251201.0",
+    "typescript": "^5.7.0",
     "vitest": "^4.1.0",
-    "typescript": "^5.7.0"
+    "wrangler": "^4.50.0"
   }
 }
